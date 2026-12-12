@@ -1,0 +1,2751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>STREAM PLAY — TV & Eventos</title>
+<style>
+  :root {
+    --bg-base: #0f1115;
+    --bg-surface: #161920;
+    --bg-elevated: #1d212b;
+    --bg-card: #151820;
+    --bg-card-hover: #1e222d;
+    --accent-primary: #e11d48;
+    --accent-crimson: #f43f5e;
+    --accent-dark: #881337;
+    --accent-glow: rgba(244, 63, 94, 0.24);
+    --text-primary: #f1f5f9;
+    --text-secondary: #fda4af;
+    --text-muted: #94a3b8;
+    --border-subtle: rgba(148, 163, 184, 0.14);
+    --border-active: rgba(251, 113, 133, 0.45);
+    --live-color: #f43f5e;
+    --upcoming-color: #fb923c;
+    --finished-color: #64748b;
+    --header-height: 54px;
+    --player-height: 225px;
+    --bottom-nav-height: 58px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.4;
+  }
+
+  /* ===== ENCABEZADO SUPERIOR FIJO ===== */
+  .top-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-height);
+    background: linear-gradient(180deg, #1b1116 0%, #12141a 100%);
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    z-index: 1000;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
+  }
+
+  .brand-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    background: linear-gradient(90deg, #fb7185 0%, #fda4af 60%, #f8fafc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    white-space: nowrap;
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(244, 63, 94, 0.14);
+    border: 1px solid rgba(251, 113, 133, 0.32);
+    color: #fecdd3;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+
+  .live-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ef4444;
+    box-shadow: 0 0 8px #ef4444;
+    animation: pulseLive 1.4s infinite ease-in-out;
+  }
+
+  @keyframes pulseLive {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.35); opacity: 0.55; }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .count-badge {
+    font-size: 11px;
+    font-weight: 700;
+    color: #fecaca;
+    background: #1c202a;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    padding: 3px 8px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+
+  /* ===== REPRODUCTOR SUPERIOR FIJO ===== */
+  .top-player-fixed {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: #090305;
+    border-bottom: 1px solid var(--border-subtle);
+    z-index: 950;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+  }
+
+  .player-stage {
+    position: relative;
+    width: 100%;
+    height: var(--player-height);
+    background: radial-gradient(circle at center, #1b1217 0%, #090b0e 100%);
+    overflow: hidden;
+  }
+
+  .player-stage:fullscreen {
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .stream-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: none;
+    background: #000;
+  }
+
+  .stream-iframe.active {
+    display: block;
+  }
+
+  .player-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    text-align: center;
+    background: linear-gradient(160deg, rgba(190, 24, 93, 0.12) 0%, rgba(12, 14, 19, 0.94) 75%);
+  }
+
+  .player-placeholder.hidden {
+    display: none;
+  }
+
+  .placeholder-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #fff1f2;
+    margin-bottom: 4px;
+    letter-spacing: 0.4px;
+  }
+
+  .placeholder-sub {
+    font-size: 12px;
+    color: #fca5a5;
+    max-width: 340px;
+  }
+
+  .player-info-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 10px;
+    background: #14171f;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+  }
+
+  .now-playing-meta {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .now-playing-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff1f2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .now-playing-sub {
+    font-size: 11px;
+    color: #fda4af;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .player-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .ctrl-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    background: #1c202a;
+    color: #ffe4e6;
+    font-size: 13px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .ctrl-btn:hover {
+    background: #991b1b;
+    border-color: #f43f5e;
+    color: #ffffff;
+  }
+
+  .ctrl-btn.active,
+  .ctrl-btn.play-active {
+    background: linear-gradient(135deg, #dc2626, #be123c);
+    border-color: #fda4af;
+    color: #ffffff;
+    box-shadow: 0 0 10px var(--accent-glow);
+  }
+
+  .ctrl-btn.fav-active {
+    background: rgba(225, 29, 72, 0.28);
+    border-color: #fb7185;
+    color: #fecdd3;
+  }
+
+  .signals-strip {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px 8px;
+    background: #120609;
+    border-top: 1px dashed rgba(248, 113, 113, 0.18);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .signals-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .signals-strip.visible {
+    display: flex;
+  }
+
+  .signals-label {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fca5a5;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+  }
+
+  .signal-chip {
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    background: #220b10;
+    color: #fecdd3;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+
+  .signal-chip.active {
+    background: linear-gradient(135deg, #dc2626, #e11d48);
+    border-color: #fda4af;
+    color: #ffffff;
+  }
+
+  /* ===== CONTENIDO PRINCIPAL ===== */
+  .main-content {
+    padding-bottom: calc(var(--bottom-nav-height) + 22px);
+    min-height: 100vh;
+  }
+
+  /* ===== PESTAÑAS CATEGORÍA / FAVORITOS ===== */
+  .primary-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #14171f;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .primary-tab {
+    padding: 11px 8px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #d1b3b8;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-align: center;
+  }
+
+  .primary-tab.active {
+    color: #ffffff;
+    border-bottom-color: #f43f5e;
+    background: rgba(225, 29, 72, 0.12);
+  }
+
+  /* ===== BARRA DE BÚSQUEDA ===== */
+  .search-wrap {
+    padding: 10px 12px 6px;
+    background: var(--bg-base);
+  }
+
+  .search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 9px 34px 9px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    background: #151821;
+    color: #fff1f2;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .search-input::placeholder {
+    color: #a38b90;
+  }
+
+  .search-input:focus {
+    border-color: #f43f5e;
+    box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.2);
+  }
+
+  .search-clear {
+    position: absolute;
+    right: 8px;
+    background: none;
+    border: none;
+    color: #fda4af;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px;
+    display: none;
+  }
+
+  .search-clear.visible {
+    display: inline-flex;
+  }
+
+  /* ===== PÍLDORAS HORIZONTALES ===== */
+  .pills-bar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: var(--bg-base);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .pills-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pill-btn {
+    padding: 6px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    background: #161922;
+    color: #cbd5e1;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+  }
+
+  .pill-btn:hover {
+    border-color: rgba(244, 63, 94, 0.55);
+    color: #ffffff;
+  }
+
+  .pill-btn.active {
+    background: linear-gradient(135deg, #be123c 0%, #e11d48 100%);
+    border-color: rgba(253, 164, 175, 0.65);
+    color: #ffffff;
+    box-shadow: 0 2px 10px rgba(225, 29, 72, 0.24);
+  }
+
+  /* ===== PANEL DE SINCRONIZACIÓN GITHUB PROTEGIDA ===== */
+  .sync-panel {
+    margin: 10px 12px 4px;
+    padding: 11px 12px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #19151c 0%, #13161e 100%);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    display: none;
+  }
+
+  .sync-panel.visible {
+    display: block;
+  }
+
+  .sync-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .sync-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: #fecdd3;
+    letter-spacing: 0.3px;
+  }
+
+  .lock-badge {
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+  }
+
+  .lock-badge.locked {
+    background: rgba(153, 27, 27, 0.45);
+    border-color: rgba(248, 113, 113, 0.4);
+    color: #fca5a5;
+  }
+
+  .lock-badge.unlocked {
+    background: rgba(225, 29, 72, 0.25);
+    border-color: rgba(251, 113, 133, 0.55);
+    color: #ffe4e6;
+  }
+
+  .sync-locked-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 9px;
+    background: rgba(10, 4, 6, 0.75);
+    border: 1px solid rgba(248, 113, 113, 0.14);
+  }
+
+  .sync-locked-desc {
+    font-size: 11px;
+    color: #e2c2c7;
+  }
+
+  .unlock-btn {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid #fda4af;
+    background: linear-gradient(135deg, #dc2626, #be123c);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .sync-form-row {
+    display: none;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .sync-form-row.active {
+    display: flex;
+  }
+
+  .sync-url-input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(248, 113, 113, 0.28);
+    background: #0d0406;
+    color: #ffffff;
+    font-size: 12px;
+    outline: none;
+  }
+
+  .sync-url-input:focus {
+    border-color: #f43f5e;
+  }
+
+  .sync-submit-btn {
+    padding: 8px 13px;
+    border-radius: 8px;
+    border: 1px solid #fda4af;
+    background: linear-gradient(135deg, #dc2626, #e11d48);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .sync-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  .lock-again-btn {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    background: #260b11;
+    color: #fecdd3;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .sync-status {
+    margin-top: 7px;
+    font-size: 11px;
+    color: #fda4af;
+    min-height: 15px;
+  }
+
+  .sync-status.error {
+    color: #ff6b6b;
+  }
+
+  .sync-status.success {
+    color: #fecdd3;
+  }
+
+  /* ===== FILTROS SECUNDARIOS DE EVENTOS ===== */
+  .event-subfilters {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px 2px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .event-subfilters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .event-subfilters.visible {
+    display: flex;
+  }
+
+  .subfilter-chip {
+    padding: 4px 11px;
+    border-radius: 8px;
+    border: 1px solid rgba(248, 113, 113, 0.2);
+    background: #17080c;
+    color: #e5c5ca;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .subfilter-chip.active {
+    background: rgba(225, 29, 72, 0.25);
+    border-color: #f43f5e;
+    color: #ffffff;
+  }
+
+  /* ===== LISTA DE FILAS NUMERADAS SIN LOGOTIPOS ===== */
+  .rows-list {
+    padding: 8px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .stream-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 12px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #161922 0%, #12151c 100%);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    cursor: pointer;
+    transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+  }
+
+  .stream-row:hover {
+    background: linear-gradient(135deg, #1d212c 0%, #161922 100%);
+    border-color: rgba(251, 113, 133, 0.38);
+    transform: translateY(-1px);
+  }
+
+  .stream-row.playing {
+    border-color: #f43f5e;
+    background: linear-gradient(135deg, #24171f 0%, #161922 100%);
+    box-shadow: 0 0 16px rgba(225, 29, 72, 0.22);
+  }
+
+  .row-index {
+    font-size: 12px;
+    font-weight: 900;
+    color: #fb7185;
+    min-width: 34px;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+  }
+
+  .row-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .row-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #f1f5f9;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .row-subtitle {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .status-tag {
+    font-size: 10px;
+    font-weight: 800;
+    padding: 1px 6px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+
+  .status-live {
+    background: rgba(239, 68, 68, 0.22);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.5);
+  }
+
+  .status-upcoming {
+    background: rgba(251, 146, 60, 0.16);
+    color: #fdba74;
+    border: 1px solid rgba(251, 146, 60, 0.38);
+  }
+
+  .status-finished {
+    background: rgba(107, 114, 128, 0.2);
+    color: #9ca3af;
+    border: 1px solid rgba(107, 114, 128, 0.35);
+  }
+
+  .row-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .fav-row-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    background: #1a1e29;
+    color: #fda4af;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .fav-row-btn.active {
+    background: rgba(225, 29, 72, 0.28);
+    border-color: #fb7185;
+    color: #ffe4e6;
+  }
+
+  .arrow-circle-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(220, 38, 38, 0.42);
+    transition: transform 0.14s ease, filter 0.14s ease;
+  }
+
+  .arrow-circle-btn:hover {
+    transform: scale(1.06);
+    filter: brightness(1.1);
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 36px 18px;
+    color: #94a3b8;
+    font-size: 13px;
+    background: #15070b;
+    border: 1px dashed rgba(248, 113, 113, 0.2);
+    border-radius: 12px;
+  }
+
+  /* ===== PESTAÑA PERFIL ===== */
+  .profile-view {
+    display: none;
+    padding: 14px 12px;
+  }
+
+  .profile-view.active {
+    display: block;
+  }
+
+  .profile-card {
+    background: linear-gradient(145deg, #171a23 0%, #12151d 100%);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 12px;
+  }
+
+  .profile-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #fff1f2;
+    margin-bottom: 4px;
+  }
+
+  .profile-sub {
+    font-size: 12px;
+    color: #fca5a5;
+    margin-bottom: 14px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .stat-box {
+    background: rgba(10, 4, 6, 0.75);
+    border: 1px solid rgba(248, 113, 113, 0.15);
+    border-radius: 10px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-size: 18px;
+    font-weight: 900;
+    color: #fb7185;
+  }
+
+  .stat-label {
+    font-size: 11px;
+    color: #cbd5e1;
+    margin-top: 2px;
+  }
+
+  .profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .secondary-action-btn {
+    padding: 9px 13px;
+    border-radius: 9px;
+    border: 1px solid rgba(248, 113, 113, 0.3);
+    background: #270c12;
+    color: #ffe4e6;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  /* ===== BARRA INFERIOR DE 3 PESTAÑAS ===== */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--bottom-nav-height);
+    background: linear-gradient(180deg, #151821 0%, #0d0f14 100%);
+    border-top: 1px solid var(--border-subtle);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    z-index: 1000;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.7);
+  }
+
+  .bottom-tab {
+    background: transparent;
+    border: none;
+    color: #9ca3af;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.15s ease;
+  }
+
+  .bottom-tab .tab-icon {
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .bottom-tab.active {
+    color: #fb7185;
+  }
+
+  /* ===== MODAL CÓDIGO DEL CREADOR (301418) ===== */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.82);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 2000;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-card {
+    width: 100%;
+    max-width: 360px;
+    background: linear-gradient(155deg, #210a10 0%, #120508 100%);
+    border: 1px solid rgba(244, 63, 94, 0.45);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.85);
+  }
+
+  .modal-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #fff1f2;
+    margin-bottom: 6px;
+  }
+
+  .modal-desc {
+    font-size: 12px;
+    color: #fca5a5;
+    margin-bottom: 12px;
+  }
+
+  .code-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+    background: #0b0305;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-align: center;
+    outline: none;
+    margin-bottom: 8px;
+  }
+
+  .code-input:focus {
+    border-color: #f43f5e;
+  }
+
+  .modal-error {
+    font-size: 12px;
+    color: #ff6b6b;
+    min-height: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+  }
+
+  .modal-cancel-btn {
+    padding: 8px 13px;
+    border-radius: 9px;
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    background: #1b090e;
+    color: #e2c2c7;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .modal-confirm-btn {
+    padding: 8px 15px;
+    border-radius: 9px;
+    border: 1px solid #fda4af;
+    background: linear-gradient(135deg, #dc2626, #e11d48);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --player-height: 320px;
+    }
+    .top-header,
+    .top-player-fixed,
+    .bottom-nav {
+      max-width: 780px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .main-content {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ENCABEZADO SUPERIOR FIJO -->
+  <header class="top-header" id="topHeader">
+    <div class="brand-group">
+      <span class="brand-logo">STREAM PLAY</span>
+      <span class="live-pill"><span class="live-dot"></span>EN VIVO</span>
+    </div>
+    <div class="header-right">
+      <span class="count-badge" id="headerCountBadge">113 Canales</span>
+    </div>
+  </header>
+
+  <!-- REPRODUCTOR SUPERIOR FIJO -->
+  <section class="top-player-fixed" id="topPlayerFixed" aria-label="Reproductor principal">
+    <div class="player-stage" id="playerStage">
+      <div class="player-placeholder" id="playerPlaceholder">
+        <div class="placeholder-title">STREAM PLAY READY</div>
+        <div class="placeholder-sub">Selecciona un canal o evento deportivo de la lista para iniciar la reproducción.</div>
+      </div>
+      <iframe
+        id="videoIframe"
+        class="stream-iframe"
+        src=""
+        title="Reproductor STREAM PLAY"
+        allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+        allowfullscreen
+        frameborder="0"
+        scrolling="no"
+        referrerpolicy="no-referrer"
+        sandbox="allow-scripts allow-same-origin allow-forms"
+      ></iframe>
+    </div>
+
+    <div class="player-info-bar">
+      <div class="now-playing-meta">
+        <div class="now-playing-title" id="nowPlayingTitle">Sin transmisión activa</div>
+        <div class="now-playing-sub" id="nowPlayingSub">Elige una señal en la lista inferior</div>
+      </div>
+      <div class="player-controls">
+        <button class="ctrl-btn" id="prevBtn" title="Anterior" aria-label="Anterior">◀</button>
+        <button class="ctrl-btn" id="playBtn" title="Reproducir" aria-label="Reproducir">▶</button>
+        <button class="ctrl-btn" id="nextBtn" title="Siguiente" aria-label="Siguiente">▶|</button>
+        <button class="ctrl-btn" id="reloadBtn" title="Recargar señal" aria-label="Recargar señal">↻</button>
+        <button class="ctrl-btn" id="favPlayerBtn" title="Favorito" aria-label="Favorito">★</button>
+        <button class="ctrl-btn" id="fullscreenBtn" title="Pantalla completa" aria-label="Pantalla completa">⛶</button>
+        <button class="ctrl-btn" id="stopBtn" title="Detener" aria-label="Detener">■</button>
+      </div>
+    </div>
+
+    <div class="signals-strip" id="signalsStrip">
+      <span class="signals-label">Señales:</span>
+      <div id="signalsButtonsContainer" style="display:flex;gap:6px;align-items:center;"></div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main-content" id="mainContent">
+
+    <!-- VISTA PRINCIPAL DE TV / EVENTOS -->
+    <div id="tvExplorerView">
+      <!-- Pestañas Categoría / Favoritos -->
+      <div class="primary-tabs" role="tablist">
+        <button class="primary-tab active" id="tabCategoria" data-tab="categoria" role="tab">Categoría</button>
+        <button class="primary-tab" id="tabFavoritos" data-tab="favoritos" role="tab">Favoritos</button>
+      </div>
+
+      <!-- Buscador -->
+      <div class="search-wrap">
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Buscar canal, equipo, liga o señal..."
+            autocomplete="off"
+          >
+          <button class="search-clear" id="searchClearBtn" title="Limpiar búsqueda" aria-label="Limpiar búsqueda">✕</button>
+        </div>
+      </div>
+
+      <!-- Barra de Píldoras Horizontales -->
+      <div class="pills-bar" id="pillsBar" role="navigation" aria-label="Categorías y competiciones"></div>
+
+      <!-- Panel de Sincronización GitHub Protegido por Código 301418 -->
+      <div class="sync-panel" id="syncPanel">
+        <div class="sync-header-row">
+          <span class="sync-title">Sincronización de Eventos (.json desde GitHub)</span>
+          <span class="lock-badge locked" id="creatorLockBadge">BLOQUEADO</span>
+        </div>
+
+        <div class="sync-locked-box" id="syncLockedBox">
+          <span class="sync-locked-desc">Solo el creador puede desbloquear y sincronizar eventos desde GitHub.</span>
+          <button class="unlock-btn" id="openUnlockModalBtn" type="button">Desbloquear</button>
+        </div>
+
+        <div class="sync-form-row" id="syncUnlockedForm">
+          <input
+            type="url"
+            id="githubJsonUrlInput"
+            class="sync-url-input"
+            placeholder="https://github.com/usuario/repo/blob/main/eventos.json"
+          >
+          <button class="sync-submit-btn" id="syncGithubBtn" type="button">Sincronizar</button>
+          <button class="lock-again-btn" id="lockCreatorBtn" type="button">Bloquear</button>
+        </div>
+
+        <div class="sync-status" id="syncStatusText"></div>
+      </div>
+
+      <!-- Subfiltros de Estado para Eventos -->
+      <div class="event-subfilters" id="eventSubfilters">
+        <button class="subfilter-chip active" data-status="all">Todos los horarios</button>
+        <button class="subfilter-chip" data-status="LIVE">En Vivo</button>
+        <button class="subfilter-chip" data-status="UPCOMING">Próximos</button>
+        <button class="subfilter-chip" data-status="FINISHED">Finalizados</button>
+      </div>
+
+      <!-- Lista de Filas Numeradas -->
+      <div class="rows-list" id="rowsList"></div>
+    </div>
+
+    <!-- VISTA DE PERFIL -->
+    <section class="profile-view" id="profileView" aria-label="Perfil y ajustes">
+      <div class="profile-card">
+        <div class="profile-title">Perfil STREAM PLAY</div>
+        <div class="profile-sub">Interfaz estilo TV con reproductor superior fijo y canales/eventos separados.</div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-num" id="statChannelsCount">113</div>
+            <div class="stat-label">Canales</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" id="statEventsCount">30</div>
+            <div class="stat-label">Eventos</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" id="statFavsCount">0</div>
+            <div class="stat-label">Favoritos</div>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="secondary-action-btn" id="profileOpenUnlockBtn" type="button">Acceso Creador (Sincronizar)</button>
+          <button class="secondary-action-btn" id="resetEventsDefaultBtn" type="button">Restaurar 30 Eventos Base</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BARRA INFERIOR DE 3 PESTAÑAS -->
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navegación principal">
+    <button class="bottom-tab active" data-nav="inicio" type="button">
+      <span class="tab-icon">⌂</span>
+      <span>Inicio</span>
+    </button>
+    <button class="bottom-tab" data-nav="tv" type="button">
+      <span class="tab-icon">▣</span>
+      <span>TV</span>
+    </button>
+    <button class="bottom-tab" data-nav="perfil" type="button">
+      <span class="tab-icon">◉</span>
+      <span>Perfil</span>
+    </button>
+  </nav>
+
+  <!-- MODAL DE ACCESO DEL CREADOR -->
+  <div class="modal-backdrop" id="unlockModal" role="dialog" aria-modal="true" aria-labelledby="unlockModalTitle">
+    <div class="modal-card">
+      <div class="modal-title" id="unlockModalTitle">Acceso del Creador</div>
+      <div class="modal-desc">Ingresa el código de acceso para habilitar la sincronización de eventos desde GitHub.</div>
+      <input
+        type="password"
+        id="creatorCodeInput"
+        class="code-input"
+        placeholder="••••••"
+        maxlength="12"
+        inputmode="numeric"
+        autocomplete="off"
+      >
+      <div class="modal-error" id="creatorCodeError"></div>
+      <div class="modal-actions">
+        <button class="modal-cancel-btn" id="cancelUnlockBtn" type="button">Cancelar</button>
+        <button class="modal-confirm-btn" id="confirmUnlockBtn" type="button">Verificar</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function () {
+  "use strict";
+
+  const CREATOR_ACCESS_CODE = "301418";
+  const STORAGE_KEYS = {
+    FAVS: "streamplay_favs_v1",
+    EVENTS: "streamplay_events_v1",
+    GITHUB_URL: "streamplay_github_url_v1",
+    CREATOR_UNLOCKED: "streamplay_creator_unlocked_v1"
+  };
+
+  // ===================== 113 CANALES MANTENIDOS =====================
+  const CHANNELS = [
+    { name: "TUDN", url: "https://embed.saohgdasregions.fun/embed2/tudn.php", category: "Deportes" },
+    { name: "Gol Perú", url: "https://embed.saohgdasregions.fun/embed2/golperu.php", category: "Deportes" },
+    { name: "TNT Sports", url: "https://embed.saohgdasregions.fun/embed2/tntsports.php", category: "Deportes" },
+    { name: "ESPN Premium", url: "https://embed.saohgdasregions.fun/embed2/espnpremium.php", category: "Deportes" },
+    { name: "ESPN Premium Argentina", url: "https://embed.saohgdasregions.fun/embed2/espnpremiumargentina.php", category: "Deportes" },
+    { name: "TyC Sports", url: "https://embed.saohgdasregions.fun/embed2/tycsports.php", category: "Deportes" },
+    { name: "Fox Sports", url: "https://embed.saohgdasregions.fun/embed2/foxsports.php", category: "Deportes" },
+    { name: "Fox Sports 2", url: "https://embed.saohgdasregions.fun/embed2/foxsports2.php", category: "Deportes" },
+    { name: "Fox Sports 3", url: "https://embed.saohgdasregions.fun/embed2/foxsports3.php", category: "Deportes" },
+    { name: "Fox Deportes", url: "https://embed.saohgdasregions.fun/embed2/foxdeportes.php", category: "Deportes" },
+    { name: "ESPN", url: "https://embed.saohgdasregions.fun/embed2/espn.php", category: "Deportes" },
+    { name: "ESPN Ar", url: "https://embed.saohgdasregions.fun/embed2/espnar.php", category: "Deportes" },
+    { name: "ESPN Col", url: "https://embed.saohgdasregions.fun/embed2/espncol.php", category: "Deportes" },
+    { name: "ESPN 2", url: "https://embed.saohgdasregions.fun/embed2/espn2.php", category: "Deportes" },
+    { name: "ESPN 3", url: "https://embed.saohgdasregions.fun/embed2/espn3.php", category: "Deportes" },
+    { name: "ESPN 4", url: "https://embed.saohgdasregions.fun/embed2/espn4.php", category: "Deportes" },
+    { name: "ESPN 5", url: "https://embed.saohgdasregions.fun/embed2/espn5.php", category: "Deportes" },
+    { name: "ESPN 6", url: "https://embed.saohgdasregions.fun/embed2/espn6.php", category: "Deportes" },
+    { name: "ESPN 7", url: "https://embed.saohgdasregions.fun/embed2/espn7.php", category: "Deportes" },
+    { name: "DirecTV Sports", url: "https://embed.saohgdasregions.fun/embed2/directvsports.php", category: "Deportes" },
+    { name: "DirecTV Sports 2", url: "https://embed.saohgdasregions.fun/embed2/directvsports2.php", category: "Deportes" },
+    { name: "DirecTV Sports Plus", url: "https://embed.saohgdasregions.fun/embed2/directvsportsplus.php", category: "Deportes" },
+    { name: "Fox Sports México", url: "https://embed.saohgdasregions.fun/embed2/foxsportsmexico.php", category: "Deportes" },
+    { name: "Fox Sports 2 México", url: "https://embed.saohgdasregions.fun/embed2/foxsports2mexico.php", category: "Deportes" },
+    { name: "Fox Sports 3 México", url: "https://embed.saohgdasregions.fun/embed2/foxsports3mexico.php", category: "Deportes" },
+    { name: "ESPN México", url: "https://embed.saohgdasregions.fun/embed2/espnmexico.php", category: "Deportes" },
+    { name: "ESPN 2 México", url: "https://embed.saohgdasregions.fun/embed2/espn2mexico.php", category: "Deportes" },
+    { name: "ESPN 3 México", url: "https://embed.saohgdasregions.fun/embed2/espn3mexico.php", category: "Deportes" },
+    { name: "ESPN 4 México", url: "https://embed.saohgdasregions.fun/embed2/espn4mexico.php", category: "Deportes" },
+    { name: "ESPN 5 México", url: "https://embed.saohgdasregions.fun/embed2/espn5mexico.php", category: "Deportes" },
+    { name: "Tvc Deportes", url: "https://embed.saohgdasregions.fun/embed2/tvcdeportes.php", category: "Deportes" },
+    { name: "Liga 1", url: "https://embed.saohgdasregions.fun/embed2/liga1.php", category: "Deportes" },
+    { name: "Liga 1 Max", url: "https://embed.saohgdasregions.fun/embed2/liga1max.php", category: "Deportes" },
+    { name: "Fox Sports Premium", url: "https://embed.saohgdasregions.fun/embed2/foxsportspremium.php", category: "Deportes" },
+    { name: "Movistar Deportes", url: "https://embed.saohgdasregions.fun/embed2/movistardeportes.php", category: "Deportes" },
+    { name: "DAZN F1", url: "https://embed.saohgdasregions.fun/embed2/daznf1.php", category: "Deportes" },
+    { name: "DAZN La Liga", url: "https://embed.saohgdasregions.fun/embed2/daznlaliga.php", category: "Deportes" },
+    { name: "Movistar Liga de Campeones", url: "https://embed.saohgdasregions.fun/embed2/movistarligadecampeones.php", category: "Deportes" },
+    { name: "Win Sports", url: "https://embed.saohgdasregions.fun/embed2/winsports.php", category: "Deportes" },
+    { name: "Win Sports Plus", url: "https://embed.saohgdasregions.fun/embed2/winsportsplus.php", category: "Deportes" },
+    { name: "BeIN Sports Xtra", url: "https://embed.saohgdasregions.fun/embed2/beinsportsxtra.php", category: "Deportes" },
+    { name: "Movistar La Liga", url: "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php", category: "Deportes" },
+    { name: "NBA", url: "https://embed.saohgdasregions.fun/embed2/nba.php", category: "Deportes" },
+    { name: "Movistar Deportes Es", url: "https://embed.saohgdasregions.fun/embed2/movistardeporteses.php", category: "Deportes" },
+    { name: "Azteca Deportes", url: "https://embed.saohgdasregions.fun/embed2/aztecadeportes.php", category: "Deportes" },
+    { name: "TNT Sports Chile", url: "https://embed.saohgdasregions.fun/embed2/tntsportschile.php", category: "Deportes" },
+    { name: "MLB Network", url: "https://embed.saohgdasregions.fun/embed2/mlbnetwork.php", category: "Deportes" },
+    { name: "Sky Sports México", url: "https://embed.saohgdasregions.fun/embed2/skysportsmexico.php", category: "Deportes" },
+    { name: "Sky Sports Bundesliga", url: "https://embed.saohgdasregions.fun/embed2/skysportsbundesliga.php", category: "Deportes" },
+    { name: "Sky Sports F1", url: "https://embed.saohgdasregions.fun/embed2/skysportsf1.php", category: "Deportes" },
+    { name: "Azteca 7", url: "https://embed.saohgdasregions.fun/embed2/azteca7.php", category: "Entretenimiento" },
+    { name: "Canal 5", url: "https://embed.saohgdasregions.fun/embed2/canal5.php", category: "Entretenimiento" },
+    { name: "Latina", url: "https://embed.saohgdasregions.fun/embed2/latina.php", category: "Entretenimiento" },
+    { name: "America TV", url: "https://embed.saohgdasregions.fun/embed2/americatv.php", category: "Entretenimiento" },
+    { name: "Space", url: "https://embed.saohgdasregions.fun/embed2/space.php", category: "Entretenimiento" },
+    { name: "Warner Channel", url: "https://embed.saohgdasregions.fun/embed2/warnerchannel.php", category: "Entretenimiento" },
+    { name: "TNT", url: "https://embed.saohgdasregions.fun/embed2/tnt.php", category: "Entretenimiento" },
+    { name: "Star Channel", url: "https://embed.saohgdasregions.fun/embed2/starchannel.php", category: "Entretenimiento" },
+    { name: "Cinemax", url: "https://embed.saohgdasregions.fun/embed2/cinemax.php", category: "Películas" },
+    { name: "Cinecanal", url: "https://embed.saohgdasregions.fun/embed2/cinecanal.php", category: "Películas" },
+    { name: "Telefe", url: "https://embed.saohgdasregions.fun/embed2/telefe.php", category: "Entretenimiento" },
+    { name: "El Trece", url: "https://embed.saohgdasregions.fun/embed2/eltrece.php", category: "Entretenimiento" },
+    { name: "Distrito Comedia", url: "https://embed.saohgdasregions.fun/embed2/distritocomedia.php", category: "Entretenimiento" },
+    { name: "Telemundo 51", url: "https://embed.saohgdasregions.fun/embed2/telemundo51.php", category: "Entretenimiento" },
+    { name: "History", url: "https://embed.saohgdasregions.fun/embed2/history.php", category: "Entretenimiento" },
+    { name: "History 2", url: "https://embed.saohgdasregions.fun/embed2/history2.php", category: "Entretenimiento" },
+    { name: "Pasiones", url: "https://embed.saohgdasregions.fun/embed2/pasiones.php", category: "Entretenimiento" },
+    { name: "Azteca Uno", url: "https://embed.saohgdasregions.fun/embed2/aztecauno.php", category: "Entretenimiento" },
+    { name: "Galavision", url: "https://embed.saohgdasregions.fun/embed2/galavision.php", category: "Entretenimiento" },
+    { name: "Tlnovelas", url: "https://embed.saohgdasregions.fun/embed2/tlnovelas.php", category: "Entretenimiento" },
+    { name: "Las Estrellas", url: "https://embed.saohgdasregions.fun/embed2/lasestrellas.php", category: "Entretenimiento" },
+    { name: "SyFy", url: "https://embed.saohgdasregions.fun/embed2/syfy.php", category: "Entretenimiento" },
+    { name: "Caracol", url: "https://embed.saohgdasregions.fun/embed2/caracol.php", category: "Entretenimiento" },
+    { name: "ATV", url: "https://embed.saohgdasregions.fun/embed2/atv.php", category: "Entretenimiento" },
+    { name: "Univision", url: "https://embed.saohgdasregions.fun/embed2/univision.php", category: "Entretenimiento" },
+    { name: "Unicable", url: "https://embed.saohgdasregions.fun/embed2/unicable.php", category: "Entretenimiento" },
+    { name: "FX", url: "https://embed.saohgdasregions.fun/embed2/fx.php", category: "Entretenimiento" },
+    { name: "Golden Plus", url: "https://embed.saohgdasregions.fun/embed2/goldenplus.php", category: "Películas" },
+    { name: "Golden Edge", url: "https://embed.saohgdasregions.fun/embed2/goldenedge.php", category: "Películas" },
+    { name: "Golden Premier", url: "https://embed.saohgdasregions.fun/embed2/goldenpremier.php", category: "Películas" },
+    { name: "Golden Premier 2", url: "https://embed.saohgdasregions.fun/embed2/goldenpremier2.php", category: "Películas" },
+    { name: "TNT Series", url: "https://embed.saohgdasregions.fun/embed2/tntseries.php", category: "Entretenimiento" },
+    { name: "Sony", url: "https://embed.saohgdasregions.fun/embed2/sony.php", category: "Entretenimiento" },
+    { name: "AXN", url: "https://embed.saohgdasregions.fun/embed2/axn.php", category: "Entretenimiento" },
+    { name: "Universal Channel", url: "https://embed.saohgdasregions.fun/embed2/universalchannel.php", category: "Entretenimiento" },
+    { name: "Studio Universal", url: "https://embed.saohgdasregions.fun/embed2/studiouniversal.php", category: "Películas" },
+    { name: "Multipremier", url: "https://embed.saohgdasregions.fun/embed2/multipremier.php", category: "Películas" },
+    { name: "AMC", url: "https://embed.saohgdasregions.fun/embed2/amc.php", category: "Películas" },
+    { name: "Paramount Channel", url: "https://embed.saohgdasregions.fun/embed2/paramountchannel.php", category: "Películas" },
+    { name: "DPelicula", url: "https://embed.saohgdasregions.fun/embed2/dpelicula.php", category: "Películas" },
+    { name: "MTV", url: "https://embed.saohgdasregions.fun/embed2/mtv.php", category: "Entretenimiento" },
+    { name: "Comedy Central", url: "https://embed.saohgdasregions.fun/embed2/comedycentral.php", category: "Entretenimiento" },
+    { name: "Nat Geo", url: "https://embed.saohgdasregions.fun/embed2/natgeo.php", category: "Entretenimiento" },
+    { name: "Animal Planet", url: "https://embed.saohgdasregions.fun/embed2/animalplanet.php", category: "Entretenimiento" },
+    { name: "Discovery Channel", url: "https://embed.saohgdasregions.fun/embed2/discoverychannel.php", category: "Entretenimiento" },
+    { name: "Discovery H&H", url: "https://embed.saohgdasregions.fun/embed2/discoveryhyh.php", category: "Entretenimiento" },
+    { name: "ID Investigation", url: "https://embed.saohgdasregions.fun/embed2/idinvestigation.php", category: "Entretenimiento" },
+    { name: "Discovery A&E", url: "https://embed.saohgdasregions.fun/embed2/discoveryaye.php", category: "Entretenimiento" },
+    { name: "Discovery TLC", url: "https://embed.saohgdasregions.fun/embed2/discoverytlc.php", category: "Entretenimiento" },
+    { name: "Discovery Theater", url: "https://embed.saohgdasregions.fun/embed2/discoverytheater.php", category: "Entretenimiento" },
+    { name: "Discovery World", url: "https://embed.saohgdasregions.fun/embed2/discoveryworld.php", category: "Entretenimiento" },
+    { name: "Everything", url: "https://embed.saohgdasregions.fun/embed2/everything.php", category: "Entretenimiento" },
+    { name: "El Gourmet", url: "https://embed.saohgdasregions.fun/embed2/elgourmet.php", category: "Entretenimiento" },
+    { name: "Disney Jr.", url: "https://embed.saohgdasregions.fun/embed2/disneyjr.php", category: "Infantiles" },
+    { name: "Nick", url: "https://embed.saohgdasregions.fun/embed2/nick.php", category: "Infantiles" },
+    { name: "Nick Jr.", url: "https://embed.saohgdasregions.fun/embed2/nickjr.php", category: "Infantiles" },
+    { name: "Cartoon Network", url: "https://embed.saohgdasregions.fun/embed2/cartoonnetwork.php", category: "Infantiles" },
+    { name: "Cartoonito", url: "https://embed.saohgdasregions.fun/embed2/cartoonito.php", category: "Infantiles" },
+    { name: "Tooncast", url: "https://embed.saohgdasregions.fun/embed2/tooncast.php", category: "Infantiles" },
+    { name: "Discovery Kids", url: "https://embed.saohgdasregions.fun/embed2/discoverykids.php", category: "Infantiles" },
+    { name: "Telemundo Puerto Rico", url: "https://embed.saohgdasregions.fun/embed2/telemundopuertorico.php", category: "Entretenimiento" },
+    { name: "Willax", url: "https://embed.saohgdasregions.fun/embed2/willax.php", category: "Noticias" },
+    { name: "Global TV", url: "https://embed.saohgdasregions.fun/embed2/globaltv.php", category: "Entretenimiento" },
+    { name: "RCN", url: "https://embed.saohgdasregions.fun/embed2/rcn.php", category: "Entretenimiento" },
+    { name: "Antena 3", url: "https://embed.saohgdasregions.fun/embed2/antena3.php", category: "Internacionales" },
+    { name: "TV Pública", url: "https://embed.saohgdasregions.fun/embed2/tvpublica.php", category: "Entretenimiento" },
+    { name: "Disney Channel", url: "https://embed.saohgdasregions.fun/embed2/disneychannel.php", category: "Infantiles" },
+    { name: "TNT Novelas", url: "https://embed.saohgdasregions.fun/embed2/tntnovelas.php", category: "Entretenimiento" },
+    { name: "Universal Cinema", url: "https://embed.saohgdasregions.fun/embed2/universalcinema.php", category: "Películas" },
+    { name: "FM Hot Kids", url: "https://embed.saohgdasregions.fun/embed2/fmhotkids.php", category: "Infantiles" }
+  ];
+
+  // ===================== 30 EVENTOS BASE =====================
+  const DEFAULT_EVENTS = [
+    {
+      id: "2-bundesliga-eintracht-braunschweig-vs-karlsruher-sc-20261212",
+      team1: "Eintracht Braunschweig",
+      team2: "Karlsruher SC",
+      logo1: "",
+      logo2: "",
+      competition: "2. Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "07:00",
+      endTime: "09:00",
+      signals: [{ label: "Disney 1", url: "https://la18tv.su/vivo/canales.php?stream=disney1" }]
+    },
+    {
+      id: "2-bundesliga-holstein-kiel-vs-hannover-96-20261212",
+      team1: "Holstein Kiel",
+      team2: "Hannover 96",
+      logo1: "",
+      logo2: "",
+      competition: "2. Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "07:00",
+      endTime: "09:00",
+      signals: [{ label: "Disney 3", url: "https://la18tv.su/vivo/canales.php?stream=disney3" }]
+    },
+    {
+      id: "2-bundesliga-hertha-bsc-vs-sv-darmstadt-98-20261212",
+      team1: "Hertha BSC",
+      team2: "SV Darmstadt 98",
+      logo1: "",
+      logo2: "",
+      competition: "2. Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "07:00",
+      endTime: "09:00",
+      signals: [
+        { label: "Disney 2", url: "https://la18tv.su/vivo/canales.php?stream=disney2" },
+        { label: "Fox Sports 2", url: "https://la18tv.su/vivo/canales.php?stream=foxsports2" }
+      ]
+    },
+    {
+      id: "championship-stoke-city-vs-west-brom-20261212",
+      team1: "Stoke City",
+      team2: "West Brom",
+      logo1: "",
+      logo2: "",
+      competition: "Championship",
+      score: "",
+      date: "2026-12-12",
+      startTime: "07:30",
+      endTime: "09:30",
+      signals: [
+        { label: "ESPN 5", url: "https://la18tv.su/vivo/canales.php?stream=espn5" },
+        { label: "Disney 4", url: "https://la18tv.su/vivo/canales.php?stream=disney4" },
+        { label: "Espn5tv", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html" },
+        { label: "Fox Sports", url: "https://la18tv.su/vivo/canales.php?stream=foxsports" }
+      ]
+    },
+    {
+      id: "segunda-division-leganes-vs-ad-ceuta-fc-20261212",
+      team1: "Leganés",
+      team2: "AD Ceuta FC",
+      logo1: "",
+      logo2: "",
+      competition: "Segunda División",
+      score: "",
+      date: "2026-12-12",
+      startTime: "08:00",
+      endTime: "10:00",
+      signals: [{ label: "Hypermotion 1", url: "https://la18tv.su/vivo/canales.php?stream=hypermotion1" }]
+    },
+    {
+      id: "laliga-levante-vs-alaves-20261212",
+      team1: "Levante",
+      team2: "Alavés",
+      logo1: "",
+      logo2: "",
+      competition: "LaLiga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "08:00",
+      endTime: "10:00",
+      signals: [
+        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espn" },
+        { label: "Disney 5", url: "https://la18tv.su/vivo/canales.php?stream=disney5" },
+        { label: "Espnmovil", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html" },
+        { label: "ESPN Deportes", url: "https://la18tv.su/vivo/canales.php?stream=espndeportes" }
+      ]
+    },
+    {
+      id: "serie-a-cagliari-vs-venecia-20261212",
+      team1: "Cagliari",
+      team2: "Venecia",
+      logo1: "",
+      logo2: "",
+      competition: "Serie A",
+      score: "",
+      date: "2026-12-12",
+      startTime: "09:00",
+      endTime: "11:00",
+      signals: [
+        { label: "ESPN 3", url: "https://la18tv.su/vivo/canales.php?stream=espn3" },
+        { label: "Disney 6", url: "https://la18tv.su/vivo/canales.php?stream=disney6" },
+        { label: "Espn3tv", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html" },
+        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espnmx" }
+      ]
+    },
+    {
+      id: "bundesliga-stuttgart-vs-union-berlin-20261212",
+      team1: "Stuttgart",
+      team2: "Unión Berlín",
+      logo1: "",
+      logo2: "",
+      competition: "Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "09:30",
+      endTime: "11:30",
+      signals: [{ label: "Disney 10", url: "https://la18tv.su/vivo/canales.php?stream=disney10" }]
+    },
+    {
+      id: "bundesliga-borussia-dortmund-vs-augsburgo-20261212",
+      team1: "Borussia Dortmund",
+      team2: "Augsburgo",
+      logo1: "",
+      logo2: "",
+      competition: "Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "09:30",
+      endTime: "11:30",
+      signals: [
+        { label: "ESPN 2", url: "https://la18tv.su/vivo/canales.php?stream=espn2" },
+        { label: "Disney 7", url: "https://la18tv.su/vivo/canales.php?stream=disney7" },
+        { label: "Espn2tv", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn2tv.html" },
+        { label: "Universo", url: "https://la18tv.su/vivo/canales.php?stream=universo" },
+        { label: "Foxone", url: "https://fubolazo.com/drm/foxone.php" }
+      ]
+    },
+    {
+      id: "bundesliga-1-fc-koln-vs-rb-leipzig-20261212",
+      team1: "1. FC Köln",
+      team2: "RB Leipzig",
+      logo1: "",
+      logo2: "",
+      competition: "Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "09:30",
+      endTime: "11:30",
+      signals: [{ label: "Disney 8", url: "https://la18tv.su/vivo/canales.php?stream=disney8" }]
+    },
+    {
+      id: "bundesliga-sc-paderborn-07-vs-elversberg-20261212",
+      team1: "SC Paderborn 07",
+      team2: "Elversberg",
+      logo1: "",
+      logo2: "",
+      competition: "Bundesliga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "09:30",
+      endTime: "11:30",
+      signals: [{ label: "Disney 9", url: "https://la18tv.su/vivo/canales.php?stream=disney9" }]
+    },
+    {
+      id: "premier-league-fulham-vs-brentford-20261212",
+      team1: "Fulham",
+      team2: "Brentford",
+      logo1: "",
+      logo2: "",
+      competition: "Premier League",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:00",
+      endTime: "12:00",
+      signals: [{ label: "Disney 13", url: "https://la18tv.su/vivo/canales.php?stream=disney13" }]
+    },
+    {
+      id: "premier-league-ipswich-town-vs-newcastle-united-20261212",
+      team1: "Ipswich Town",
+      team2: "Newcastle United",
+      logo1: "",
+      logo2: "",
+      competition: "Premier League",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:00",
+      endTime: "12:00",
+      signals: [
+        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espn" },
+        { label: "Disney 14", url: "https://la18tv.su/vivo/canales.php?stream=disney14" },
+        { label: "Espnmovil", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html" }
+      ]
+    },
+    {
+      id: "premier-league-liverpool-vs-leeds-20261212",
+      team1: "Liverpool",
+      team2: "Leeds",
+      logo1: "",
+      logo2: "",
+      competition: "Premier League",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:00",
+      endTime: "12:00",
+      signals: [
+        { label: "Disney 11", url: "https://la18tv.su/vivo/canales.php?stream=disney11" },
+        { label: "Telemundo", url: "https://la18tv.su/vivo/canales.php?stream=telemundo" }
+      ]
+    },
+    {
+      id: "championship-charlton-vs-swansea-20261212",
+      team1: "Charlton",
+      team2: "Swansea",
+      logo1: "",
+      logo2: "",
+      competition: "Championship",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:00",
+      endTime: "12:00",
+      signals: [{ label: "Disney 12", url: "https://la18tv.su/vivo/canales.php?stream=disney12" }]
+    },
+    {
+      id: "laliga-villarreal-vs-rayo-vallecano-20261212",
+      team1: "Villarreal",
+      team2: "Rayo Vallecano",
+      logo1: "",
+      logo2: "",
+      competition: "LaLiga",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:15",
+      endTime: "12:15",
+      signals: [
+        { label: "ESPN Deportes", url: "https://la18tv.su/vivo/canales.php?stream=espndeportes" },
+        { label: "Dsportsar", url: "https://la18tv.su/vivo/canales.php?stream=dsportsar" },
+        { label: "Dsports Op 2", url: "https://la18tv.su/vivo/canales.php?stream=dsports_op2" },
+        { label: "Dsportstv", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html" },
+        { label: "DSports", url: "https://la18tv.su/vivo/canales.php?stream=dsports" }
+      ]
+    },
+    {
+      id: "segunda-division-cadiz-vs-sabadell-20261212",
+      team1: "Cadiz",
+      team2: "Sabadell",
+      logo1: "",
+      logo2: "",
+      competition: "Segunda División",
+      score: "",
+      date: "2026-12-12",
+      startTime: "10:15",
+      endTime: "12:15",
+      signals: [{ label: "Hypermotion 1", url: "https://la18tv.su/vivo/canales.php?stream=hypermotion1" }]
+    },
+    {
+      id: "super-lig-eyupspor-vs-galatasaray-20261212",
+      team1: "Eyüpspor",
+      team2: "Galatasaray",
+      logo1: "",
+      logo2: "",
+      competition: "Süper Lig",
+      score: "",
+      date: "2026-12-12",
+      startTime: "11:00",
+      endTime: "13:00",
+      signals: [{ label: "Disney 15", url: "https://la18tv.su/vivo/canales.php?stream=disney15" }]
+    },
+    {
+      id: "ligue-1-paris-saint-germain-vs-paris-fc-20261212",
+      team1: "París Saint-Germain",
+      team2: "Paris FC",
+      logo1: "",
+      logo2: "",
+      competition: "Ligue 1",
+      score: "",
+      date: "2026-12-12",
+      startTime: "11:15",
+      endTime: "13:15",
+      signals: [
+        { label: "ESPN 3", url: "https://la18tv.su/vivo/canales.php?stream=espn3" },
+        { label: "Disney 16", url: "https://la18tv.su/vivo/canales.php?stream=disney16" },
+        { label: "Espn3tv", url: "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html" },
+        { label: "BeIN Sports Español", url: "https://la18tv.su/vivo/canales.php?stream=beinsportes" }
+      ]
+    },
+    {
+      id: "serie-a-lecce-vs-sassuolo-20261212",
+      team1: "Lecce",
+      team2: "Sassuolo",
+      logo1: "",
+      logo2: "",
+      competition: "Serie A",
+      score: "",
+      date: "2026-12-12",
+      startTime: "12:00",
+      endTime: "14:00",
+      signals: [
+        { label: "Disney 17", url: "https://la18tv.su/vivo/canales.php?stream=disney17" },
+        { label: "Universo", url: "https://la18tv.su/vivo/canales.php?stream=universo" }
+      ]
+    },
+    {
+      id: "next-gen-atp-finals-mens-singles-rei-sakamoto-vs-martin-landaluce-20261212",
+      team1: "Rei Sakamoto",
+      team2: "Martin Landaluce",
+      logo1: "",
+      logo2: "",
+      competition: "Next Gen ATP Finals - Men's Singles",
+      score: "",
+      date: "2026-12-12",
+      startTime: "13:00",
+      endTime: "15:00",
+      signals: [
+        { label: "ESPN 2", url: "https://la18tv.su/vivo/canales.php?stream=espn2mx" },
+        { label: "ESPN 4", url: "https://la18tv.su/vivo/canales.php?stream=espn4" }
+      ]
+    },
+    {
+      id: "next-gen-atp-finals-mens-singles-darwin-blanch-vs-jan-kumstat-20261212",
+      team1: "Darwin Blanch",
+      team2: "Jan Kumstat",
+      logo1: "",
+      logo2: "",
+      competition: "Next Gen ATP Finals - Men's Singles",
+      score: "",
+      date: "2026-12-12",
+      startTime: "14:30",
+      endTime: "16:30",
+      signals: [
+        { label: "ESPN 2", url: "https://la18tv.su/vivo/canales.php?stream=espn2mx" },
+        { label: "ESPN 4", url: "https://la18tv.su/vivo/canales.php?stream=espn4" }
+      ]
+    },
+    {
+      id: "nba-memphis-grizzlies-vs-milwaukee-bucks-20261212",
+      team1: "Memphis Grizzlies",
+      team2: "Milwaukee Bucks",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "17:00",
+      endTime: "19:00",
+      signals: [
+        { label: "Nba 01", url: "https://la18tv.su/vivo/canales.php?stream=nba01" },
+        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espnmx" }
+      ]
+    },
+    {
+      id: "nba-washington-wizards-vs-charlotte-hornets-20261212",
+      team1: "Washington Wizards",
+      team2: "Charlotte Hornets",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "19:00",
+      endTime: "21:00",
+      signals: [
+        { label: "Nba 02", url: "https://la18tv.su/vivo/canales.php?stream=nba02" },
+        { label: "ESPN 4", url: "https://la18tv.su/vivo/canales.php?stream=espn4mx" }
+      ]
+    },
+    {
+      id: "nba-philadelphia-76ers-vs-orlando-magic-20261212",
+      team1: "Philadelphia 76ers",
+      team2: "Orlando Magic",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "19:30",
+      endTime: "21:30",
+      signals: [{ label: "Nba 03", url: "https://la18tv.su/vivo/canales.php?stream=nba03" }]
+    },
+    {
+      id: "nba-cleveland-cavaliers-vs-golden-state-warriors-20261212",
+      team1: "Cleveland Cavaliers",
+      team2: "Golden State Warriors",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "20:00",
+      endTime: "22:00",
+      signals: [{ label: "Nba 04", url: "https://la18tv.su/vivo/canales.php?stream=nba04" }]
+    },
+    {
+      id: "nba-miami-heat-vs-new-york-knicks-20261212",
+      team1: "Miami Heat",
+      team2: "New York Knicks",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "20:30",
+      endTime: "22:30",
+      signals: [
+        { label: "Nba 05", url: "https://la18tv.su/vivo/canales.php?stream=nba05" },
+        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espnmx" }
+      ]
+    },
+    {
+      id: "nba-phoenix-suns-vs-minnesota-timberwolves-20261212",
+      team1: "Phoenix Suns",
+      team2: "Minnesota Timberwolves",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "21:00",
+      endTime: "23:00",
+      signals: [{ label: "Nba 06", url: "https://la18tv.su/vivo/canales.php?stream=nba06" }]
+    },
+    {
+      id: "nba-utah-jazz-vs-denver-nuggets-20261212",
+      team1: "Utah Jazz",
+      team2: "Denver Nuggets",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "21:30",
+      endTime: "23:30",
+      signals: [{ label: "Nba 07", url: "https://la18tv.su/vivo/canales.php?stream=nba07" }]
+    },
+    {
+      id: "nba-portland-trail-blazers-vs-atlanta-hawks-20261212",
+      team1: "Portland Trail Blazers",
+      team2: "Atlanta Hawks",
+      logo1: "",
+      logo2: "",
+      competition: "NBA",
+      score: "",
+      date: "2026-12-12",
+      startTime: "22:00",
+      endTime: "00:00",
+      signals: [{ label: "Nba 08", url: "https://la18tv.su/vivo/canales.php?stream=nba08" }]
+    }
+  ];
+
+  const CHANNEL_CATEGORIES = [
+    "Deportes",
+    "Entretenimiento",
+    "Películas",
+    "Infantiles",
+    "Noticias",
+    "Internacionales"
+  ];
+
+  // ===================== ESTADO DE LA APLICACIÓN =====================
+  function loadFavorites() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.FAVS);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function loadEvents() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.EVENTS);
+      if (!raw) return DEFAULT_EVENTS.slice();
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) && parsed.length > 0 ? parsed : DEFAULT_EVENTS.slice();
+    } catch (_) {
+      return DEFAULT_EVENTS.slice();
+    }
+  }
+
+  const state = {
+    bottomNav: "inicio",
+    primaryTab: "categoria", // "categoria" | "favoritos"
+    activePill: "ChannelList", // "ChannelList" | "Eventos" | "<cat>" | "COMP:<liga>"
+    eventStatusFilter: "all", // "all" | "LIVE" | "UPCOMING" | "FINISHED"
+    searchQuery: "",
+    events: loadEvents(),
+    favorites: loadFavorites(),
+    creatorUnlocked: localStorage.getItem(STORAGE_KEYS.CREATOR_UNLOCKED) === "true",
+    githubUrl: localStorage.getItem(STORAGE_KEYS.GITHUB_URL) || "",
+    activeItem: null, // { kind: "channel"|"event", index: number, signalIndex: number, title: string, subtitle: string, url: string, favKey: string }
+    visibleItems: []
+  };
+
+  // ===================== ELEMENTOS DEL DOM =====================
+  const topHeader = document.getElementById("topHeader");
+  const topPlayerFixed = document.getElementById("topPlayerFixed");
+  const mainContent = document.getElementById("mainContent");
+  const headerCountBadge = document.getElementById("headerCountBadge");
+
+  const playerStage = document.getElementById("playerStage");
+  const playerPlaceholder = document.getElementById("playerPlaceholder");
+  const videoIframe = document.getElementById("videoIframe");
+  const nowPlayingTitle = document.getElementById("nowPlayingTitle");
+  const nowPlayingSub = document.getElementById("nowPlayingSub");
+
+  const prevBtn = document.getElementById("prevBtn");
+  const playBtn = document.getElementById("playBtn");
+  const nextBtn = document.getElementById("nextBtn");
+  const reloadBtn = document.getElementById("reloadBtn");
+  const favPlayerBtn = document.getElementById("favPlayerBtn");
+  const fullscreenBtn = document.getElementById("fullscreenBtn");
+  const stopBtn = document.getElementById("stopBtn");
+
+  const signalsStrip = document.getElementById("signalsStrip");
+  const signalsButtonsContainer = document.getElementById("signalsButtonsContainer");
+
+  const tvExplorerView = document.getElementById("tvExplorerView");
+  const profileView = document.getElementById("profileView");
+  const tabCategoria = document.getElementById("tabCategoria");
+  const tabFavoritos = document.getElementById("tabFavoritos");
+
+  const searchInput = document.getElementById("searchInput");
+  const searchClearBtn = document.getElementById("searchClearBtn");
+  const pillsBar = document.getElementById("pillsBar");
+
+  const syncPanel = document.getElementById("syncPanel");
+  const creatorLockBadge = document.getElementById("creatorLockBadge");
+  const syncLockedBox = document.getElementById("syncLockedBox");
+  const syncUnlockedForm = document.getElementById("syncUnlockedForm");
+  const openUnlockModalBtn = document.getElementById("openUnlockModalBtn");
+  const lockCreatorBtn = document.getElementById("lockCreatorBtn");
+  const githubJsonUrlInput = document.getElementById("githubJsonUrlInput");
+  const syncGithubBtn = document.getElementById("syncGithubBtn");
+  const syncStatusText = document.getElementById("syncStatusText");
+
+  const eventSubfilters = document.getElementById("eventSubfilters");
+  const rowsList = document.getElementById("rowsList");
+
+  const statChannelsCount = document.getElementById("statChannelsCount");
+  const statEventsCount = document.getElementById("statEventsCount");
+  const statFavsCount = document.getElementById("statFavsCount");
+  const profileOpenUnlockBtn = document.getElementById("profileOpenUnlockBtn");
+  const resetEventsDefaultBtn = document.getElementById("resetEventsDefaultBtn");
+
+  const unlockModal = document.getElementById("unlockModal");
+  const creatorCodeInput = document.getElementById("creatorCodeInput");
+  const creatorCodeError = document.getElementById("creatorCodeError");
+  const cancelUnlockBtn = document.getElementById("cancelUnlockBtn");
+  const confirmUnlockBtn = document.getElementById("confirmUnlockBtn");
+
+  // ===================== SINCRONIZACIÓN DE ALTURA SUPERIOR =====================
+  function syncTopOffset() {
+    const headerH = topHeader ? topHeader.offsetHeight : 54;
+    const playerH = topPlayerFixed ? topPlayerFixed.offsetHeight : 265;
+    document.documentElement.style.setProperty("--header-height", headerH + "px");
+    if (mainContent) {
+      mainContent.style.paddingTop = (headerH + playerH) + "px";
+    }
+  }
+
+  window.addEventListener("resize", syncTopOffset);
+
+  // ===================== PERSISTENCIA =====================
+  function saveFavorites() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(state.favorites));
+    } catch (_) {}
+    updateStatsUI();
+  }
+
+  function saveEvents() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.EVENTS, JSON.stringify(state.events));
+    } catch (_) {}
+    updateStatsUI();
+  }
+
+  function isFavorite(favKey) {
+    return state.favorites.includes(favKey);
+  }
+
+  function toggleFavorite(favKey) {
+    if (!favKey) return;
+    const idx = state.favorites.indexOf(favKey);
+    if (idx >= 0) {
+      state.favorites.splice(idx, 1);
+    } else {
+      state.favorites.push(favKey);
+    }
+    saveFavorites();
+    syncPlayerFavButton();
+    renderRows();
+  }
+
+  function updateStatsUI() {
+    if (statChannelsCount) statChannelsCount.textContent = String(CHANNELS.length);
+    if (statEventsCount) statEventsCount.textContent = String(state.events.length);
+    if (statFavsCount) statFavsCount.textContent = String(state.favorites.length);
+  }
+
+  // ===================== ESTADO TEMPORAL DE EVENTOS =====================
+  function parseDateTimeMinutes(dateStr, timeStr) {
+    if (!timeStr) return null;
+    const parts = String(timeStr).trim().split(":");
+    if (parts.length < 2) return null;
+    const hh = parseInt(parts[0], 10);
+    const mm = parseInt(parts[1], 10);
+    if (Number.isNaN(hh) || Number.isNaN(mm)) return null;
+    return hh * 60 + mm;
+  }
+
+  function getEventStatus(ev) {
+    const now = new Date();
+    const todayIso = now.getFullYear() + "-" +
+      String(now.getMonth() + 1).padStart(2, "0") + "-" +
+      String(now.getDate()).padStart(2, "0");
+
+    const startMin = parseDateTimeMinutes(ev.date, ev.startTime);
+    const endMin = parseDateTimeMinutes(ev.date, ev.endTime);
+    const nowMin = now.getHours() * 60 + now.getMinutes();
+
+    if (ev.date && ev.date < todayIso) return "FINISHED";
+    if (ev.date && ev.date > todayIso) return "UPCOMING";
+
+    if (startMin !== null) {
+      let effectiveEnd = endMin !== null ? endMin : startMin + 120;
+      if (effectiveEnd <= startMin) {
+        effectiveEnd += 24 * 60;
+      }
+      if (nowMin < startMin) return "UPCOMING";
+      if (nowMin >= startMin && nowMin <= effectiveEnd) return "LIVE";
+      return "FINISHED";
+    }
+    return "LIVE";
+  }
+
+  function getStatusLabel(status) {
+    if (status === "LIVE") return "EN VIVO";
+    if (status === "UPCOMING") return "PRÓXIMAMENTE";
+    return "FINALIZADO";
+  }
+
+  // ===================== CONVERSIÓN URL GITHUB =====================
+  function normalizeGithubRawUrl(rawInput) {
+    const trimmed = (rawInput || "").trim();
+    if (!trimmed) return "";
+
+    try {
+      const urlObj = new URL(trimmed);
+      if (urlObj.hostname === "raw.githubusercontent.com") {
+        return urlObj.toString();
+      }
+      if (urlObj.hostname === "github.com") {
+        // Formato: /owner/repo/blob/branch/path/to/file.json
+        const segments = urlObj.pathname.split("/").filter(Boolean);
+        const typeIdx = segments.findIndex(seg => seg === "blob" || seg === "raw" || seg === "tree");
+        if (segments.length >= 5 && typeIdx >= 2) {
+          const owner = segments[0];
+          const repo = segments[1];
+          const branch = segments[typeIdx + 1];
+          const filePath = segments.slice(typeIdx + 2).join("/");
+          if (owner && repo && branch && filePath) {
+            return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${filePath}`;
+          }
+        }
+      }
+      return urlObj.toString();
+    } catch (_) {
+      return trimmed;
+    }
+  }
+
+  async function handleSyncFromGithub() {
+    if (!state.creatorUnlocked) {
+      openUnlockModal();
+      return;
+    }
+
+    const inputVal = githubJsonUrlInput.value.trim();
+    const targetUrl = normalizeGithubRawUrl(inputVal);
+    if (!targetUrl) {
+      setSyncStatus("Ingresa una URL válida de GitHub (.json).", "error");
+      return;
+    }
+
+    state.githubUrl = inputVal;
+    try {
+      localStorage.setItem(STORAGE_KEYS.GITHUB_URL, inputVal);
+    } catch (_) {}
+
+    syncGithubBtn.disabled = true;
+    setSyncStatus("Sincronizando eventos desde GitHub...", "");
+
+    try {
+      const response = await fetch(targetUrl, { cache: "no-store" });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      const data = await response.json();
+      const list = Array.isArray(data) ? data : (Array.isArray(data.events) ? data.events : null);
+      if (!list || list.length === 0) {
+        throw new Error("El JSON no contiene un arreglo de eventos válido.");
+      }
+
+      const normalizedEvents = list.map((item, idx) => ({
+        id: item.id || `evt-sync-${idx}-${Date.now()}`,
+        team1: item.team1 || "Equipo 1",
+        team2: item.team2 || "Equipo 2",
+        logo1: item.logo1 || "",
+        logo2: item.logo2 || "",
+        competition: item.competition || "Evento Deportivo",
+        score: item.score || "",
+        date: item.date || "",
+        startTime: item.startTime || "",
+        endTime: item.endTime || "",
+        signals: Array.isArray(item.signals) && item.signals.length > 0
+          ? item.signals.filter(s => s && s.url)
+          : (item.url ? [{ label: "Señal 1", url: item.url }] : [])
+      })).filter(ev => ev.signals.length > 0);
+
+      if (normalizedEvents.length === 0) {
+        throw new Error("No se encontraron señales reproducibles en el JSON.");
+      }
+
+      state.events = normalizedEvents;
+      saveEvents();
+      renderPills();
+      renderRows();
+      setSyncStatus(`Sincronizados ${normalizedEvents.length} eventos correctamente.`, "success");
+    } catch (err) {
+      setSyncStatus(`Error al sincronizar: ${err.message || "Revisa la URL o permisos del repositorio."}`, "error");
+    } finally {
+      syncGithubBtn.disabled = false;
+    }
+  }
+
+  function setSyncStatus(msg, type) {
+    if (!syncStatusText) return;
+    syncStatusText.textContent = msg || "";
+    syncStatusText.className = "sync-status" + (type ? ` ${type}` : "");
+  }
+
+  // ===================== CONTROL ACCESO CREADOR (301418) =====================
+  function updateCreatorLockUI() {
+    const unlocked = !!state.creatorUnlocked;
+    if (creatorLockBadge) {
+      creatorLockBadge.textContent = unlocked ? "DESBLOQUEADO" : "BLOQUEADO";
+      creatorLockBadge.className = "lock-badge " + (unlocked ? "unlocked" : "locked");
+    }
+    if (syncLockedBox) {
+      syncLockedBox.style.display = unlocked ? "none" : "flex";
+    }
+    if (syncUnlockedForm) {
+      syncUnlockedForm.classList.toggle("active", unlocked);
+    }
+    if (githubJsonUrlInput && state.githubUrl && !githubJsonUrlInput.value) {
+      githubJsonUrlInput.value = state.githubUrl;
+    }
+  }
+
+  function openUnlockModal() {
+    if (!unlockModal) return;
+    creatorCodeInput.value = "";
+    creatorCodeError.textContent = "";
+    unlockModal.classList.add("open");
+    setTimeout(() => creatorCodeInput.focus(), 60);
+  }
+
+  function closeUnlockModal() {
+    if (!unlockModal) return;
+    unlockModal.classList.remove("open");
+    creatorCodeError.textContent = "";
+  }
+
+  function verifyCreatorCode() {
+    const entered = (creatorCodeInput.value || "").trim();
+    if (entered === CREATOR_ACCESS_CODE) {
+      state.creatorUnlocked = true;
+      try {
+        localStorage.setItem(STORAGE_KEYS.CREATOR_UNLOCKED, "true");
+      } catch (_) {}
+      closeUnlockModal();
+      updateCreatorLockUI();
+      setSyncStatus("Acceso del creador verificado. Ya puedes sincronizar desde GitHub.", "success");
+    } else {
+      creatorCodeError.textContent = "Código incorrecto. Solo el creador puede desbloquear.";
+    }
+  }
+
+  function lockCreatorAccess() {
+    state.creatorUnlocked = false;
+    try {
+      localStorage.setItem(STORAGE_KEYS.CREATOR_UNLOCKED, "false");
+    } catch (_) {}
+    updateCreatorLockUI();
+    setSyncStatus("Sincronización bloqueada.", "");
+  }
+
+  // ===================== REPRODUCTOR SUPERIOR =====================
+  function isEventsSectionActive() {
+    return state.activePill === "Eventos" || state.activePill.startsWith("COMP:");
+  }
+
+  function syncPlayerFavButton() {
+    if (!favPlayerBtn) return;
+    if (!state.activeItem || !state.activeItem.favKey) {
+      favPlayerBtn.classList.remove("fav-active");
+      return;
+    }
+    favPlayerBtn.classList.toggle("fav-active", isFavorite(state.activeItem.favKey));
+  }
+
+  function renderSignalsStrip(ev, activeSigIdx) {
+    if (!signalsStrip || !signalsButtonsContainer) return;
+    if (!ev || !Array.isArray(ev.signals) || ev.signals.length === 0) {
+      signalsStrip.classList.remove("visible");
+      signalsButtonsContainer.innerHTML = "";
+      syncTopOffset();
+      return;
+    }
+
+    signalsStrip.classList.add("visible");
+    signalsButtonsContainer.innerHTML = "";
+
+    ev.signals.forEach((sig, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "signal-chip" + (idx === activeSigIdx ? " active" : "");
+      btn.textContent = sig.label || `Señal ${idx + 1}`;
+      btn.addEventListener("click", () => {
+        playEvent(ev, idx);
+      });
+      signalsButtonsContainer.appendChild(btn);
+    });
+
+    syncTopOffset();
+  }
+
+  function loadStreamUrl(url, title, subtitle, metaObj) {
+    if (!url) return;
+    state.activeItem = {
+      ...metaObj,
+      url
+    };
+
+    playerPlaceholder.classList.add("hidden");
+    videoIframe.classList.add("active");
+    videoIframe.src = url;
+
+    nowPlayingTitle.textContent = title || "Transmisión en vivo";
+    nowPlayingSub.textContent = subtitle || "STREAM PLAY";
+    playBtn.classList.add("play-active");
+
+    syncPlayerFavButton();
+    renderRows();
+  }
+
+  function playChannel(channelIndex) {
+    const ch = CHANNELS[channelIndex];
+    if (!ch) return;
+
+    renderSignalsStrip(null, 0);
+    loadStreamUrl(
+      ch.url,
+      ch.name,
+      `Canal TV • ${ch.category}`,
+      {
+        kind: "channel",
+        index: channelIndex,
+        signalIndex: 0,
+        title: ch.name,
+        subtitle: `Canal TV • ${ch.category}`,
+        favKey: `ch:${ch.name}`
+      }
+    );
+  }
+
+  function playEvent(ev, signalIndex = 0) {
+    if (!ev || !Array.isArray(ev.signals) || ev.signals.length === 0) return;
+    const safeIdx = Math.max(0, Math.min(signalIndex, ev.signals.length - 1));
+    const sig = ev.signals[safeIdx];
+    const eventIdx = state.events.findIndex(item => item.id === ev.id);
+
+    renderSignalsStrip(ev, safeIdx);
+    const scheduleInfo = [ev.competition, ev.startTime && ev.endTime ? `${ev.startTime} - ${ev.endTime}` : ev.startTime, sig.label || `Señal ${safeIdx + 1}`]
+      .filter(Boolean)
+      .join(" • ");
+
+    loadStreamUrl(
+      sig.url,
+      `${ev.team1} vs ${ev.team2}`,
+      scheduleInfo,
+      {
+        kind: "event",
+        index: eventIdx >= 0 ? eventIdx : 0,
+        signalIndex: safeIdx,
+        title: `${ev.team1} vs ${ev.team2}`,
+        subtitle: scheduleInfo,
+        favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`
+      }
+    );
+  }
+
+  function handlePlayButtonClick() {
+    if (state.activeItem && state.activeItem.url) {
+      videoIframe.classList.add("active");
+      playerPlaceholder.classList.add("hidden");
+      if (!videoIframe.src || videoIframe.src === "about:blank") {
+        videoIframe.src = state.activeItem.url;
+      }
+      playBtn.classList.add("play-active");
+      return;
+    }
+
+    if (state.visibleItems.length > 0) {
+      const first = state.visibleItems[0];
+      if (first.kind === "channel") {
+        playChannel(first.channelIndex);
+      } else if (first.kind === "event") {
+        playEvent(first.eventData, 0);
+      }
+    } else if (CHANNELS.length > 0) {
+      playChannel(0);
+    }
+  }
+
+  function stepAdjacentItem(delta) {
+    if (state.visibleItems.length > 0 && state.activeItem) {
+      const currentPos = state.visibleItems.findIndex(item => {
+        if (state.activeItem.kind === "channel" && item.kind === "channel") {
+          return item.channelIndex === state.activeItem.index;
+        }
+        if (state.activeItem.kind === "event" && item.kind === "event") {
+          return item.eventData.id === state.activeItem.favKey.replace(/^ev:/, "") ||
+            `${item.eventData.team1} vs ${item.eventData.team2}` === state.activeItem.title;
+        }
+        return false;
+      });
+
+      if (currentPos >= 0) {
+        const nextPos = (currentPos + delta + state.visibleItems.length) % state.visibleItems.length;
+        const target = state.visibleItems[nextPos];
+        if (target.kind === "channel") {
+          playChannel(target.channelIndex);
+        } else {
+          playEvent(target.eventData, 0);
+        }
+        return;
+      }
+    }
+
+    if (state.activeItem && state.activeItem.kind === "channel") {
+      const nextChIdx = (state.activeItem.index + delta + CHANNELS.length) % CHANNELS.length;
+      playChannel(nextChIdx);
+    } else if (state.events.length > 0) {
+      const curEvIdx = Math.max(0, state.activeItem ? state.activeItem.index : 0);
+      const nextEvIdx = (curEvIdx + delta + state.events.length) % state.events.length;
+      playEvent(state.events[nextEvIdx], 0);
+    }
+  }
+
+  function reloadCurrentStream() {
+    if (!state.activeItem || !state.activeItem.url) return;
+    const currentUrl = state.activeItem.url;
+    videoIframe.src = "";
+    requestAnimationFrame(() => {
+      videoIframe.src = currentUrl;
+      videoIframe.classList.add("active");
+      playerPlaceholder.classList.add("hidden");
+      playBtn.classList.add("play-active");
+    });
+  }
+
+  function stopPlayback() {
+    videoIframe.src = "";
+    videoIframe.classList.remove("active");
+    playerPlaceholder.classList.remove("hidden");
+    playBtn.classList.remove("play-active");
+    nowPlayingTitle.textContent = "Transmisión detenida";
+    nowPlayingSub.textContent = "Selecciona un canal o evento para reproducir";
+    state.activeItem = null;
+    renderSignalsStrip(null, 0);
+    syncPlayerFavButton();
+    renderRows();
+  }
+
+  function togglePlayerFullscreen() {
+    if (!document.fullscreenElement) {
+      if (playerStage && playerStage.requestFullscreen) {
+        playerStage.requestFullscreen().catch(() => {});
+      }
+    } else if (document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
+
+  // ===================== PÍLDORAS Y FILTROS (SEPARACIÓN ESTRICTA) =====================
+  function getUniqueCompetitions() {
+    const set = new Set();
+    state.events.forEach(ev => {
+      if (ev.competition && String(ev.competition).trim()) {
+        set.add(String(ev.competition).trim());
+      }
+    });
+    return Array.from(set);
+  }
+
+  function renderPills() {
+    if (!pillsBar) return;
+    pillsBar.innerHTML = "";
+
+    const pillDefs = [
+      { id: "ChannelList", label: "ChannelList" },
+      { id: "Eventos", label: `Eventos (${state.events.length})` }
+    ];
+
+    CHANNEL_CATEGORIES.forEach(cat => {
+      pillDefs.push({ id: cat, label: cat });
+    });
+
+    getUniqueCompetitions().forEach(comp => {
+      pillDefs.push({ id: `COMP:${comp}`, label: comp });
+    });
+
+    pillDefs.forEach(def => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "pill-btn" + (state.activePill === def.id ? " active" : "");
+      btn.textContent = def.label;
+      btn.dataset.pill = def.id;
+      btn.addEventListener("click", () => {
+        state.activePill = def.id;
+        renderPills();
+        updateSectionVisibility();
+        renderRows();
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      });
+      pillsBar.appendChild(btn);
+    });
+  }
+
+  function updateSectionVisibility() {
+    const eventsActive = isEventsSectionActive() && state.primaryTab === "categoria";
+    if (syncPanel) {
+      syncPanel.classList.toggle("visible", eventsActive);
+    }
+    if (eventSubfilters) {
+      eventSubfilters.classList.toggle("visible", eventsActive);
+    }
+    if (headerCountBadge) {
+      if (eventsActive) {
+        headerCountBadge.textContent = `${state.events.length} Eventos`;
+      } else {
+        headerCountBadge.textContent = `${CHANNELS.length} Canales`;
+      }
+    }
+    syncTopOffset();
+  }
+
+  // ===================== RENDERIZADO DE FILAS NUMERADAS SIN LOGOTIPOS =====================
+  function buildFilteredItems() {
+    const q = (state.searchQuery || "").trim().toLowerCase();
+
+    // Pestaña Favoritos: muestra canales y eventos marcados como favoritos
+    if (state.primaryTab === "favoritos") {
+      const favList = [];
+
+      CHANNELS.forEach((ch, idx) => {
+        const favKey = `ch:${ch.name}`;
+        if (!isFavorite(favKey)) return;
+        const matchesQ = !q ||
+          ch.name.toLowerCase().includes(q) ||
+          ch.category.toLowerCase().includes(q);
+        if (matchesQ) {
+          favList.push({
+            kind: "channel",
+            channelIndex: idx,
+            title: ch.name,
+            subtitle: `Canal TV • ${ch.category}`,
+            favKey,
+            onPlay: () => playChannel(idx)
+          });
+        }
+      });
+
+      state.events.forEach(ev => {
+        const favKey = `ev:${ev.id || `${ev.team1}-${ev.team2}`}`;
+        if (!isFavorite(favKey)) return;
+        const status = getEventStatus(ev);
+        const signalsText = (ev.signals || []).map(s => s.label).join(" ");
+        const matchesQ = !q ||
+          `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) ||
+          (ev.competition || "").toLowerCase().includes(q) ||
+          signalsText.toLowerCase().includes(q);
+        if (matchesQ) {
+          favList.push({
+            kind: "event",
+            eventData: ev,
+            status,
+            title: `${ev.team1} vs ${ev.team2}`,
+            subtitle: `${ev.competition || "Evento"} • ${ev.startTime || ""}${ev.endTime ? ` - ${ev.endTime}` : ""}`,
+            favKey,
+            onPlay: () => playEvent(ev, 0)
+          });
+        }
+      });
+
+      return favList;
+    }
+
+    // Pestaña Categoría: SEPARACIÓN ESTRICTA entre Canales y Eventos
+    if (state.activePill === "Eventos" || state.activePill.startsWith("COMP:")) {
+      const selectedComp = state.activePill.startsWith("COMP:")
+        ? state.activePill.slice(5)
+        : null;
+
+      return state.events
+        .filter(ev => {
+          if (selectedComp && ev.competition !== selectedComp) return false;
+          const status = getEventStatus(ev);
+          if (state.eventStatusFilter !== "all" && status !== state.eventStatusFilter) {
+            return false;
+          }
+          if (!q) return true;
+          const signalsText = (ev.signals || []).map(s => s.label).join(" ");
+          return `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) ||
+            (ev.competition || "").toLowerCase().includes(q) ||
+            signalsText.toLowerCase().includes(q);
+        })
+        .map(ev => {
+          const status = getEventStatus(ev);
+          const sigCount = Array.isArray(ev.signals) ? ev.signals.length : 0;
+          const timeStr = ev.startTime && ev.endTime ? `${ev.startTime} - ${ev.endTime}` : (ev.startTime || "");
+          return {
+            kind: "event",
+            eventData: ev,
+            status,
+            title: `${ev.team1} vs ${ev.team2}`,
+            subtitle: `${ev.competition || "Evento"}${timeStr ? ` • ${timeStr}` : ""} • ${sigCount} ${sigCount === 1 ? "señal" : "señales"}`,
+            favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`,
+            onPlay: () => playEvent(ev, 0)
+          };
+        });
+    }
+
+    // Vista de Canales (ChannelList o una categoría específica de canales)
+    const selectedCategory = state.activePill === "ChannelList" ? null : state.activePill;
+
+    return CHANNELS
+      .map((ch, idx) => ({ ch, idx }))
+      .filter(({ ch }) => {
+        if (selectedCategory && ch.category !== selectedCategory) return false;
+        if (!q) return true;
+        return ch.name.toLowerCase().includes(q) || ch.category.toLowerCase().includes(q);
+      })
+      .map(({ ch, idx }) => ({
+        kind: "channel",
+        channelIndex: idx,
+        title: ch.name,
+        subtitle: `TV en vivo • ${ch.category}`,
+        favKey: `ch:${ch.name}`,
+        onPlay: () => playChannel(idx)
+      }));
+  }
+
+  function renderRows() {
+    if (!rowsList) return;
+    const items = buildFilteredItems();
+    state.visibleItems = items;
+    rowsList.innerHTML = "";
+
+    if (items.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = state.primaryTab === "favoritos"
+        ? "No tienes canales ni eventos guardados en Favoritos."
+        : "No se encontraron resultados con el filtro actual.";
+      rowsList.appendChild(empty);
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+
+    items.forEach((item, index) => {
+      const row = document.createElement("div");
+      row.className = "stream-row";
+
+      const isCurrentPlaying = !!(
+        state.activeItem &&
+        state.activeItem.favKey &&
+        state.activeItem.favKey === item.favKey
+      );
+      if (isCurrentPlaying) {
+        row.classList.add("playing");
+      }
+
+      const numStr = String(index + 1).padStart(3, "0");
+
+      const indexEl = document.createElement("span");
+      indexEl.className = "row-index";
+      indexEl.textContent = numStr;
+
+      const infoEl = document.createElement("div");
+      infoEl.className = "row-info";
+
+      const titleEl = document.createElement("div");
+      titleEl.className = "row-title";
+      titleEl.textContent = item.title;
+
+      const subEl = document.createElement("div");
+      subEl.className = "row-subtitle";
+
+      if (item.kind === "event" && item.status) {
+        const badge = document.createElement("span");
+        badge.className = "status-tag " + (
+          item.status === "LIVE"
+            ? "status-live"
+            : item.status === "UPCOMING"
+              ? "status-upcoming"
+              : "status-finished"
+        );
+        badge.textContent = getStatusLabel(item.status);
+        subEl.appendChild(badge);
+      }
+
+      const subText = document.createElement("span");
+      subText.textContent = item.subtitle;
+      subEl.appendChild(subText);
+
+      infoEl.appendChild(titleEl);
+      infoEl.appendChild(subEl);
+
+      const actionsEl = document.createElement("div");
+      actionsEl.className = "row-actions";
+
+      const favBtn = document.createElement("button");
+      favBtn.type = "button";
+      const favActive = isFavorite(item.favKey);
+      favBtn.className = "fav-row-btn" + (favActive ? " active" : "");
+      favBtn.textContent = favActive ? "★" : "☆";
+      favBtn.title = favActive ? "Quitar de favoritos" : "Agregar a favoritos";
+      favBtn.setAttribute("aria-label", favBtn.title);
+      favBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleFavorite(item.favKey);
+      });
+
+      const arrowBtn = document.createElement("button");
+      arrowBtn.type = "button";
+      arrowBtn.className = "arrow-circle-btn";
+      arrowBtn.textContent = "→";
+      arrowBtn.title = "Reproducir";
+      arrowBtn.setAttribute("aria-label", `Reproducir ${item.title}`);
+      arrowBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        item.onPlay();
+      });
+
+      actionsEl.appendChild(favBtn);
+      actionsEl.appendChild(arrowBtn);
+
+      row.appendChild(indexEl);
+      row.appendChild(infoEl);
+      row.appendChild(actionsEl);
+
+      row.addEventListener("click", () => {
+        item.onPlay();
+      });
+
+      fragment.appendChild(row);
+    });
+
+    rowsList.appendChild(fragment);
+  }
+
+  // ===================== NAVEGACIÓN INFERIOR Y PESTAÑAS =====================
+  function setBottomNav(navName) {
+    state.bottomNav = navName;
+    document.querySelectorAll(".bottom-tab").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.nav === navName);
+    });
+
+    if (navName === "perfil") {
+      tvExplorerView.style.display = "none";
+      profileView.classList.add("active");
+      updateStatsUI();
+    } else {
+      profileView.classList.remove("active");
+      tvExplorerView.style.display = "block";
+      if (navName === "tv") {
+        state.primaryTab = "categoria";
+        if (isEventsSectionActive()) {
+          state.activePill = "ChannelList";
+          renderPills();
+        }
+        tabCategoria.classList.add("active");
+        tabFavoritos.classList.remove("active");
+      }
+      updateSectionVisibility();
+      renderRows();
+    }
+    syncTopOffset();
+  }
+
+  function setPrimaryTab(tabName) {
+    state.primaryTab = tabName;
+    tabCategoria.classList.toggle("active", tabName === "categoria");
+    tabFavoritos.classList.toggle("active", tabName === "favoritos");
+    updateSectionVisibility();
+    renderRows();
+  }
+
+  // ===================== ESCUCHADORES DE EVENTOS =====================
+  tabCategoria.addEventListener("click", () => setPrimaryTab("categoria"));
+  tabFavoritos.addEventListener("click", () => setPrimaryTab("favoritos"));
+
+  searchInput.addEventListener("input", (e) => {
+    state.searchQuery = e.target.value;
+    searchClearBtn.classList.toggle("visible", state.searchQuery.length > 0);
+    renderRows();
+  });
+
+  searchClearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    state.searchQuery = "";
+    searchClearBtn.classList.remove("visible");
+    renderRows();
+  });
+
+  eventSubfilters.addEventListener("click", (e) => {
+    const chip = e.target.closest(".subfilter-chip");
+    if (!chip) return;
+    state.eventStatusFilter = chip.dataset.status || "all";
+    eventSubfilters.querySelectorAll(".subfilter-chip").forEach(el => {
+      el.classList.toggle("active", el === chip);
+    });
+    renderRows();
+  });
+
+  document.querySelectorAll(".bottom-tab").forEach(btn => {
+    btn.addEventListener("click", () => {
+      setBottomNav(btn.dataset.nav);
+    });
+  });
+
+  prevBtn.addEventListener("click", () => stepAdjacentItem(-1));
+  playBtn.addEventListener("click", handlePlayButtonClick);
+  nextBtn.addEventListener("click", () => stepAdjacentItem(1));
+  reloadBtn.addEventListener("click", reloadCurrentStream);
+  stopBtn.addEventListener("click", stopPlayback);
+  fullscreenBtn.addEventListener("click", togglePlayerFullscreen);
+
+  favPlayerBtn.addEventListener("click", () => {
+    if (state.activeItem && state.activeItem.favKey) {
+      toggleFavorite(state.activeItem.favKey);
+    }
+  });
+
+  openUnlockModalBtn.addEventListener("click", openUnlockModal);
+  profileOpenUnlockBtn.addEventListener("click", () => {
+    setBottomNav("inicio");
+    state.activePill = "Eventos";
+    state.primaryTab = "categoria";
+    tabCategoria.classList.add("active");
+    tabFavoritos.classList.remove("active");
+    renderPills();
+    updateSectionVisibility();
+    renderRows();
+    openUnlockModal();
+  });
+
+  lockCreatorBtn.addEventListener("click", lockCreatorAccess);
+  cancelUnlockBtn.addEventListener("click", closeUnlockModal);
+  confirmUnlockBtn.addEventListener("click", verifyCreatorCode);
+
+  creatorCodeInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      verifyCreatorCode();
+    } else if (e.key === "Escape") {
+      closeUnlockModal();
+    }
+  });
+
+  unlockModal.addEventListener("click", (e) => {
+    if (e.target === unlockModal) {
+      closeUnlockModal();
+    }
+  });
+
+  syncGithubBtn.addEventListener("click", handleSyncFromGithub);
+  githubJsonUrlInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      handleSyncFromGithub();
+    }
+  });
+
+  resetEventsDefaultBtn.addEventListener("click", () => {
+    state.events = DEFAULT_EVENTS.slice();
+    saveEvents();
+    renderPills();
+    renderRows();
+    setSyncStatus("Se restauraron los 30 eventos base.", "success");
+  });
+
+  // ===================== INICIALIZACIÓN =====================
+  updateCreatorLockUI();
+  updateStatsUI();
+  renderPills();
+  updateSectionVisibility();
+  renderRows();
+  syncTopOffset();
+})();
+</script>
+</body>
+</html>
