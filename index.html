@@ -914,7 +914,10 @@
 (function () {
   "use strict";
 
-  const REPO_EVENTS_URL = "./eventos%20(5).json";
+  const REPO_EVENTS_URLS = [
+    "./eventos.json",
+    "./eventos%20(5).json"
+  ];
   const FINISHED_RETENTION_MS = 30 * 60 * 1000;
   const AUTO_REFRESH_MS = 2 * 60 * 1000;
   const STATUS_TICK_MS = 30 * 1000;
@@ -1440,30 +1443,35 @@
   }
 
   async function fetchEventsFromRepository() {
-    const targetUrl = normalizeGithubRawUrl(REPO_EVENTS_URL);
-    if (!targetUrl) {
-      state.rawEvents = DEFAULT_EVENTS.slice();
-      state.repoSourceLabel = "Respaldo local";
-      evaluateAndPruneEvents();
-      return;
+    let loadedFromRepository = false;
+
+    for (const eventsUrl of REPO_EVENTS_URLS) {
+      const targetUrl = normalizeGithubRawUrl(eventsUrl);
+      if (!targetUrl) continue;
+
+      try {
+        const sep = targetUrl.includes("?") ? "&" : "?";
+        const response = await fetch(`${targetUrl}${sep}_t=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const json = await response.json();
+        const normalized = normalizeEventList(json);
+        if (!normalized) {
+          throw new Error("Formato JSON inválido");
+        }
+
+        state.rawEvents = normalized;
+        state.repoSourceLabel = "Repositorio sincronizado";
+        if (repoSyncBadge) repoSyncBadge.textContent = "REPO OK";
+        loadedFromRepository = true;
+        break;
+      } catch (_) {
+        // Probar el siguiente archivo disponible.
+      }
     }
 
-    try {
-      const sep = targetUrl.includes("?") ? "&" : "?";
-      const response = await fetch(`${targetUrl}${sep}_t=${Date.now()}`, { cache: "no-store" });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
-      }
-      const json = await response.json();
-      const normalized = normalizeEventList(json);
-      if (!normalized) {
-        throw new Error("Formato JSON inválido");
-      }
-
-      state.rawEvents = normalized;
-      state.repoSourceLabel = "Repositorio sincronizado";
-      if (repoSyncBadge) repoSyncBadge.textContent = "REPO OK";
-    } catch (_) {
+    if (!loadedFromRepository) {
       state.rawEvents = DEFAULT_EVENTS.slice();
       state.repoSourceLabel = "Respaldo local";
       if (repoSyncBadge) repoSyncBadge.textContent = "LOCAL";
