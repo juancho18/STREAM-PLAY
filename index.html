@@ -914,7 +914,7 @@
 
   // Ajusta esta URL al raw de tu repositorio (por ejemplo:
   // "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/eventos.json" o "./eventos.json")
-  const REPO_EVENTS_URL = "./eventos%20(5).json";
+  const REPO_EVENTS_URL = "./eventos.json";
   const FINISHED_RETENTION_MS = 30 * 60 * 1000; // 30 minutos tras finalizar
   const AUTO_REFRESH_MS = 2 * 60 * 1000; // Reconsulta el repo cada 2 minutos
   const STATUS_TICK_MS = 30 * 1000; // Reevalúa estados y purga caducados cada 30s
@@ -1402,27 +1402,68 @@
     }
   }
 
+  function splitEventTeams(item) {
+    if (item.team1 || item.team2) {
+      return {
+        team1: String(item.team1 || "Equipo 1").trim(),
+        team2: String(item.team2 || "Equipo 2").trim()
+      };
+    }
+    const rawTitle = String(item.evento || item.title || item.event || "").trim();
+    if (!rawTitle) {
+      return { team1: "Evento", team2: "En Vivo" };
+    }
+    const parts = rawTitle.split(/\s+(?:vs\.?|v\/?s|-)\s+/i);
+    if (parts.length >= 2) {
+      return {
+        team1: parts[0].trim(),
+        team2: parts.slice(1).join(" vs ").trim()
+      };
+    }
+    return { team1: rawTitle, team2: "" };
+  }
+
   function normalizeEventList(rawData) {
     const list = Array.isArray(rawData)
       ? rawData
-      : (rawData && Array.isArray(rawData.events) ? rawData.events : null);
+      : (rawData && Array.isArray(rawData.events)
+          ? rawData.events
+          : (rawData && Array.isArray(rawData.eventos) ? rawData.eventos : null));
 
     if (!list) return null;
 
     return list
       .map((item, idx) => {
-        const signals = Array.isArray(item.signals) && item.signals.length > 0
-          ? item.signals.filter(s => s && s.url)
-          : (item.url ? [{ label: "Señal 1", url: item.url }] : []);
+        const rawSignals = Array.isArray(item.signals) && item.signals.length > 0
+          ? item.signals
+          : (Array.isArray(item.canales) && item.canales.length > 0
+              ? item.canales.map((c, cIdx) => ({
+                  label: c.label || c.canal || c.nombre || `Señal ${cIdx + 1}`,
+                  url: c.url || c.href || ""
+                }))
+              : (item.url ? [{ label: "Señal 1", url: item.url }] : []));
+
+        const signals = rawSignals
+          .filter(s => s && typeof s.url === "string" && s.url.trim().length > 0)
+          .map((s, sIdx) => ({
+            label: String(s.label || `Señal ${sIdx + 1}`).trim(),
+            url: s.url.trim()
+          }));
+
+        const { team1, team2 } = splitEventTeams(item);
+        const startTime = String(item.startTime || item.hora || "").trim();
+        const endTime = String(item.endTime || "").trim();
+        const competition = String(item.competition || item.competicion || item.liga || "Agenda Deportiva").trim();
+        const date = String(item.date || item.fecha || "").trim();
 
         return {
-          id: item.id || `evt-${idx}-${item.team1 || "a"}-${item.team2 || "b"}`,
-          team1: item.team1 || "Equipo 1",
-          team2: item.team2 || "Equipo 2",
-          competition: item.competition || "Evento Deportivo",
-          date: item.date || "",
-          startTime: item.startTime || "",
-          endTime: item.endTime || "",
+          id: item.id || `evt-${idx}-${team1}-${team2}`,
+          team1,
+          team2,
+          competition,
+          date,
+          startTime,
+          endTime,
           signals
         };
       })
@@ -1574,13 +1615,13 @@
 
     loadStreamUrl(
       sig.url,
-      `${ev.team1} vs ${ev.team2}`,
+      ev.team2 ? `${ev.team1} vs ${ev.team2}` : ev.team1,
       scheduleInfo,
       {
         kind: "event",
         index: eventIdx >= 0 ? eventIdx : 0,
         signalIndex: safeIdx,
-        title: `${ev.team1} vs ${ev.team2}`,
+        title: ev.team2 ? `${ev.team1} vs ${ev.team2}` : ev.team1,
         subtitle: scheduleInfo,
         favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`
       }
@@ -1786,7 +1827,7 @@
             kind: "event",
             eventData: ev,
             status,
-            title: `${ev.team1} vs ${ev.team2}`,
+            title: ev.team2 ? `${ev.team1} vs ${ev.team2}` : ev.team1,
             subtitle: `${ev.competition || "Evento"} • ${ev.startTime || ""}${ev.endTime ? ` - ${ev.endTime}` : ""}`,
             favKey,
             onPlay: () => playEvent(ev, 0)
@@ -1823,7 +1864,7 @@
             kind: "event",
             eventData: ev,
             status,
-            title: `${ev.team1} vs ${ev.team2}`,
+            title: ev.team2 ? `${ev.team1} vs ${ev.team2}` : ev.team1,
             subtitle: `${ev.competition || "Evento"}${timeStr ? ` • ${timeStr}` : ""} • ${sigCount} ${sigCount === 1 ? "señal" : "señales"}`,
             favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`,
             onPlay: () => playEvent(ev, 0)
