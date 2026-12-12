@@ -518,6 +518,7 @@
     display: none;
     gap: 8px;
     align-items: center;
+    flex-wrap: wrap;
   }
 
   .sync-form-row.active {
@@ -1087,12 +1088,12 @@
       <!-- Panel de Sincronización GitHub Protegido por Código 301418 -->
       <div class="sync-panel" id="syncPanel">
         <div class="sync-header-row">
-          <span class="sync-title">Sincronización de Eventos (.json desde GitHub)</span>
+          <span class="sync-title">Importación de Eventos (.json)</span>
           <span class="lock-badge locked" id="creatorLockBadge">BLOQUEADO</span>
         </div>
 
         <div class="sync-locked-box" id="syncLockedBox">
-          <span class="sync-locked-desc">Solo el creador puede desbloquear y sincronizar eventos desde GitHub.</span>
+          <span class="sync-locked-desc">Solo el creador puede desbloquear e importar eventos.</span>
           <button class="unlock-btn" id="openUnlockModalBtn" type="button">Desbloquear</button>
         </div>
 
@@ -1104,6 +1105,8 @@
             placeholder="https://github.com/usuario/repo/blob/main/eventos.json"
           >
           <button class="sync-submit-btn" id="syncGithubBtn" type="button">Sincronizar</button>
+          <button class="sync-submit-btn" id="importEventsJsonBtn" type="button">Cargar archivo .json</button>
+          <input type="file" id="eventsJsonFileInput" accept=".json,application/json" hidden>
           <button class="lock-again-btn" id="lockCreatorBtn" type="button">Bloquear</button>
         </div>
 
@@ -1865,6 +1868,8 @@
   const lockCreatorBtn = document.getElementById("lockCreatorBtn");
   const githubJsonUrlInput = document.getElementById("githubJsonUrlInput");
   const syncGithubBtn = document.getElementById("syncGithubBtn");
+  const importEventsJsonBtn = document.getElementById("importEventsJsonBtn");
+  const eventsJsonFileInput = document.getElementById("eventsJsonFileInput");
   const syncStatusText = document.getElementById("syncStatusText");
 
   const eventSubfilters = document.getElementById("eventSubfilters");
@@ -2004,6 +2009,49 @@
     }
   }
 
+  function normalizeEventsData(data) {
+    const list = Array.isArray(data) ? data : (Array.isArray(data && data.events) ? data.events : null);
+    if (!list || list.length === 0) {
+      throw new Error("El JSON no contiene un arreglo de eventos válido.");
+    }
+
+    const normalizedEvents = list.map((item, idx) => {
+      if (!item || typeof item !== "object" || Array.isArray(item)) {
+        throw new Error(`El evento ${idx + 1} no tiene un formato válido.`);
+      }
+
+      return {
+        id: item.id || `evt-sync-${idx}-${Date.now()}`,
+        team1: item.team1 || "Equipo 1",
+        team2: item.team2 || "Equipo 2",
+        logo1: item.logo1 || "",
+        logo2: item.logo2 || "",
+        competition: item.competition || "Evento Deportivo",
+        score: item.score || "",
+        date: item.date || "",
+        startTime: item.startTime || "",
+        endTime: item.endTime || "",
+        signals: Array.isArray(item.signals) && item.signals.length > 0
+          ? item.signals.filter(s => s && s.url)
+          : (item.url ? [{ label: "Señal 1", url: item.url }] : [])
+      };
+    }).filter(ev => ev.signals.length > 0);
+
+    if (normalizedEvents.length === 0) {
+      throw new Error("No se encontraron señales reproducibles en el JSON.");
+    }
+    return normalizedEvents;
+  }
+
+  function replaceEventsFromJson(data, source) {
+    const normalizedEvents = normalizeEventsData(data);
+    state.events = normalizedEvents;
+    saveEvents();
+    renderPills();
+    renderRows();
+    setSyncStatus(`${normalizedEvents.length} eventos importados ${source}.`, "success");
+  }
+
   async function handleSyncFromGithub() {
     if (!state.creatorUnlocked) {
       openUnlockModal();
@@ -2031,40 +2079,34 @@
         throw new Error(`HTTP ${response.status}`);
       }
       const data = await response.json();
-      const list = Array.isArray(data) ? data : (Array.isArray(data.events) ? data.events : null);
-      if (!list || list.length === 0) {
-        throw new Error("El JSON no contiene un arreglo de eventos válido.");
-      }
-
-      const normalizedEvents = list.map((item, idx) => ({
-        id: item.id || `evt-sync-${idx}-${Date.now()}`,
-        team1: item.team1 || "Equipo 1",
-        team2: item.team2 || "Equipo 2",
-        logo1: item.logo1 || "",
-        logo2: item.logo2 || "",
-        competition: item.competition || "Evento Deportivo",
-        score: item.score || "",
-        date: item.date || "",
-        startTime: item.startTime || "",
-        endTime: item.endTime || "",
-        signals: Array.isArray(item.signals) && item.signals.length > 0
-          ? item.signals.filter(s => s && s.url)
-          : (item.url ? [{ label: "Señal 1", url: item.url }] : [])
-      })).filter(ev => ev.signals.length > 0);
-
-      if (normalizedEvents.length === 0) {
-        throw new Error("No se encontraron señales reproducibles en el JSON.");
-      }
-
-      state.events = normalizedEvents;
-      saveEvents();
-      renderPills();
-      renderRows();
-      setSyncStatus(`Sincronizados ${normalizedEvents.length} eventos correctamente.`, "success");
+      replaceEventsFromJson(data, "desde GitHub");
     } catch (err) {
       setSyncStatus(`Error al sincronizar: ${err.message || "Revisa la URL o permisos del repositorio."}`, "error");
     } finally {
       syncGithubBtn.disabled = false;
+    }
+  }
+
+  async function handleImportJsonFile(file) {
+    if (!file) return;
+    if (!state.creatorUnlocked) {
+      openUnlockModal();
+      return;
+    }
+
+    importEventsJsonBtn.disabled = true;
+    try {
+      if (!file.name.toLowerCase().endsWith(".json")) {
+        throw new Error("Selecciona un archivo con extensión .json.");
+      }
+      setSyncStatus("Importando eventos del archivo...", "");
+      const data = JSON.parse(await file.text());
+      replaceEventsFromJson(data, "desde el archivo");
+    } catch (err) {
+      setSyncStatus(`Error al importar archivo: ${err.message || "Verifica que el JSON sea válido."}`, "error");
+    } finally {
+      importEventsJsonBtn.disabled = false;
+      eventsJsonFileInput.value = "";
     }
   }
 
@@ -2723,6 +2765,10 @@
   });
 
   syncGithubBtn.addEventListener("click", handleSyncFromGithub);
+  importEventsJsonBtn.addEventListener("click", () => eventsJsonFileInput.click());
+  eventsJsonFileInput.addEventListener("change", () => {
+    handleImportJsonFile(eventsJsonFileInput.files && eventsJsonFileInput.files[0]);
+  });
   githubJsonUrlInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
