@@ -228,6 +228,8 @@
     align-items: center;
     gap: 5px;
     flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
   }
 
   .ctrl-btn {
@@ -794,8 +796,8 @@
         allowfullscreen
         frameborder="0"
         scrolling="no"
-        referrerpolicy="no-referrer"
-        sandbox="allow-scripts allow-same-origin allow-forms"
+        referrerpolicy="origin-when-cross-origin"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"
       ></iframe>
     </div>
 
@@ -912,16 +914,33 @@
 (function () {
   "use strict";
 
-  // Ajusta esta URL al raw de tu repositorio (por ejemplo:
-  // "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/eventos.json" o "./eventos.json")
-  const REPO_EVENTS_URL = "./eventos.json";
-  const FINISHED_RETENTION_MS = 30 * 60 * 1000; // 30 minutos tras finalizar
-  const AUTO_REFRESH_MS = 2 * 60 * 1000; // Reconsulta el repo cada 2 minutos
-  const STATUS_TICK_MS = 30 * 1000; // Reevalúa estados y purga caducados cada 30s
+  const REPO_EVENTS_URL = "./eventos%20(5).json";
+  const FINISHED_RETENTION_MS = 30 * 60 * 1000;
+  const AUTO_REFRESH_MS = 2 * 60 * 1000;
+  const STATUS_TICK_MS = 30 * 1000;
+
+  // Si el proveedor cambia de dominio espejo para los embeds, ajústalo aquí
+  // y se aplicará a todos los canales automáticamente sin tocar el arreglo CHANNELS.
+  const EMBED_MIRROR_OVERRIDE = ""; // Ej: "https://otro-dominio.ejemplo"
 
   const STORAGE_KEYS = {
     FAVS: "streamplay_favs_v1"
   };
+
+  function normalizeChannelUrl(rawUrl) {
+    if (!rawUrl) return "";
+    const override = (EMBED_MIRROR_OVERRIDE || "").trim().replace(/\/+$/, "");
+    if (!override) return rawUrl;
+    try {
+      const parsed = new URL(rawUrl, window.location.href);
+      const target = new URL(override);
+      parsed.protocol = target.protocol;
+      parsed.host = target.host;
+      return parsed.toString();
+    } catch (_) {
+      return rawUrl;
+    }
+  }
 
   // ===================== 113 CANALES MANTENIDOS =====================
   const CHANNELS = [
@@ -963,8 +982,8 @@
     { name: "DAZN F1", url: "https://embed.saohgdasregions.fun/embed2/daznf1.php", category: "Deportes" },
     { name: "DAZN La Liga", url: "https://embed.saohgdasregions.fun/embed2/daznlaliga.php", category: "Deportes" },
     { name: "Movistar Liga de Campeones", url: "https://embed.saohgdasregions.fun/embed2/movistarligadecampeones.php", category: "Deportes" },
-    { name: "Win Sports", url: "https://tvf90.com/online.php?stream=winsports", category: "Deportes" },
-    { name: "Win Sports Plus", url: "https://tvf90.com/online.php?stream=winsportsplus", category: "Deportes" },
+    { name: "Win Sports", url: "https://embed.saohgdasregions.fun/embed2/winsports.php", category: "Deportes" },
+    { name: "Win Sports Plus", url: "https://embed.saohgdasregions.fun/embed2/winsportsplus.php", category: "Deportes" },
     { name: "BeIN Sports Xtra", url: "https://embed.saohgdasregions.fun/embed2/beinsportsxtra.php", category: "Deportes" },
     { name: "Movistar La Liga", url: "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php", category: "Deportes" },
     { name: "NBA", url: "https://embed.saohgdasregions.fun/embed2/nba.php", category: "Deportes" },
@@ -1164,7 +1183,6 @@
     FINISHED: 3
   };
 
-  // ===================== ESTADO DE LA APLICACIÓN =====================
   function loadFavorites() {
     try {
       const raw = localStorage.getItem(STORAGE_KEYS.FAVS);
@@ -1189,7 +1207,6 @@
     visibleItems: []
   };
 
-  // ===================== ELEMENTOS DEL DOM =====================
   const topHeader = document.getElementById("topHeader");
   const topPlayerFixed = document.getElementById("topPlayerFixed");
   const mainContent = document.getElementById("mainContent");
@@ -1232,7 +1249,6 @@
   const statEventsCount = document.getElementById("statEventsCount");
   const statFavsCount = document.getElementById("statFavsCount");
 
-  // ===================== SINCRONIZACIÓN DE ALTURA SUPERIOR =====================
   function syncTopOffset() {
     const headerH = topHeader ? topHeader.offsetHeight : 54;
     const playerH = topPlayerFixed ? topPlayerFixed.offsetHeight : 265;
@@ -1244,7 +1260,6 @@
 
   window.addEventListener("resize", syncTopOffset);
 
-  // ===================== FAVORITOS =====================
   function saveFavorites() {
     try {
       localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(state.favorites));
@@ -1275,7 +1290,6 @@
     if (statFavsCount) statFavsCount.textContent = String(state.favorites.length);
   }
 
-  // ===================== TIEMPO, ESTADO Y EXPIRACIÓN (30 MIN) =====================
   function parseDateParts(dateStr, fallbackDate) {
     if (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(String(dateStr).trim())) {
       const [y, m, d] = String(dateStr).trim().split("-").map(Number);
@@ -1333,7 +1347,6 @@
       const { startMs, endMs } = computeEventWindow(ev, nowDate);
       const msSinceEnd = nowMs - endMs;
 
-      // Eliminar automáticamente después de 30 minutos de finalizado el evento
       if (msSinceEnd > FINISHED_RETENTION_MS) {
         continue;
       }
@@ -1355,12 +1368,10 @@
       });
     }
 
-    // Ordenar primero EN VIVO, luego PRÓXIMAMENTE, y por último FINALIZADOS
     processed.sort((a, b) => {
       const prioDiff = (STATUS_PRIORITY[a._status] || 99) - (STATUS_PRIORITY[b._status] || 99);
       if (prioDiff !== 0) return prioDiff;
       if (a._status === "FINISHED") {
-        // Entre finalizados, mostrar primero los que terminaron más recientemente
         return b._endMs - a._endMs;
       }
       return a._startMs - b._startMs;
@@ -1376,7 +1387,6 @@
     return "FINALIZADO";
   }
 
-  // ===================== CARGA AUTOMÁTICA DESDE REPOSITORIO =====================
   function normalizeGithubRawUrl(rawInput) {
     const trimmed = (rawInput || "").trim();
     if (!trimmed) return "";
@@ -1454,7 +1464,6 @@
       state.repoSourceLabel = "Repositorio sincronizado";
       if (repoSyncBadge) repoSyncBadge.textContent = "REPO OK";
     } catch (_) {
-      // Si el archivo remoto aún no existe o falla la red, usa el respaldo base sin bloquear la app
       state.rawEvents = DEFAULT_EVENTS.slice();
       state.repoSourceLabel = "Respaldo local";
       if (repoSyncBadge) repoSyncBadge.textContent = "LOCAL";
@@ -1464,7 +1473,6 @@
     evaluateAndPruneEvents();
     renderPills();
 
-    // Si la competición seleccionada ya no existe tras actualizar, volver a "Eventos"
     if (prevPill.startsWith("COMP:")) {
       const compName = prevPill.slice(5);
       const stillExists = state.events.some(ev => ev.competition === compName);
@@ -1478,7 +1486,6 @@
     renderRows();
   }
 
-  // ===================== REPRODUCTOR SUPERIOR =====================
   function isEventsSectionActive() {
     return state.activePill === "Eventos" || state.activePill.startsWith("COMP:");
   }
@@ -1541,9 +1548,10 @@
     const ch = CHANNELS[channelIndex];
     if (!ch) return;
 
+    const resolvedUrl = normalizeChannelUrl(ch.url);
     renderSignalsStrip(null, 0);
     loadStreamUrl(
-      ch.url,
+      resolvedUrl,
       ch.name,
       `Canal TV • ${ch.category}`,
       {
@@ -1680,7 +1688,6 @@
     }
   }
 
-  // ===================== PÍLDORAS Y FILTROS =====================
   function getUniqueCompetitions() {
     const set = new Set();
     state.events.forEach(ev => {
@@ -1747,7 +1754,6 @@
     syncTopOffset();
   }
 
-  // ===================== RENDERIZADO DE FILAS NUMERADAS SIN LOGOTIPOS =====================
   function buildFilteredItems() {
     const q = (state.searchQuery || "").trim().toLowerCase();
 
@@ -1960,7 +1966,6 @@
     rowsList.appendChild(fragment);
   }
 
-  // ===================== NAVEGACIÓN INFERIOR Y PESTAÑAS =====================
   function setBottomNav(navName) {
     state.bottomNav = navName;
     document.querySelectorAll(".bottom-tab").forEach(btn => {
@@ -1997,7 +2002,6 @@
     renderRows();
   }
 
-  // ===================== ESCUCHADORES DE EVENTOS =====================
   tabCategoria.addEventListener("click", () => setPrimaryTab("categoria"));
   tabFavoritos.addEventListener("click", () => setPrimaryTab("favoritos"));
 
@@ -2043,7 +2047,6 @@
     }
   });
 
-  // ===================== INICIALIZACIÓN Y CICLOS AUTOMÁTICOS =====================
   evaluateAndPruneEvents();
   renderPills();
   updateSectionVisibility();
