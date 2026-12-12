@@ -524,22 +524,6 @@
     display: flex;
   }
 
-  .sync-url-input {
-    flex: 1;
-    min-width: 0;
-    padding: 8px 10px;
-    border-radius: 8px;
-    border: 1px solid rgba(248, 113, 113, 0.28);
-    background: #0d0406;
-    color: #ffffff;
-    font-size: 12px;
-    outline: none;
-  }
-
-  .sync-url-input:focus {
-    border-color: #f43f5e;
-  }
-
   .sync-submit-btn {
     padding: 8px 13px;
     border-radius: 8px;
@@ -555,18 +539,6 @@
   .sync-submit-btn:disabled {
     opacity: 0.6;
     cursor: not-allowed;
-  }
-
-  .lock-again-btn {
-    padding: 8px 10px;
-    border-radius: 8px;
-    border: 1px solid rgba(248, 113, 113, 0.25);
-    background: #260b11;
-    color: #fecdd3;
-    font-size: 11px;
-    font-weight: 700;
-    cursor: pointer;
-    white-space: nowrap;
   }
 
   .sync-status {
@@ -1087,24 +1059,17 @@
       <!-- Panel de Sincronización GitHub Protegido por Código 301418 -->
       <div class="sync-panel" id="syncPanel">
         <div class="sync-header-row">
-          <span class="sync-title">Sincronización de Eventos (.json desde GitHub)</span>
+          <span class="sync-title">Sincronización de Eventos</span>
           <span class="lock-badge locked" id="creatorLockBadge">BLOQUEADO</span>
         </div>
 
         <div class="sync-locked-box" id="syncLockedBox">
-          <span class="sync-locked-desc">Solo el creador puede desbloquear y sincronizar eventos desde GitHub.</span>
+          <span class="sync-locked-desc">Solo el creador puede desbloquear y sincronizar el archivo de eventos del repositorio.</span>
           <button class="unlock-btn" id="openUnlockModalBtn" type="button">Desbloquear</button>
         </div>
 
         <div class="sync-form-row" id="syncUnlockedForm">
-          <input
-            type="url"
-            id="githubJsonUrlInput"
-            class="sync-url-input"
-            placeholder="https://github.com/usuario/repo/blob/main/eventos.json"
-          >
           <button class="sync-submit-btn" id="syncGithubBtn" type="button">Sincronizar</button>
-          <button class="lock-again-btn" id="lockCreatorBtn" type="button">Bloquear</button>
         </div>
 
         <div class="sync-status" id="syncStatusText"></div>
@@ -1198,9 +1163,9 @@
   const STORAGE_KEYS = {
     FAVS: "streamplay_favs_v1",
     EVENTS: "streamplay_events_v1",
-    GITHUB_URL: "streamplay_github_url_v1",
     CREATOR_UNLOCKED: "streamplay_creator_unlocked_v1"
   };
+  const EVENTS_JSON_URL = "./eventos%20(5).json";
 
   // ===================== 113 CANALES MANTENIDOS =====================
   const CHANNELS = [
@@ -1820,7 +1785,6 @@
     events: loadEvents(),
     favorites: loadFavorites(),
     creatorUnlocked: localStorage.getItem(STORAGE_KEYS.CREATOR_UNLOCKED) === "true",
-    githubUrl: localStorage.getItem(STORAGE_KEYS.GITHUB_URL) || "",
     activeItem: null, // { kind: "channel"|"event", index: number, signalIndex: number, title: string, subtitle: string, url: string, favKey: string }
     visibleItems: []
   };
@@ -1862,8 +1826,6 @@
   const syncLockedBox = document.getElementById("syncLockedBox");
   const syncUnlockedForm = document.getElementById("syncUnlockedForm");
   const openUnlockModalBtn = document.getElementById("openUnlockModalBtn");
-  const lockCreatorBtn = document.getElementById("lockCreatorBtn");
-  const githubJsonUrlInput = document.getElementById("githubJsonUrlInput");
   const syncGithubBtn = document.getElementById("syncGithubBtn");
   const syncStatusText = document.getElementById("syncStatusText");
 
@@ -1974,59 +1936,17 @@
     return "FINALIZADO";
   }
 
-  // ===================== CONVERSIÓN URL GITHUB =====================
-  function normalizeGithubRawUrl(rawInput) {
-    const trimmed = (rawInput || "").trim();
-    if (!trimmed) return "";
-
-    try {
-      const urlObj = new URL(trimmed);
-      if (urlObj.hostname === "raw.githubusercontent.com") {
-        return urlObj.toString();
-      }
-      if (urlObj.hostname === "github.com") {
-        // Formato: /owner/repo/blob/branch/path/to/file.json
-        const segments = urlObj.pathname.split("/").filter(Boolean);
-        const typeIdx = segments.findIndex(seg => seg === "blob" || seg === "raw" || seg === "tree");
-        if (segments.length >= 5 && typeIdx >= 2) {
-          const owner = segments[0];
-          const repo = segments[1];
-          const branch = segments[typeIdx + 1];
-          const filePath = segments.slice(typeIdx + 2).join("/");
-          if (owner && repo && branch && filePath) {
-            return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${filePath}`;
-          }
-        }
-      }
-      return urlObj.toString();
-    } catch (_) {
-      return trimmed;
-    }
-  }
-
   async function handleSyncFromGithub() {
     if (!state.creatorUnlocked) {
       openUnlockModal();
       return;
     }
 
-    const inputVal = githubJsonUrlInput.value.trim();
-    const targetUrl = normalizeGithubRawUrl(inputVal);
-    if (!targetUrl) {
-      setSyncStatus("Ingresa una URL válida de GitHub (.json).", "error");
-      return;
-    }
-
-    state.githubUrl = inputVal;
-    try {
-      localStorage.setItem(STORAGE_KEYS.GITHUB_URL, inputVal);
-    } catch (_) {}
-
     syncGithubBtn.disabled = true;
-    setSyncStatus("Sincronizando eventos desde GitHub...", "");
+    setSyncStatus("Sincronizando eventos del repositorio...", "");
 
     try {
-      const response = await fetch(targetUrl, { cache: "no-store" });
+      const response = await fetch(EVENTS_JSON_URL, { cache: "no-store" });
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
       }
@@ -2062,7 +1982,7 @@
       renderRows();
       setSyncStatus(`Sincronizados ${normalizedEvents.length} eventos correctamente.`, "success");
     } catch (err) {
-      setSyncStatus(`Error al sincronizar: ${err.message || "Revisa la URL o permisos del repositorio."}`, "error");
+      setSyncStatus(`Error al sincronizar: ${err.message || "Revisa el archivo de eventos del repositorio."}`, "error");
     } finally {
       syncGithubBtn.disabled = false;
     }
@@ -2086,9 +2006,6 @@
     }
     if (syncUnlockedForm) {
       syncUnlockedForm.classList.toggle("active", unlocked);
-    }
-    if (githubJsonUrlInput && state.githubUrl && !githubJsonUrlInput.value) {
-      githubJsonUrlInput.value = state.githubUrl;
     }
   }
 
@@ -2115,19 +2032,10 @@
       } catch (_) {}
       closeUnlockModal();
       updateCreatorLockUI();
-      setSyncStatus("Acceso del creador verificado. Ya puedes sincronizar desde GitHub.", "success");
+      setSyncStatus("Acceso del creador verificado. Ya puedes sincronizar los eventos.", "success");
     } else {
       creatorCodeError.textContent = "Código incorrecto. Solo el creador puede desbloquear.";
     }
-  }
-
-  function lockCreatorAccess() {
-    state.creatorUnlocked = false;
-    try {
-      localStorage.setItem(STORAGE_KEYS.CREATOR_UNLOCKED, "false");
-    } catch (_) {}
-    updateCreatorLockUI();
-    setSyncStatus("Sincronización bloqueada.", "");
   }
 
   // ===================== REPRODUCTOR SUPERIOR =====================
@@ -2703,7 +2611,6 @@
     openUnlockModal();
   });
 
-  lockCreatorBtn.addEventListener("click", lockCreatorAccess);
   cancelUnlockBtn.addEventListener("click", closeUnlockModal);
   confirmUnlockBtn.addEventListener("click", verifyCreatorCode);
 
@@ -2723,12 +2630,6 @@
   });
 
   syncGithubBtn.addEventListener("click", handleSyncFromGithub);
-  githubJsonUrlInput.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") {
-      e.preventDefault();
-      handleSyncFromGithub();
-    }
-  });
 
   resetEventsDefaultBtn.addEventListener("click", () => {
     state.events = DEFAULT_EVENTS.slice();
