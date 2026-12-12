@@ -113,6 +113,27 @@
     gap: 6px;
   }
 
+  .app-refresh-btn {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 8px;
+    background: #1c202a;
+    color: #fecaca;
+    font-size: 19px;
+    cursor: pointer;
+  }
+
+  .app-refresh-btn:hover,
+  .app-refresh-btn:focus-visible {
+    background: #2a1c24;
+    border-color: var(--border-active);
+    outline: none;
+  }
+
   .count-badge {
     font-size: 11px;
     font-weight: 700;
@@ -777,6 +798,7 @@
     </div>
     <div class="header-right">
       <span class="count-badge" id="headerCountBadge">113 Canales</span>
+      <button class="app-refresh-btn" id="appRefreshBtn" type="button" title="Actualizar aplicación" aria-label="Actualizar aplicación">↻</button>
     </div>
   </header>
 
@@ -1214,6 +1236,7 @@
   const topPlayerFixed = document.getElementById("topPlayerFixed");
   const mainContent = document.getElementById("mainContent");
   const headerCountBadge = document.getElementById("headerCountBadge");
+  const appRefreshBtn = document.getElementById("appRefreshBtn");
 
   const playerStage = document.getElementById("playerStage");
   const playerPlaceholder = document.getElementById("playerPlaceholder");
@@ -1262,6 +1285,7 @@
   }
 
   window.addEventListener("resize", syncTopOffset);
+  appRefreshBtn.addEventListener("click", () => window.location.reload());
 
   function saveFavorites() {
     try {
