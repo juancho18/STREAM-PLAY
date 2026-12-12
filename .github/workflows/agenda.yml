@@ -1,0 +1,29 @@
+name: Actualizar Agenda Deportiva
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 06:00 hora de Colombia (UTC-5) = 11:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install requests lxml
+      - name: Ejecutar script de agenda
+        run: python actualizar_agenda-v2.py
+      - name: Guardar cambios en eventos.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add eventos.json
+          git diff --staged --quiet || git commit -m "Actualizar eventos.json"
+          git push
