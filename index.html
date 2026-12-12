@@ -1053,6 +1053,14 @@
         </div>
       </div>
 
+      <!-- Botón directo Sincronizar eventos.json -->
+      <div class="sync-quick-bar" style="padding: 2px 12px 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+        <button type="button" id="quickSyncEventosBtn" class="pill-btn" style="border-color: rgba(251, 113, 133, 0.55); color: #ffe4e6; background: linear-gradient(135deg, #270c12 0%, #161922 100%);">
+          ↻ Sincronizar eventos.json
+        </button>
+        <span id="quickSyncStatus" style="font-size: 11px; color: #fda4af;"></span>
+      </div>
+
       <!-- Barra de Píldoras Horizontales -->
       <div class="pills-bar" id="pillsBar" role="navigation" aria-label="Categorías y competiciones"></div>
 
@@ -1828,6 +1836,8 @@
   const openUnlockModalBtn = document.getElementById("openUnlockModalBtn");
   const syncGithubBtn = document.getElementById("syncGithubBtn");
   const syncStatusText = document.getElementById("syncStatusText");
+  const quickSyncEventosBtn = document.getElementById("quickSyncEventosBtn");
+  const quickSyncStatus = document.getElementById("quickSyncStatus");
 
   const eventSubfilters = document.getElementById("eventSubfilters");
   const rowsList = document.getElementById("rowsList");
@@ -2630,6 +2640,72 @@
   });
 
   syncGithubBtn.addEventListener("click", handleSyncFromGithub);
+
+  if (quickSyncEventosBtn) {
+    quickSyncEventosBtn.addEventListener("click", async () => {
+      quickSyncEventosBtn.disabled = true;
+      if (quickSyncStatus) {
+        quickSyncStatus.style.color = "#fda4af";
+        quickSyncStatus.textContent = "Sincronizando eventos.json...";
+      }
+
+      try {
+        const response = await fetch(EVENTS_JSON_URL, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const data = await response.json();
+        const list = Array.isArray(data) ? data : (Array.isArray(data.events) ? data.events : null);
+        if (!list || list.length === 0) {
+          throw new Error("El JSON no contiene un arreglo de eventos válido.");
+        }
+
+        const normalizedEvents = list.map((item, idx) => ({
+          id: item.id || `evt-sync-${idx}-${Date.now()}`,
+          team1: item.team1 || "Equipo 1",
+          team2: item.team2 || "Equipo 2",
+          logo1: item.logo1 || "",
+          logo2: item.logo2 || "",
+          competition: item.competition || "Evento Deportivo",
+          score: item.score || "",
+          date: item.date || "",
+          startTime: item.startTime || "",
+          endTime: item.endTime || "",
+          signals: Array.isArray(item.signals) && item.signals.length > 0
+            ? item.signals.filter(s => s && s.url)
+            : (item.url ? [{ label: "Señal 1", url: item.url }] : [])
+        })).filter(ev => ev.signals.length > 0);
+
+        if (normalizedEvents.length === 0) {
+          throw new Error("No se encontraron señales reproducibles en el JSON.");
+        }
+
+        state.events = normalizedEvents;
+        saveEvents();
+        state.primaryTab = "categoria";
+        state.activePill = "Eventos";
+        tabCategoria.classList.add("active");
+        tabFavoritos.classList.remove("active");
+        renderPills();
+        updateSectionVisibility();
+        renderRows();
+
+        if (quickSyncStatus) {
+          quickSyncStatus.style.color = "#fecdd3";
+          quickSyncStatus.textContent = `${normalizedEvents.length} eventos sincronizados.`;
+        }
+        setSyncStatus(`Sincronizados ${normalizedEvents.length} eventos correctamente.`, "success");
+      } catch (err) {
+        if (quickSyncStatus) {
+          quickSyncStatus.style.color = "#ff6b6b";
+          quickSyncStatus.textContent = `Error: ${err.message || "Revisa eventos.json"}`;
+        }
+        setSyncStatus(`Error al sincronizar: ${err.message || "Revisa eventos.json"}`, "error");
+      } finally {
+        quickSyncEventosBtn.disabled = false;
+      }
+    });
+  }
 
   resetEventsDefaultBtn.addEventListener("click", () => {
     state.events = DEFAULT_EVENTS.slice();
