@@ -20,7 +20,7 @@ HEADERS = {
 
 def fetch_html(url: str) -> str:
     resp = requests.get(url, headers=HEADERS, timeout=20)
-    print(f"HTTP status: {resp.status_code} | bytes: {len(resp.content)}")
+    print(f"HTTP status: {resp.status_code} | final URL: {resp.url} | bytes: {len(resp.content)}")
     resp.raise_for_status()
     resp.encoding = resp.apparent_encoding or "utf-8"
     return resp.text
@@ -28,11 +28,13 @@ def fetch_html(url: str) -> str:
 
 def parse_events(raw_html: str) -> list[dict]:
     tree = html.fromstring(raw_html)
-    print("Title:", " ".join(tree.xpath("//title/text()")).strip())
+    title = " ".join(tree.xpath("//title/text()")).strip()
+    print(f"Title: {title}")
+    print(f"Total links <a>: {len(tree.xpath('//a[@href]'))} | Total <script>: {len(tree.xpath('//script'))}")
 
-    # Ajusta estos candidatos según el HTML real que veas en el log o en el navegador
     candidates = tree.xpath(
         "//*[contains(@class, 'agenda') or contains(@class, 'event') or contains(@class, 'match') or contains(@class, 'partido')]//li"
+        " | //*[contains(@class, 'agenda') or contains(@class, 'event') or contains(@class, 'match') or contains(@class, 'partido')]//div[a]"
         " | //table//tr[td]"
     )
     print(f"Candidatos encontrados: {len(candidates)}")
