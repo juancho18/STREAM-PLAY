@@ -755,6 +755,30 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     color: #fb7185;
   }
 
+  .exit-toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--bottom-nav-height) + 16px);
+    z-index: 1100;
+    max-width: calc(100vw - 32px);
+    padding: 10px 16px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    background: #1d212b;
+    color: var(--text-primary);
+    font-size: 13px;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, 8px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .exit-toast.visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
   @media (min-width: 768px) {
     :root {
       --player-height: 320px;
@@ -774,6 +798,8 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
 </style>
 </head>
 <body>
+
+  <div class="exit-toast" id="exitToast" role="status" aria-live="polite"></div>
 
   <!-- ENCABEZADO SUPERIOR FIJO -->
   <header class="top-header" id="topHeader">
@@ -2074,6 +2100,9 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   });
 
   let allowExit = false;
+  let lastBackAt = 0;
+  let exitToastTimer;
+  const exitToast = document.getElementById("exitToast");
 
   if (!history.state || history.state.streamPlayGuard !== true) {
     history.replaceState(
@@ -2091,11 +2120,20 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   window.addEventListener("popstate", () => {
     if (allowExit) return;
 
-    if (window.confirm("¿Deseas salir de STREAM PLAY?")) {
+    const now = Date.now();
+    if (now - lastBackAt <= 2000) {
       allowExit = true;
+      if (exitToastTimer) clearTimeout(exitToastTimer);
+      if (exitToast) exitToast.classList.remove("visible");
       stopPlayback();
       history.go(-1);
       return;
+    }
+
+    lastBackAt = now;
+    if (exitToast) {
+      exitToast.textContent = "Presiona Atrás de nuevo para salir";
+      exitToast.classList.add("visible");
     }
 
     history.pushState(
@@ -2103,6 +2141,11 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
       "",
       window.location.href
     );
+
+    exitToastTimer = setTimeout(() => {
+      lastBackAt = 0;
+      if (exitToast) exitToast.classList.remove("visible");
+    }, 2000);
   });
 
   evaluateAndPruneEvents();
