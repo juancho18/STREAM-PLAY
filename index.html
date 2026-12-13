@@ -2059,6 +2059,38 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     }
   });
 
+  let allowExit = false;
+
+  if (!history.state || history.state.streamPlayGuard !== true) {
+    history.replaceState(
+      { ...(history.state || {}), streamPlayGuard: true },
+      "",
+      window.location.href
+    );
+    history.pushState(
+      { ...(history.state || {}), streamPlayGuard: true },
+      "",
+      window.location.href
+    );
+  }
+
+  window.addEventListener("popstate", () => {
+    if (allowExit) return;
+
+    if (window.confirm("¿Deseas salir de STREAM PLAY?")) {
+      allowExit = true;
+      stopPlayback();
+      history.go(-1);
+      return;
+    }
+
+    history.pushState(
+      { ...(history.state || {}), streamPlayGuard: true },
+      "",
+      window.location.href
+    );
+  });
+
   evaluateAndPruneEvents();
   renderPills();
   updateSectionVisibility();
