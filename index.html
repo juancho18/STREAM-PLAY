@@ -142,6 +142,9 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     height: var(--player-height);
     background: radial-gradient(circle at center, #1b1217 0%, #090b0e 100%);
     overflow: hidden;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
   }
 
   .player-stage:fullscreen {
@@ -155,6 +158,9 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     border: none;
     display: none;
     background: #000;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
   }
 
   .stream-iframe.active {
@@ -795,6 +801,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
         title="Reproductor STREAM PLAY"
         allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
         allowfullscreen
+        oncontextmenu="return false"
         frameborder="0"
         scrolling="no"
         referrerpolicy="origin-when-cross-origin"
@@ -1230,6 +1237,13 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   const favPlayerBtn = document.getElementById("favPlayerBtn");
   const fullscreenBtn = document.getElementById("fullscreenBtn");
   const stopBtn = document.getElementById("stopBtn");
+
+  [playerStage, videoIframe].forEach((element) => {
+    if (!element) return;
+    element.addEventListener("contextmenu", (event) => event.preventDefault());
+    element.addEventListener("dragstart", (event) => event.preventDefault());
+    element.addEventListener("selectstart", (event) => event.preventDefault());
+  });
 
   const signalsStrip = document.getElementById("signalsStrip");
   const signalsButtonsContainer = document.getElementById("signalsButtonsContainer");
