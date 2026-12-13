@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd)<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -776,6 +776,7 @@
       <span class="live-pill"><span class="live-dot"></span>EN VIVO</span>
     </div>
     <div class="header-right">
+      <button class="ctrl-btn" id="appRefreshBtn" type="button" title="Refrescar app" aria-label="Refrescar app">↻</button>
       <span class="count-badge" id="headerCountBadge">113 Canales</span>
     </div>
   </header>
@@ -1214,6 +1215,7 @@
   const topPlayerFixed = document.getElementById("topPlayerFixed");
   const mainContent = document.getElementById("mainContent");
   const headerCountBadge = document.getElementById("headerCountBadge");
+  const appRefreshBtn = document.getElementById("appRefreshBtn");
 
   const playerStage = document.getElementById("playerStage");
   const playerPlaceholder = document.getElementById("playerPlaceholder");
@@ -2041,6 +2043,8 @@
       setBottomNav(btn.dataset.nav);
     });
   });
+
+  appRefreshBtn.addEventListener("click", () => window.location.reload());
 
   prevBtn.addEventListener("click", () => stepAdjacentItem(-1));
   playBtn.addEventListener("click", handlePlayButtonClick);
