@@ -1210,6 +1210,9 @@
     visibleItems: []
   };
 
+  let screenWakeLock = null;
+  let wakeLockRequest = null;
+
   const topHeader = document.getElementById("topHeader");
   const topPlayerFixed = document.getElementById("topPlayerFixed");
   const mainContent = document.getElementById("mainContent");
@@ -1533,12 +1536,48 @@
     syncTopOffset();
   }
 
+  async function requestScreenWakeLock() {
+    if (!("wakeLock" in navigator) || document.visibilityState !== "visible" || !state.activeItem) return;
+    if (screenWakeLock || wakeLockRequest) return;
+
+    try {
+      wakeLockRequest = navigator.wakeLock.request("screen");
+      const sentinel = await wakeLockRequest;
+      if (!state.activeItem || document.visibilityState !== "visible") {
+        await sentinel.release();
+        return;
+      }
+
+      screenWakeLock = sentinel;
+      sentinel.addEventListener("release", () => {
+        if (screenWakeLock === sentinel) screenWakeLock = null;
+      });
+    } catch (error) {
+      console.warn("No se pudo mantener la pantalla activa.", error);
+    } finally {
+      wakeLockRequest = null;
+    }
+  }
+
+  async function releaseScreenWakeLock() {
+    if (!screenWakeLock) return;
+
+    const sentinel = screenWakeLock;
+    screenWakeLock = null;
+    try {
+      await sentinel.release();
+    } catch (error) {
+      console.warn("No se pudo liberar el bloqueo de pantalla.", error);
+    }
+  }
+
   function loadStreamUrl(url, title, subtitle, metaObj) {
     if (!url) return;
     state.activeItem = {
       ...metaObj,
       url
     };
+    requestScreenWakeLock();
 
     playerPlaceholder.classList.add("hidden");
     videoIframe.classList.add("active");
@@ -1674,6 +1713,7 @@
   }
 
   function stopPlayback() {
+    releaseScreenWakeLock();
     videoIframe.src = "";
     videoIframe.classList.remove("active");
     playerPlaceholder.classList.remove("hidden");
@@ -1685,6 +1725,12 @@
     syncPlayerFavButton();
     renderRows();
   }
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && state.activeItem) {
+      requestScreenWakeLock();
+    }
+  });
 
   function togglePlayerFullscreen() {
     if (!document.fullscreenElement) {
