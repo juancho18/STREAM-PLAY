@@ -1284,6 +1284,16 @@
     }
   }
 
+  function guardAppExit() {
+    window.history.pushState({ appNavigationGuard: true }, "", window.location.href);
+    window.addEventListener("popstate", () => {
+      if (!window.confirm("¿Deseas salir de STREAM PLAY?")) {
+        window.history.pushState({ appNavigationGuard: true }, "", window.location.href);
+      }
+    });
+  }
+
+  guardAppExit();
   window.addEventListener("resize", syncTopOffset);
   appRefreshBtn.addEventListener("click", () => window.location.reload());
 
