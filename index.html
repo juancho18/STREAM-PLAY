@@ -113,6 +113,27 @@
     gap: 6px;
   }
 
+  .app-refresh-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    background: #1c202a;
+    color: #ffe4e6;
+    font-size: 17px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .app-refresh-btn:hover {
+    background: #991b1b;
+    border-color: #f43f5e;
+    color: #ffffff;
+  }
+
   .count-badge {
     font-size: 11px;
     font-weight: 700;
@@ -776,6 +797,7 @@
       <span class="live-pill"><span class="live-dot"></span>EN VIVO</span>
     </div>
     <div class="header-right">
+      <button class="app-refresh-btn" id="appRefreshBtn" type="button" title="Actualizar aplicación" aria-label="Actualizar aplicación">↻</button>
       <span class="count-badge" id="headerCountBadge">113 Canales</span>
     </div>
   </header>
@@ -1214,6 +1236,7 @@
   const topPlayerFixed = document.getElementById("topPlayerFixed");
   const mainContent = document.getElementById("mainContent");
   const headerCountBadge = document.getElementById("headerCountBadge");
+  const appRefreshBtn = document.getElementById("appRefreshBtn");
 
   const playerStage = document.getElementById("playerStage");
   const playerPlaceholder = document.getElementById("playerPlaceholder");
@@ -2045,6 +2068,7 @@
   prevBtn.addEventListener("click", () => stepAdjacentItem(-1));
   playBtn.addEventListener("click", handlePlayButtonClick);
   nextBtn.addEventListener("click", () => stepAdjacentItem(1));
+  appRefreshBtn.addEventListener("click", () => window.location.reload());
   reloadBtn.addEventListener("click", reloadCurrentStream);
   stopBtn.addEventListener("click", stopPlayback);
   fullscreenBtn.addEventListener("click", togglePlayerFullscreen);
