@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd)<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
@@ -167,6 +167,20 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     display: block;
   }
 
+  /* Escudo ligero para absorber toques invasivos iniciales */
+  .ad-shield {
+    position: absolute;
+    inset: 0;
+    z-index: 25;
+    background: transparent;
+    display: none;
+    cursor: pointer;
+  }
+
+  .ad-shield.active {
+    display: block;
+  }
+
   .player-placeholder {
     position: absolute;
     inset: 0;
@@ -177,6 +191,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     padding: 14px;
     text-align: center;
     background: linear-gradient(160deg, rgba(190, 24, 93, 0.12) 0%, rgba(12, 14, 19, 0.94) 75%);
+    z-index: 15;
   }
 
   .player-placeholder.hidden {
@@ -818,8 +833,9 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     <div class="player-stage" id="playerStage">
       <div class="player-placeholder" id="playerPlaceholder">
         <div class="placeholder-title">STREAM PLAY READY</div>
-        <div class="placeholder-sub">Selecciona un canal o evento deportivo de la lista para iniciar la reproducción.</div>
+        <div class="placeholder-sub">Selecciona un canal o evento deportivo de la lista para iniciar la reproducción con volumen.</div>
       </div>
+      <div class="ad-shield" id="adShield" title="Protección contra toques invasivos"></div>
       <iframe
         id="videoIframe"
         class="stream-iframe"
@@ -827,11 +843,11 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
         title="Reproductor STREAM PLAY"
         allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
         allowfullscreen
+        sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"
         oncontextmenu="return false"
         frameborder="0"
         scrolling="no"
-        referrerpolicy="origin-when-cross-origin"
-        sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"
+        referrerpolicy="no-referrer-when-downgrade"
       ></iframe>
     </div>
 
@@ -844,6 +860,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
         <button class="ctrl-btn" id="prevBtn" title="Anterior" aria-label="Anterior">◀</button>
         <button class="ctrl-btn" id="playBtn" title="Reproducir" aria-label="Reproducir">▶</button>
         <button class="ctrl-btn" id="nextBtn" title="Siguiente" aria-label="Siguiente">▶|</button>
+        <button class="ctrl-btn" id="muteAutoplayBtn" title="Silenciar / Activar volumen" aria-label="Silenciar / Activar volumen">🔊</button>
         <button class="ctrl-btn" id="reloadBtn" title="Recargar señal" aria-label="Recargar señal">↻</button>
         <button class="ctrl-btn" id="favPlayerBtn" title="Favorito" aria-label="Favorito">★</button>
         <button class="ctrl-btn" id="fullscreenBtn" title="Pantalla completa" aria-label="Pantalla completa">⛶</button>
@@ -948,6 +965,13 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
 (function () {
   "use strict";
 
+  // Bloquea aperturas de ventanas emergentes no solicitadas desde la app
+  try {
+    window.open = function () {
+      return null;
+    };
+  } catch (_) {}
+
   const REPO_EVENTS_URLS = [
     "./eventos.json",
     "./eventos%20(5).json"
@@ -961,7 +985,8 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   const EMBED_MIRROR_OVERRIDE = ""; // Ej: "https://otro-dominio.ejemplo"
 
   const STORAGE_KEYS = {
-    FAVS: "streamplay_favs_v1"
+    FAVS: "streamplay_favs_v1",
+    AUTOPLAY_MUTED: "streamplay_autoplay_muted_v1"
   };
 
   function normalizeChannelUrl(rawUrl) {
@@ -974,6 +999,33 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
       parsed.protocol = target.protocol;
       parsed.host = target.host;
       return parsed.toString();
+    } catch (_) {
+      return rawUrl;
+    }
+  }
+
+  function buildAutoplayUrl(rawUrl, options = {}) {
+    if (!rawUrl) return "";
+    const { autoplay = true, muted = false } = options;
+    const lower = rawUrl.toLowerCase();
+
+    if (lower.endsWith(".ts") || lower.includes(".ts?")) {
+      return rawUrl;
+    }
+
+    try {
+      const urlObj = new URL(rawUrl, window.location.href);
+      if (autoplay && !urlObj.searchParams.has("autoplay")) {
+        urlObj.searchParams.set("autoplay", "1");
+      }
+      // Limpia mute/muted para intentar iniciar con volumen por defecto
+      urlObj.searchParams.delete("mute");
+      urlObj.searchParams.delete("muted");
+      if (muted) {
+        urlObj.searchParams.set("mute", "1");
+        urlObj.searchParams.set("muted", "1");
+      }
+      return urlObj.toString();
     } catch (_) {
       return rawUrl;
     }
@@ -1231,6 +1283,14 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     }
   }
 
+  function loadAutoplayMuted() {
+    try {
+      return localStorage.getItem(STORAGE_KEYS.AUTOPLAY_MUTED) === "1";
+    } catch (_) {
+      return false;
+    }
+  }
+
   const state = {
     bottomNav: "inicio",
     primaryTab: "categoria",
@@ -1240,6 +1300,8 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     rawEvents: DEFAULT_EVENTS.slice(),
     events: [],
     favorites: loadFavorites(),
+    autoplayMuted: loadAutoplayMuted(),
+    userInteracted: false,
     repoSourceLabel: "Respaldo local",
     activeItem: null,
     visibleItems: []
@@ -1253,6 +1315,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
 
   const playerStage = document.getElementById("playerStage");
   const playerPlaceholder = document.getElementById("playerPlaceholder");
+  const adShield = document.getElementById("adShield");
   const videoIframe = document.getElementById("videoIframe");
   const nowPlayingTitle = document.getElementById("nowPlayingTitle");
   const nowPlayingSub = document.getElementById("nowPlayingSub");
@@ -1260,10 +1323,58 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   const prevBtn = document.getElementById("prevBtn");
   const playBtn = document.getElementById("playBtn");
   const nextBtn = document.getElementById("nextBtn");
+  const muteAutoplayBtn = document.getElementById("muteAutoplayBtn");
   const reloadBtn = document.getElementById("reloadBtn");
   const favPlayerBtn = document.getElementById("favPlayerBtn");
   const fullscreenBtn = document.getElementById("fullscreenBtn");
   const stopBtn = document.getElementById("stopBtn");
+
+  let shieldTimer = null;
+
+  function armAdShield() {
+    if (!adShield || state.userInteracted) return;
+    if (shieldTimer) {
+      clearTimeout(shieldTimer);
+      shieldTimer = null;
+    }
+    adShield.classList.add("active");
+  }
+
+  function disarmAdShield() {
+    if (shieldTimer) {
+      clearTimeout(shieldTimer);
+      shieldTimer = null;
+    }
+    if (adShield) {
+      adShield.classList.remove("active");
+    }
+  }
+
+  function onFirstUserGesture() {
+    if (state.userInteracted) return;
+    state.userInteracted = true;
+    disarmAdShield();
+    if (state.activeItem && state.activeItem.baseUrl && !state.autoplayMuted) {
+      const freshUrl = buildAutoplayUrl(state.activeItem.baseUrl, { autoplay: true, muted: false });
+      if (videoIframe.src !== freshUrl) {
+        videoIframe.src = freshUrl;
+      }
+    }
+  }
+
+  ["pointerdown", "touchstart", "click"].forEach((evtName) => {
+    window.addEventListener(evtName, onFirstUserGesture, { once: true, passive: true });
+  });
+
+  if (adShield) {
+    ["pointerdown", "touchstart", "click"].forEach((evtName) => {
+      adShield.addEventListener(evtName, (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        onFirstUserGesture();
+      }, { passive: false });
+    });
+  }
 
   [playerStage, videoIframe].forEach((element) => {
     if (!element) return;
@@ -1294,6 +1405,32 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   const statChannelsCount = document.getElementById("statChannelsCount");
   const statEventsCount = document.getElementById("statEventsCount");
   const statFavsCount = document.getElementById("statFavsCount");
+
+  function syncMuteAutoplayButton() {
+    if (!muteAutoplayBtn) return;
+    muteAutoplayBtn.textContent = state.autoplayMuted ? "🔇" : "🔊";
+    muteAutoplayBtn.classList.toggle("active", state.autoplayMuted);
+    muteAutoplayBtn.title = state.autoplayMuted
+      ? "Silenciado (clic para activar volumen)"
+      : "Volumen activo (clic para silenciar)";
+  }
+
+  function setAutoplayMuted(nextMuted) {
+    state.autoplayMuted = Boolean(nextMuted);
+    try {
+      localStorage.setItem(STORAGE_KEYS.AUTOPLAY_MUTED, state.autoplayMuted ? "1" : "0");
+    } catch (_) {}
+    syncMuteAutoplayButton();
+    if (state.activeItem && state.activeItem.baseUrl) {
+      loadStreamUrl(
+        state.activeItem.baseUrl,
+        state.activeItem.title,
+        state.activeItem.subtitle,
+        state.activeItem,
+        { autoplay: true, muted: state.autoplayMuted }
+      );
+    }
+  }
 
   function syncTopOffset() {
     const headerH = topHeader ? topHeader.offsetHeight : 54;
@@ -1576,19 +1713,26 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     syncTopOffset();
   }
 
-  function loadStreamUrl(url, title, subtitle, metaObj) {
-    if (!url) return;
+  function loadStreamUrl(baseUrl, title, subtitle, metaObj, playOptions = {}) {
+    if (!baseUrl) return;
+    const autoplay = playOptions.autoplay !== undefined ? playOptions.autoplay : true;
+    const muted = playOptions.muted !== undefined ? playOptions.muted : false;
+    const finalUrl = buildAutoplayUrl(baseUrl, { autoplay, muted });
+
     state.activeItem = {
       ...metaObj,
-      url
+      baseUrl,
+      url: finalUrl
     };
 
     playerPlaceholder.classList.add("hidden");
     videoIframe.classList.add("active");
-    videoIframe.src = url;
+    videoIframe.src = finalUrl;
+    armAdShield();
 
+    const audioTag = muted ? " • Silenciado" : " • Volumen activo";
     nowPlayingTitle.textContent = title || "Transmisión en vivo";
-    nowPlayingSub.textContent = subtitle || "STREAM PLAY";
+    nowPlayingSub.textContent = (subtitle || "STREAM PLAY") + audioTag;
     playBtn.classList.add("play-active");
 
     syncPlayerFavButton();
@@ -1612,7 +1756,8 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
         title: ch.name,
         subtitle: `Canal TV • ${ch.category}`,
         favKey: `ch:${ch.name}`
-      }
+      },
+      { autoplay: true, muted: state.autoplayMuted }
     );
   }
 
@@ -1632,7 +1777,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
       .join(" • ");
 
     loadStreamUrl(
-      sig.url,
+      normalizeChannelUrl(sig.url),
       `${ev.team1} vs ${ev.team2}`,
       scheduleInfo,
       {
@@ -1642,17 +1787,21 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
         title: `${ev.team1} vs ${ev.team2}`,
         subtitle: scheduleInfo,
         favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`
-      }
+      },
+      { autoplay: true, muted: state.autoplayMuted }
     );
   }
 
   function handlePlayButtonClick() {
-    if (state.activeItem && state.activeItem.url) {
+    state.userInteracted = true;
+    if (state.activeItem && state.activeItem.baseUrl) {
       videoIframe.classList.add("active");
       playerPlaceholder.classList.add("hidden");
-      if (!videoIframe.src || videoIframe.src === "about:blank") {
-        videoIframe.src = state.activeItem.url;
-      }
+      videoIframe.src = buildAutoplayUrl(state.activeItem.baseUrl, {
+        autoplay: true,
+        muted: state.autoplayMuted
+      });
+      disarmAdShield();
       playBtn.classList.add("play-active");
       return;
     }
@@ -1705,19 +1854,24 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   }
 
   function reloadCurrentStream() {
-    if (!state.activeItem || !state.activeItem.url) return;
-    const currentUrl = state.activeItem.url;
-    videoIframe.src = "";
-    requestAnimationFrame(() => {
-      videoIframe.src = currentUrl;
-      videoIframe.classList.add("active");
-      playerPlaceholder.classList.add("hidden");
-      playBtn.classList.add("play-active");
+    if (!state.activeItem || !state.activeItem.baseUrl) return;
+    const targetUrl = buildAutoplayUrl(state.activeItem.baseUrl, {
+      autoplay: true,
+      muted: state.autoplayMuted
     });
+    videoIframe.classList.add("active");
+    playerPlaceholder.classList.add("hidden");
+    videoIframe.src = "about:blank";
+    setTimeout(() => {
+      videoIframe.src = targetUrl;
+      armAdShield();
+      playBtn.classList.add("play-active");
+    }, 60);
   }
 
   function stopPlayback() {
-    videoIframe.src = "";
+    disarmAdShield();
+    videoIframe.src = "about:blank";
     videoIframe.classList.remove("active");
     playerPlaceholder.classList.remove("hidden");
     playBtn.classList.remove("play-active");
@@ -2090,6 +2244,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
   prevBtn.addEventListener("click", () => stepAdjacentItem(-1));
   playBtn.addEventListener("click", handlePlayButtonClick);
   nextBtn.addEventListener("click", () => stepAdjacentItem(1));
+  muteAutoplayBtn.addEventListener("click", () => setAutoplayMuted(!state.autoplayMuted));
   reloadBtn.addEventListener("click", reloadCurrentStream);
   stopBtn.addEventListener("click", stopPlayback);
   fullscreenBtn.addEventListener("click", togglePlayerFullscreen);
@@ -2149,6 +2304,7 @@ successfully downloaded text file (SHA: f33794a73fef4070417e91b789cf89cc21cc1bdd
     }, 2000);
   });
 
+  syncMuteAutoplayButton();
   evaluateAndPruneEvents();
   renderPills();
   updateSectionVisibility();
