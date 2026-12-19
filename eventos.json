@@ -1,55 +1,59 @@
 [
   {
-    "id": "super-lig-kasmpasa-vs-fenerbahce-20261218",
-    "team1": "Kasımpaşa",
-    "team2": "Fenerbahçe",
+    "id": "u18-premier-league-south-norwich-city-sub-18-vs-birmingham-city-sub-18-20261219",
+    "team1": "Norwich City Sub-18",
+    "team2": "Birmingham City Sub-18",
     "logo1": "",
     "logo2": "",
-    "competition": "Süper Lig",
+    "competition": "U18 Premier League - South",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "12:00",
-    "endTime": "14:00",
+    "date": "2026-12-19",
+    "startTime": "06:00",
+    "endTime": "08:00",
+    "signals": [
+      {
+        "label": "ESPN 5",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn5"
+      },
+      {
+        "label": "Disney 4",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney4"
+      },
+      {
+        "label": "Espn5tv",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html"
+      }
+    ]
+  },
+  {
+    "id": "2-bundesliga-karlsruher-sc-vs-dynamo-dresden-20261219",
+    "team1": "Karlsruher SC",
+    "team2": "Dynamo Dresden",
+    "logo1": "",
+    "logo2": "",
+    "competition": "2. Bundesliga",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "07:00",
+    "endTime": "09:00",
     "signals": [
       {
         "label": "Disney 1",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney1"
-      },
-      {
-        "label": "BeIN Sports Español",
-        "url": "https://la18tv.su/vivo/canales.php?stream=beinsportes"
       }
     ]
   },
   {
-    "id": "2-bundesliga-energie-cottbus-vs-holstein-kiel-20261218",
-    "team1": "Energie Cottbus",
-    "team2": "Holstein Kiel",
+    "id": "2-bundesliga-st-pauli-vs-hertha-bsc-20261219",
+    "team1": "St. Pauli",
+    "team2": "Hertha BSC",
     "logo1": "",
     "logo2": "",
     "competition": "2. Bundesliga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "12:30",
-    "endTime": "14:30",
-    "signals": [
-      {
-        "label": "Disney 3",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney3"
-      }
-    ]
-  },
-  {
-    "id": "2-bundesliga-1-fc-nurnberg-vs-vfl-osnabruck-20261218",
-    "team1": "1. FC Nürnberg",
-    "team2": "VfL Osnabrück",
-    "logo1": "",
-    "logo2": "",
-    "competition": "2. Bundesliga",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "12:30",
-    "endTime": "14:30",
+    "date": "2026-12-19",
+    "startTime": "07:00",
+    "endTime": "09:00",
     "signals": [
       {
         "label": "Disney 2",
@@ -62,24 +66,128 @@
     ]
   },
   {
-    "id": "serie-a-frosinone-vs-lazio-20261218",
-    "team1": "Frosinone",
-    "team2": "Lazio",
+    "id": "2-bundesliga-wolfsburgo-vs-arminia-bielefeld-20261219",
+    "team1": "Wolfsburgo",
+    "team2": "Arminia Bielefeld",
+    "logo1": "",
+    "logo2": "",
+    "competition": "2. Bundesliga",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "07:00",
+    "endTime": "09:00",
+    "signals": [
+      {
+        "label": "Disney 3",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney3"
+      }
+    ]
+  },
+  {
+    "id": "premier-league-brentford-vs-newcastle-united-20261219",
+    "team1": "Brentford",
+    "team2": "Newcastle United",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Premier League",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "07:30",
+    "endTime": "09:30",
+    "signals": [
+      {
+        "label": "ESPN",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn"
+      },
+      {
+        "label": "Disney 5",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney5"
+      },
+      {
+        "label": "Espnmovil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html"
+      },
+      {
+        "label": "Universo",
+        "url": "https://la18tv.su/vivo/canales.php?stream=universo"
+      },
+      {
+        "label": "Tntsports1uk",
+        "url": "https://fubolazo.com/drm/tntsports1uk.php"
+      }
+    ]
+  },
+  {
+    "id": "laliga-sevilla-vs-racing-santander-20261219",
+    "team1": "Sevilla",
+    "team2": "Racing Santander",
+    "logo1": "",
+    "logo2": "",
+    "competition": "LaLiga",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "08:00",
+    "endTime": "10:00",
+    "signals": [
+      {
+        "label": "Dsportsar",
+        "url": "https://la18tv.su/vivo/canales.php?stream=dsportsar"
+      },
+      {
+        "label": "Dsports Op 2",
+        "url": "https://la18tv.su/vivo/canales.php?stream=dsports_op2"
+      },
+      {
+        "label": "Dsportstv",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/dsportstv.html"
+      },
+      {
+        "label": "DSports",
+        "url": "https://la18tv.su/vivo/canales.php?stream=dsports"
+      },
+      {
+        "label": "ESPN Deportes",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espndeportes"
+      }
+    ]
+  },
+  {
+    "id": "segunda-division-sabadell-vs-las-palmas-20261219",
+    "team1": "Sabadell",
+    "team2": "Las Palmas",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Segunda División",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "08:00",
+    "endTime": "10:00",
+    "signals": [
+      {
+        "label": "Hypermotion 1",
+        "url": "https://la18tv.su/vivo/canales.php?stream=hypermotion1"
+      }
+    ]
+  },
+  {
+    "id": "serie-a-sassuolo-vs-parma-20261219",
+    "team1": "Sassuolo",
+    "team2": "Parma",
     "logo1": "",
     "logo2": "",
     "competition": "Serie A",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "12:30",
-    "endTime": "14:30",
+    "date": "2026-12-19",
+    "startTime": "09:00",
+    "endTime": "11:00",
     "signals": [
       {
         "label": "ESPN 2",
         "url": "https://la18tv.su/vivo/canales.php?stream=espn2"
       },
       {
-        "label": "Disney 4",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney4"
+        "label": "Disney 7",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney7"
       },
       {
         "label": "Espn2tv",
@@ -88,240 +196,64 @@
       {
         "label": "ESPN 2",
         "url": "https://la18tv.su/vivo/canales.php?stream=espn2mx"
-      },
-      {
-        "label": "Universo",
-        "url": "https://la18tv.su/vivo/canales.php?stream=universo"
       }
     ]
   },
   {
-    "id": "nhl-ottawa-senators-vs-chicago-blackhawks-20261218",
-    "team1": "Ottawa Senators",
-    "team2": "Chicago Blackhawks",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NHL",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "13:00",
-    "endTime": "15:00",
-    "signals": [
-      {
-        "label": "Disney 5",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney5"
-      }
-    ]
-  },
-  {
-    "id": "eredivisie-telstar-vs-willem-ii-20261218",
-    "team1": "Telstar",
-    "team2": "Willem II",
-    "logo1": "",
-    "logo2": "",
-    "competition": "Eredivisie",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "14:00",
-    "endTime": "16:00",
-    "signals": [
-      {
-        "label": "ESPN 2 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn2_nl"
-      }
-    ]
-  },
-  {
-    "id": "eerste-divisie-de-graafschap-vs-heracles-20261218",
-    "team1": "De Graafschap",
-    "team2": "Heracles",
-    "logo1": "",
-    "logo2": "",
-    "competition": "Eerste Divisie",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "14:00",
-    "endTime": "16:00",
-    "signals": [
-      {
-        "label": "ESPN 3 NL",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn3_nl"
-      }
-    ]
-  },
-  {
-    "id": "bundesliga-bayern-munich-vs-werder-bremen-20261218",
-    "team1": "Bayern Múnich",
-    "team2": "Werder Bremen",
+    "id": "bundesliga-bayer-leverkusen-vs-eintracht-francfort-20261219",
+    "team1": "Bayer Leverkusen",
+    "team2": "Eintracht Fráncfort",
     "logo1": "",
     "logo2": "",
     "competition": "Bundesliga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "14:30",
-    "endTime": "16:30",
+    "date": "2026-12-19",
+    "startTime": "09:30",
+    "endTime": "11:30",
     "signals": [
       {
-        "label": "ESPN",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn"
-      },
-      {
-        "label": "Disney 6",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney6"
-      },
-      {
-        "label": "Espnmovil",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html"
+        "label": "Disney 9",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney9"
       },
       {
         "label": "Sportv",
         "url": "https://la18tv.su/vivo/canales.php?stream=sportv"
       },
       {
-        "label": "Universo",
-        "url": "https://la18tv.su/vivo/canales.php?stream=universo"
+        "label": "Telemundo",
+        "url": "https://la18tv.su/vivo/canales.php?stream=telemundo"
       }
     ]
   },
   {
-    "id": "serie-a-lecce-vs-inter-de-milan-20261218",
-    "team1": "Lecce",
-    "team2": "Inter de Milán",
+    "id": "bundesliga-augsburgo-vs-sc-paderborn-07-20261219",
+    "team1": "Augsburgo",
+    "team2": "SC Paderborn 07",
     "logo1": "",
     "logo2": "",
-    "competition": "Serie A",
+    "competition": "Bundesliga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "14:45",
-    "endTime": "16:45",
+    "date": "2026-12-19",
+    "startTime": "09:30",
+    "endTime": "11:30",
     "signals": [
-      {
-        "label": "Disney 7",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney7"
-      },
-      {
-        "label": "ESPN 2",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn2mx"
-      },
-      {
-        "label": "Tntsports3uk",
-        "url": "https://fubolazo.com/drm/tntsports3uk.php"
-      }
-    ]
-  },
-  {
-    "id": "championship-west-brom-vs-sheffield-utd-20261218",
-    "team1": "West Brom",
-    "team2": "Sheffield Utd",
-    "logo1": "",
-    "logo2": "",
-    "competition": "Championship",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "15:00",
-    "endTime": "17:00",
-    "signals": [
-      {
-        "label": "ESPN 5",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn5"
-      },
       {
         "label": "Disney 8",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney8"
-      },
-      {
-        "label": "Espn5tv",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn5tv.html"
-      },
-      {
-        "label": "ESPN 4",
-        "url": "https://la18tv.su/vivo/canales.php?stream=espn4mx"
       }
     ]
   },
   {
-    "id": "nba-charlotte-hornets-vs-oklahoma-city-thunder-20261218",
-    "team1": "Charlotte Hornets",
-    "team2": "Oklahoma City Thunder",
+    "id": "bundesliga-elversberg-vs-hamburger-sv-20261219",
+    "team1": "Elversberg",
+    "team2": "Hamburger SV",
     "logo1": "",
     "logo2": "",
-    "competition": "NBA",
+    "competition": "Bundesliga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "signals": [
-      {
-        "label": "Nba 03",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba03"
-      }
-    ]
-  },
-  {
-    "id": "nba-miami-heat-vs-la-clippers-20261218",
-    "team1": "Miami Heat",
-    "team2": "LA Clippers",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "signals": [
-      {
-        "label": "Nba 09",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba09"
-      }
-    ]
-  },
-  {
-    "id": "nba-washington-wizards-vs-new-york-knicks-20261218",
-    "team1": "Washington Wizards",
-    "team2": "New York Knicks",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "signals": [
-      {
-        "label": "Nba 02",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba02"
-      }
-    ]
-  },
-  {
-    "id": "nhl-new-york-rangers-vs-nashville-predators-20261218",
-    "team1": "New York Rangers",
-    "team2": "Nashville Predators",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NHL",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
-    "signals": [
-      {
-        "label": "Disney 12",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney12"
-      }
-    ]
-  },
-  {
-    "id": "nhl-philadelphia-flyers-vs-detroit-red-wings-20261218",
-    "team1": "Philadelphia Flyers",
-    "team2": "Detroit Red Wings",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NHL",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
+    "date": "2026-12-19",
+    "startTime": "09:30",
+    "endTime": "11:30",
     "signals": [
       {
         "label": "Disney 11",
@@ -330,276 +262,196 @@
     ]
   },
   {
-    "id": "nhl-pittsburgh-penguins-vs-seattle-kraken-20261218",
-    "team1": "Pittsburgh Penguins",
-    "team2": "Seattle Kraken",
+    "id": "bundesliga-mainz-05-vs-1-fc-koln-20261219",
+    "team1": "Mainz 05",
+    "team2": "1. FC Köln",
     "logo1": "",
     "logo2": "",
-    "competition": "NHL",
+    "competition": "Bundesliga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:00",
-    "endTime": "21:00",
+    "date": "2026-12-19",
+    "startTime": "09:30",
+    "endTime": "11:30",
+    "signals": [
+      {
+        "label": "Disney 10",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney10"
+      }
+    ]
+  },
+  {
+    "id": "premier-league-bournemouth-vs-coventry-20261219",
+    "team1": "Bournemouth",
+    "team2": "Coventry",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Premier League",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "signals": [
+      {
+        "label": "Disney 12",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney12"
+      }
+    ]
+  },
+  {
+    "id": "premier-league-leeds-vs-fulham-20261219",
+    "team1": "Leeds",
+    "team2": "Fulham",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Premier League",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
     "signals": [
       {
         "label": "Disney 13",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney13"
+      },
+      {
+        "label": "Universo",
+        "url": "https://la18tv.su/vivo/canales.php?stream=universo"
       }
     ]
   },
   {
-    "id": "nba-boston-celtics-vs-utah-jazz-20261218",
-    "team1": "Boston Celtics",
-    "team2": "Utah Jazz",
+    "id": "premier-league-manchester-city-vs-hull-city-20261219",
+    "team1": "Manchester City",
+    "team2": "Hull City",
     "logo1": "",
     "logo2": "",
-    "competition": "NBA",
+    "competition": "Premier League",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:30",
-    "endTime": "21:30",
+    "date": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
     "signals": [
       {
-        "label": "Nba 06",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba06"
-      }
-    ]
-  },
-  {
-    "id": "nba-brooklyn-nets-vs-orlando-magic-20261218",
-    "team1": "Brooklyn Nets",
-    "team2": "Orlando Magic",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "signals": [
+        "label": "ESPN",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn"
+      },
       {
-        "label": "Nba 05",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba05"
-      }
-    ]
-  },
-  {
-    "id": "nba-toronto-raptors-vs-golden-state-warriors-20261218",
-    "team1": "Toronto Raptors",
-    "team2": "Golden State Warriors",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "signals": [
+        "label": "Disney 14",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney14"
+      },
       {
-        "label": "Nba 01",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba01"
+        "label": "Espnmovil",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espnmovil.html"
       }
     ]
   },
   {
-    "id": "nba-detroit-pistons-vs-cleveland-cavaliers-20261218",
-    "team1": "Detroit Pistons",
-    "team2": "Cleveland Cavaliers",
+    "id": "championship-southampton-vs-blackburn-20261219",
+    "team1": "Southampton",
+    "team2": "Blackburn",
     "logo1": "",
     "logo2": "",
-    "competition": "NBA",
+    "competition": "Championship",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:30",
-    "endTime": "21:30",
-    "signals": [
-      {
-        "label": "Nba 04",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba04"
-      }
-    ]
-  },
-  {
-    "id": "nhl-buffalo-sabres-vs-montreal-canadiens-20261218",
-    "team1": "Buffalo Sabres",
-    "team2": "Montreal Canadiens",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NHL",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "19:30",
-    "endTime": "21:30",
+    "date": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "12:00",
     "signals": [
       {
         "label": "Disney 15",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney15"
-      }
-    ]
-  },
-  {
-    "id": "nba-memphis-grizzlies-vs-houston-rockets-20261218",
-    "team1": "Memphis Grizzlies",
-    "team2": "Houston Rockets",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Nba 08",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba08"
-      }
-    ]
-  },
-  {
-    "id": "nba-milwaukee-bucks-vs-phoenix-suns-20261218",
-    "team1": "Milwaukee Bucks",
-    "team2": "Phoenix Suns",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Nba 11",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba11"
-      }
-    ]
-  },
-  {
-    "id": "nba-new-orleans-pelicans-vs-sacramento-kings-20261218",
-    "team1": "New Orleans Pelicans",
-    "team2": "Sacramento Kings",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Nba 12",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba12"
-      }
-    ]
-  },
-  {
-    "id": "nba-san-antonio-spurs-vs-chicago-bulls-20261218",
-    "team1": "San Antonio Spurs",
-    "team2": "Chicago Bulls",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Nba 07",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba07"
-      }
-    ]
-  },
-  {
-    "id": "nba-minnesota-timberwolves-vs-los-angeles-lakers-20261218",
-    "team1": "Minnesota Timberwolves",
-    "team2": "Los Angeles Lakers",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NBA",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Nba 10",
-        "url": "https://la18tv.su/vivo/canales.php?stream=nba10"
-      }
-    ]
-  },
-  {
-    "id": "nhl-minnesota-wild-vs-anaheim-ducks-20261218",
-    "team1": "Minnesota Wild",
-    "team2": "Anaheim Ducks",
-    "logo1": "",
-    "logo2": "",
-    "competition": "NHL",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "20:00",
-    "endTime": "22:00",
-    "signals": [
-      {
-        "label": "Disney 14",
-        "url": "https://la18tv.su/vivo/canales.php?stream=disney14"
-      }
-    ]
-  },
-  {
-    "id": "mls-vancouver-whitecaps-vs-new-england-revolution-20261218",
-    "team1": "Vancouver Whitecaps",
-    "team2": "New England Revolution",
-    "logo1": "",
-    "logo2": "",
-    "competition": "MLS",
-    "score": "",
-    "date": "2026-12-18",
-    "startTime": "21:00",
-    "endTime": "23:00",
-    "signals": [
-      {
-        "label": "Fox Deportes",
-        "url": "https://la18tv.su/vivo/canales.php?stream=foxdeportes"
       },
       {
-        "label": "Foxdeportestv",
-        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/foxdeportestv.html"
+        "label": "Fox Sports",
+        "url": "https://la18tv.su/vivo/canales.php?stream=foxsports"
       }
     ]
   },
   {
-    "id": "nhl-colorado-avalanche-vs-carolina-hurricanes-20261218",
-    "team1": "Colorado Avalanche",
-    "team2": "Carolina Hurricanes",
+    "id": "laliga-valencia-vs-espanyol-20261219",
+    "team1": "Valencia",
+    "team2": "Espanyol",
     "logo1": "",
     "logo2": "",
-    "competition": "NHL",
+    "competition": "LaLiga",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "21:00",
-    "endTime": "23:00",
+    "date": "2026-12-19",
+    "startTime": "10:15",
+    "endTime": "12:15",
     "signals": [
+      {
+        "label": "ESPN 3",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espn3"
+      },
       {
         "label": "Disney 16",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney16"
+      },
+      {
+        "label": "Espn3tv",
+        "url": "https://www.golperutv.xyz/sw3.html?get=https://www.golperutv.xyz/repro/espn3tv.html"
+      },
+      {
+        "label": "ESPN Deportes",
+        "url": "https://la18tv.su/vivo/canales.php?stream=espndeportes"
       }
     ]
   },
   {
-    "id": "nhl-vegas-golden-knights-vs-new-york-islanders-20261218",
-    "team1": "Vegas Golden Knights",
-    "team2": "New York Islanders",
+    "id": "segunda-division-ad-ceuta-fc-vs-eibar-20261219",
+    "team1": "AD Ceuta FC",
+    "team2": "Eibar",
     "logo1": "",
     "logo2": "",
-    "competition": "NHL",
+    "competition": "Segunda División",
     "score": "",
-    "date": "2026-12-18",
-    "startTime": "22:00",
-    "endTime": "00:00",
+    "date": "2026-12-19",
+    "startTime": "10:15",
+    "endTime": "12:15",
+    "signals": [
+      {
+        "label": "Hypermotion 1",
+        "url": "https://la18tv.su/vivo/canales.php?stream=hypermotion1"
+      }
+    ]
+  },
+  {
+    "id": "eredivisie-excelsior-vs-az-alkmaar-20261219",
+    "team1": "Excelsior",
+    "team2": "AZ Alkmaar",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Eredivisie",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "10:30",
+    "endTime": "12:30",
     "signals": [
       {
         "label": "Disney 17",
         "url": "https://la18tv.su/vivo/canales.php?stream=disney17"
+      }
+    ]
+  },
+  {
+    "id": "super-lig-galatasaray-vs-alanyaspor-20261219",
+    "team1": "Galatasaray",
+    "team2": "Alanyaspor",
+    "logo1": "",
+    "logo2": "",
+    "competition": "Süper Lig",
+    "score": "",
+    "date": "2026-12-19",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "signals": [
+      {
+        "label": "Disney 18",
+        "url": "https://la18tv.su/vivo/canales.php?stream=disney18"
+      },
+      {
+        "label": "BeIN Sports Español",
+        "url": "https://la18tv.su/vivo/canales.php?stream=beinsportes"
       }
     ]
   }
