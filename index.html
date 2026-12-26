@@ -318,10 +318,69 @@
   .exit-toast { position: fixed; left: 50%; bottom: calc(var(--bottom-nav-height) + 16px); z-index: 1100; max-width: calc(100vw - 32px); padding: 10px 16px; border: 1px solid var(--border-subtle); border-radius: 10px; background: #1d212b; color: var(--text-primary); font-size: 13px; text-align: center; opacity: 0; pointer-events: none; transform: translate(-50%, 8px); transition: opacity 0.2s ease, transform 0.2s ease; }
   .exit-toast.visible { opacity: 1; transform: translate(-50%, 0); }
 
-  @media (min-width: 768px) {
+  @media (min-width: 768px) and (orientation: portrait) {
     :root { --player-height: 320px; }
     .top-header, .top-player-fixed, .bottom-nav { max-width: 780px; left: 50%; transform: translateX(-50%); }
     .main-content { max-width: 780px; margin: 0 auto; }
+  }
+
+  /* ===== PANTALLA HORIZONTAL: LISTA A LA IZQUIERDA, REPRODUCTOR A LA DERECHA ===== */
+  @media (orientation: landscape) and (min-width: 560px) {
+    body.is-landscape {
+      overflow: hidden;
+    }
+
+    .main-content {
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      bottom: var(--bottom-nav-height);
+      width: 44%;
+      min-height: 0;
+      max-width: none;
+      margin: 0;
+      padding-top: 0 !important;
+      padding-bottom: 14px;
+      overflow-y: auto;
+      border-right: 1px solid var(--border-subtle);
+      background: var(--bg-base);
+    }
+
+    .top-player-fixed {
+      top: var(--header-height);
+      left: 44%;
+      right: 0;
+      bottom: var(--bottom-nav-height);
+      width: auto;
+      max-width: none;
+      transform: none;
+      display: flex;
+      flex-direction: column;
+      border-bottom: none;
+      box-shadow: none;
+    }
+
+    .player-stage {
+      flex: 1;
+      height: auto;
+      min-height: 0;
+    }
+
+    .player-info-bar {
+      flex-shrink: 0;
+    }
+
+    .signals-strip {
+      flex-shrink: 0;
+    }
+
+    .top-header,
+    .bottom-nav {
+      left: 0;
+      right: 0;
+      max-width: none;
+      transform: none;
+    }
   }
 </style>
 </head>
@@ -463,9 +522,7 @@
       parsed.protocol = target.protocol;
       parsed.host = target.host;
       return parsed.toString();
-    } catch (_) {
-      return rawUrl;
-    }
+    } catch (_) { return rawUrl; }
   }
 
   function buildAutoplayUrl(rawUrl, options = {}) {
@@ -483,12 +540,9 @@
         urlObj.searchParams.set("muted", "1");
       }
       return urlObj.toString();
-    } catch (_) {
-      return rawUrl;
-    }
+    } catch (_) { return rawUrl; }
   }
 
-  // Respaldo embebido (113 canales) si ./canales.json no está disponible
   let CHANNELS = [
     { name: "TUDN", url: "https://embed.saohgdasregions.fun/embed2/tudn.php", category: "Deportes" },
     { name: "Gol Perú", url: "https://embed.saohgdasregions.fun/embed2/golperu.php", category: "Deportes" },
@@ -770,14 +824,25 @@
     }
   }
 
+  function isLandscapeSplit() {
+    return window.innerWidth >= 560 && window.matchMedia("(orientation: landscape)").matches;
+  }
+
   function syncTopOffset() {
     const headerH = topHeader ? topHeader.offsetHeight : 54;
     const playerH = topPlayerFixed ? topPlayerFixed.offsetHeight : 265;
+    const landscape = isLandscapeSplit();
+    document.body.classList.toggle("is-landscape", landscape);
     document.documentElement.style.setProperty("--header-height", headerH + "px");
-    if (mainContent) mainContent.style.paddingTop = (headerH + playerH) + "px";
+    if (mainContent) {
+      mainContent.style.paddingTop = landscape ? "0px" : (headerH + playerH) + "px";
+    }
   }
 
   window.addEventListener("resize", syncTopOffset);
+  window.addEventListener("orientationchange", () => {
+    setTimeout(syncTopOffset, 80);
+  });
 
   function saveFavorites() {
     try { localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(state.favorites)); } catch (_) {}
@@ -912,9 +977,7 @@
       updateStatsUI();
       updateSectionVisibility();
       renderRows();
-    } catch (_) {
-      // Mantiene CHANNELS embebido como respaldo
-    }
+    } catch (_) {}
   }
 
   async function fetchEventsFromRepository() {
