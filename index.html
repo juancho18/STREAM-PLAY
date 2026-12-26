@@ -500,7 +500,11 @@
 
   try { window.open = function () { return null; }; } catch (_) {}
 
-  const REPO_EVENTS_URLS = ["./eventos.json", "./eventos%20(5).json"];
+  const REPO_EVENTS_URLS = [
+    "https://raw.githubusercontent.com/juancho18/JUNIOR-PLAY/main/eventos.json",
+    "./eventos.json",
+    "./eventos%20(5).json"
+  ];
   const REPO_CHANNELS_URL = "./canales.json";
   const FINISHED_RETENTION_MS = 30 * 60 * 1000;
   const AUTO_REFRESH_MS = 2 * 60 * 1000;
