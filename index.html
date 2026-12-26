@@ -970,12 +970,34 @@
       if (!list || list.length === 0) return;
 
       CHANNELS = list
-        .filter(ch => ch && ch.name && ch.url)
+        .filter(ch => ch && (ch.name || ch.nombre))
         .map(ch => ({
-          name: String(ch.name),
-          url: String(ch.url),
-          category: ch.category ? String(ch.category) : "Deportes",
-          region: ch.region ? String(ch.region) : ""
+          name: String(ch.name || ch.nombre),
+          url: String(ch.url || ""),
+          category: ch.category
+            ? String(ch.category)
+            : (String(ch.categoria || "general").toLowerCase() === "peliculas"
+              ? "Películas"
+              : String(ch.categoria || "general").toLowerCase() === "infantiles"
+                ? "Infantiles"
+                : String(ch.categoria || "general").toLowerCase() === "entretenimiento"
+                  ? "Entretenimiento"
+                  : String(ch.categoria || "general").toLowerCase() === "noticias"
+                    ? "Noticias"
+                    : "Deportes"),
+          region: ch.region ? String(ch.region) : "STREAMPLAY",
+          logo: ch.logo ? String(ch.logo) : "",
+          signals: (Array.isArray(ch.signals) ? ch.signals : (Array.isArray(ch.opciones) ? ch.opciones : []))
+            .map((signal, index) => ({
+              label: String(signal.label || signal.nombre || `Opción ${index + 1}`),
+              url: String(signal.url || signal.url_final || "")
+            }))
+            .filter(signal => signal.url)
+        }))
+        .filter(ch => ch.url || ch.signals.length > 0)
+        .map(ch => ({
+          ...ch,
+          url: ch.url || (ch.signals[0] ? ch.signals[0].url : "")
         }));
 
       updateStatsUI();
@@ -1059,6 +1081,27 @@
     syncTopOffset();
   }
 
+  function renderChannelSignals(ch, channelIndex, activeSigIdx) {
+    if (!signalsStrip || !signalsButtonsContainer) return;
+    if (!ch || !Array.isArray(ch.signals) || ch.signals.length === 0) {
+      signalsStrip.classList.remove("visible");
+      signalsButtonsContainer.innerHTML = "";
+      syncTopOffset();
+      return;
+    }
+    signalsStrip.classList.add("visible");
+    signalsButtonsContainer.innerHTML = "";
+    ch.signals.forEach((sig, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "signal-chip" + (idx === activeSigIdx ? " active" : "");
+      btn.textContent = sig.label || `Opción ${idx + 1}`;
+      btn.addEventListener("click", () => playChannel(channelIndex, idx));
+      signalsButtonsContainer.appendChild(btn);
+    });
+    syncTopOffset();
+  }
+
   function loadStreamUrl(baseUrl, title, subtitle, metaObj, playOptions = {}) {
     if (!baseUrl) return;
     const autoplay = playOptions.autoplay !== undefined ? playOptions.autoplay : true;
@@ -1077,19 +1120,26 @@
     renderRows();
   }
 
-  function playChannel(channelIndex) {
+  function playChannel(channelIndex, signalIndex = 0) {
     const ch = CHANNELS[channelIndex];
     if (!ch) return;
-    const resolvedUrl = normalizeChannelUrl(ch.url);
+    const safeSignals = Array.isArray(ch.signals) ? ch.signals : [];
+    const safeIdx = Math.max(0, Math.min(signalIndex, Math.max(0, safeSignals.length - 1)));
+    const selectedSignal = safeSignals[safeIdx];
+    const resolvedUrl = normalizeChannelUrl(selectedSignal ? selectedSignal.url : ch.url);
+    if (!resolvedUrl) return;
     const subtitle = ch.region && ch.region !== "STREAMPLAY"
       ? `Canal TV • ${ch.region} • ${ch.category}`
       : `Canal TV • ${ch.category}`;
-    renderSignalsStrip(null, 0);
+    const scheduleInfo = selectedSignal && selectedSignal.label
+      ? `${subtitle} • ${selectedSignal.label}`
+      : subtitle;
+    renderChannelSignals(ch, channelIndex, safeIdx);
     loadStreamUrl(
       resolvedUrl,
       ch.name,
-      subtitle,
-      { kind: "channel", index: channelIndex, signalIndex: 0, title: ch.name, subtitle, favKey: `ch:${ch.name}` },
+      scheduleInfo,
+      { kind: "channel", index: channelIndex, signalIndex: safeIdx, title: ch.name, subtitle: scheduleInfo, favKey: `ch:${ch.name}` },
       { autoplay: true, muted: state.autoplayMuted }
     );
   }
