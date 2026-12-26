@@ -44,7 +44,6 @@
     line-height: 1.4;
   }
 
-  /* ===== ENCABEZADO SUPERIOR FIJO ===== */
   .top-header {
     position: fixed;
     top: 0;
@@ -61,12 +60,7 @@
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
   }
 
-  .brand-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-width: 0;
-  }
+  .brand-group { display: flex; align-items: center; gap: 8px; min-width: 0; }
 
   .brand-logo {
     font-size: 16px;
@@ -107,11 +101,7 @@
     50% { transform: scale(1.35); opacity: 0.55; }
   }
 
-  .header-right {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
+  .header-right { display: flex; align-items: center; gap: 6px; }
 
   .count-badge {
     font-size: 11px;
@@ -124,7 +114,6 @@
     white-space: nowrap;
   }
 
-  /* ===== REPRODUCTOR SUPERIOR FIJO ===== */
   .top-player-fixed {
     position: fixed;
     top: var(--header-height);
@@ -147,10 +136,7 @@
     user-select: none;
   }
 
-  .player-stage:fullscreen {
-    width: 100vw;
-    height: 100vh;
-  }
+  .player-stage:fullscreen { width: 100vw; height: 100vh; }
 
   .stream-iframe {
     width: 100%;
@@ -163,11 +149,8 @@
     user-select: none;
   }
 
-  .stream-iframe.active {
-    display: block;
-  }
+  .stream-iframe.active { display: block; }
 
-  /* Escudo ligero para absorber toques invasivos iniciales */
   .ad-shield {
     position: absolute;
     inset: 0;
@@ -177,9 +160,7 @@
     cursor: pointer;
   }
 
-  .ad-shield.active {
-    display: block;
-  }
+  .ad-shield.active { display: block; }
 
   .player-placeholder {
     position: absolute;
@@ -194,23 +175,10 @@
     z-index: 15;
   }
 
-  .player-placeholder.hidden {
-    display: none;
-  }
+  .player-placeholder.hidden { display: none; }
 
-  .placeholder-title {
-    font-size: 15px;
-    font-weight: 800;
-    color: #fff1f2;
-    margin-bottom: 4px;
-    letter-spacing: 0.4px;
-  }
-
-  .placeholder-sub {
-    font-size: 12px;
-    color: #fca5a5;
-    max-width: 340px;
-  }
+  .placeholder-title { font-size: 15px; font-weight: 800; color: #fff1f2; margin-bottom: 4px; letter-spacing: 0.4px; }
+  .placeholder-sub { font-size: 12px; color: #fca5a5; max-width: 340px; }
 
   .player-info-bar {
     display: flex;
@@ -222,36 +190,11 @@
     border-top: 1px solid rgba(148, 163, 184, 0.14);
   }
 
-  .now-playing-meta {
-    min-width: 0;
-    flex: 1;
-  }
+  .now-playing-meta { min-width: 0; flex: 1; }
+  .now-playing-title { font-size: 13px; font-weight: 700; color: #fff1f2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .now-playing-sub { font-size: 11px; color: #fda4af; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  .now-playing-title {
-    font-size: 13px;
-    font-weight: 700;
-    color: #fff1f2;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .now-playing-sub {
-    font-size: 11px;
-    color: #fda4af;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  .player-controls {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    flex-shrink: 0;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-  }
+  .player-controls { display: flex; align-items: center; gap: 5px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
 
   .ctrl-btn {
     width: 30px;
@@ -269,25 +212,9 @@
     transition: all 0.15s ease;
   }
 
-  .ctrl-btn:hover {
-    background: #991b1b;
-    border-color: #f43f5e;
-    color: #ffffff;
-  }
-
-  .ctrl-btn.active,
-  .ctrl-btn.play-active {
-    background: linear-gradient(135deg, #dc2626, #be123c);
-    border-color: #fda4af;
-    color: #ffffff;
-    box-shadow: 0 0 10px var(--accent-glow);
-  }
-
-  .ctrl-btn.fav-active {
-    background: rgba(225, 29, 72, 0.28);
-    border-color: #fb7185;
-    color: #fecdd3;
-  }
+  .ctrl-btn:hover { background: #991b1b; border-color: #f43f5e; color: #ffffff; }
+  .ctrl-btn.active, .ctrl-btn.play-active { background: linear-gradient(135deg, #dc2626, #be123c); border-color: #fda4af; color: #ffffff; box-shadow: 0 0 10px var(--accent-glow); }
+  .ctrl-btn.fav-active { background: rgba(225, 29, 72, 0.28); border-color: #fb7185; color: #fecdd3; }
 
   .signals-strip {
     display: none;
@@ -300,234 +227,44 @@
     scrollbar-width: none;
   }
 
-  .signals-strip::-webkit-scrollbar {
-    display: none;
-  }
+  .signals-strip::-webkit-scrollbar { display: none; }
+  .signals-strip.visible { display: flex; }
 
-  .signals-strip.visible {
-    display: flex;
-  }
+  .signals-label { font-size: 10px; font-weight: 800; text-transform: uppercase; color: #fca5a5; letter-spacing: 0.5px; flex-shrink: 0; }
+  .signal-chip { padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(248, 113, 113, 0.25); background: #220b10; color: #fecdd3; font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease; }
+  .signal-chip.active { background: linear-gradient(135deg, #dc2626, #e11d48); border-color: #fda4af; color: #ffffff; }
 
-  .signals-label {
-    font-size: 10px;
-    font-weight: 800;
-    text-transform: uppercase;
-    color: #fca5a5;
-    letter-spacing: 0.5px;
-    flex-shrink: 0;
-  }
+  .main-content { padding-bottom: calc(var(--bottom-nav-height) + 22px); min-height: 100vh; }
 
-  .signal-chip {
-    padding: 4px 10px;
-    border-radius: 999px;
-    border: 1px solid rgba(248, 113, 113, 0.25);
-    background: #220b10;
-    color: #fecdd3;
-    font-size: 11px;
-    font-weight: 700;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: all 0.15s ease;
-  }
+  .primary-tabs { display: grid; grid-template-columns: 1fr 1fr; background: #14171f; border-bottom: 1px solid var(--border-subtle); }
+  .primary-tab { padding: 11px 8px; background: transparent; border: none; border-bottom: 3px solid transparent; color: #d1b3b8; font-size: 13px; font-weight: 800; cursor: pointer; transition: all 0.15s ease; text-align: center; }
+  .primary-tab.active { color: #ffffff; border-bottom-color: #f43f5e; background: rgba(225, 29, 72, 0.12); }
 
-  .signal-chip.active {
-    background: linear-gradient(135deg, #dc2626, #e11d48);
-    border-color: #fda4af;
-    color: #ffffff;
-  }
+  .search-wrap { padding: 10px 12px 6px; background: var(--bg-base); }
+  .search-box { position: relative; display: flex; align-items: center; }
+  .search-input { width: 100%; padding: 9px 34px 9px 12px; border-radius: 10px; border: 1px solid rgba(148, 163, 184, 0.18); background: #151821; color: #fff1f2; font-size: 13px; outline: none; transition: border-color 0.15s ease, box-shadow 0.15s ease; }
+  .search-input::placeholder { color: #a38b90; }
+  .search-input:focus { border-color: #f43f5e; box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.2); }
+  .search-clear { position: absolute; right: 8px; background: none; border: none; color: #fda4af; font-size: 14px; cursor: pointer; padding: 4px; display: none; }
+  .search-clear.visible { display: inline-flex; }
 
-  /* ===== CONTENIDO PRINCIPAL ===== */
-  .main-content {
-    padding-bottom: calc(var(--bottom-nav-height) + 22px);
-    min-height: 100vh;
-  }
+  .pills-bar { display: flex; align-items: center; gap: 7px; padding: 6px 12px 10px; overflow-x: auto; scrollbar-width: none; background: var(--bg-base); border-bottom: 1px solid var(--border-subtle); }
+  .pills-bar::-webkit-scrollbar { display: none; }
+  .pill-btn { padding: 6px 13px; border-radius: 999px; border: 1px solid rgba(148, 163, 184, 0.16); background: #161922; color: #cbd5e1; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: all 0.15s ease; }
+  .pill-btn:hover { border-color: rgba(244, 63, 94, 0.55); color: #ffffff; }
+  .pill-btn.active { background: linear-gradient(135deg, #be123c 0%, #e11d48 100%); border-color: rgba(253, 164, 175, 0.65); color: #ffffff; box-shadow: 0 2px 10px rgba(225, 29, 72, 0.24); }
 
-  /* ===== PESTAÑAS CATEGORÍA / FAVORITOS ===== */
-  .primary-tabs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: #14171f;
-    border-bottom: 1px solid var(--border-subtle);
-  }
+  .repo-status-bar { display: none; align-items: center; justify-content: space-between; gap: 8px; margin: 8px 12px 2px; padding: 7px 11px; border-radius: 10px; background: #151822; border: 1px solid rgba(148, 163, 184, 0.14); font-size: 11px; color: #cbd5e1; }
+  .repo-status-bar.visible { display: flex; }
+  .repo-status-tag { font-weight: 800; color: #fda4af; white-space: nowrap; }
 
-  .primary-tab {
-    padding: 11px 8px;
-    background: transparent;
-    border: none;
-    border-bottom: 3px solid transparent;
-    color: #d1b3b8;
-    font-size: 13px;
-    font-weight: 800;
-    cursor: pointer;
-    transition: all 0.15s ease;
-    text-align: center;
-  }
+  .event-subfilters { display: none; align-items: center; gap: 6px; padding: 8px 12px 2px; overflow-x: auto; scrollbar-width: none; }
+  .event-subfilters::-webkit-scrollbar { display: none; }
+  .event-subfilters.visible { display: flex; }
+  .subfilter-chip { padding: 4px 11px; border-radius: 8px; border: 1px solid rgba(248, 113, 113, 0.2); background: #17080c; color: #e5c5ca; font-size: 11px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .subfilter-chip.active { background: rgba(225, 29, 72, 0.25); border-color: #f43f5e; color: #ffffff; }
 
-  .primary-tab.active {
-    color: #ffffff;
-    border-bottom-color: #f43f5e;
-    background: rgba(225, 29, 72, 0.12);
-  }
-
-  /* ===== BARRA DE BÚSQUEDA ===== */
-  .search-wrap {
-    padding: 10px 12px 6px;
-    background: var(--bg-base);
-  }
-
-  .search-box {
-    position: relative;
-    display: flex;
-    align-items: center;
-  }
-
-  .search-input {
-    width: 100%;
-    padding: 9px 34px 9px 12px;
-    border-radius: 10px;
-    border: 1px solid rgba(148, 163, 184, 0.18);
-    background: #151821;
-    color: #fff1f2;
-    font-size: 13px;
-    outline: none;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-
-  .search-input::placeholder {
-    color: #a38b90;
-  }
-
-  .search-input:focus {
-    border-color: #f43f5e;
-    box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.2);
-  }
-
-  .search-clear {
-    position: absolute;
-    right: 8px;
-    background: none;
-    border: none;
-    color: #fda4af;
-    font-size: 14px;
-    cursor: pointer;
-    padding: 4px;
-    display: none;
-  }
-
-  .search-clear.visible {
-    display: inline-flex;
-  }
-
-  /* ===== PÍLDORAS HORIZONTALES ===== */
-  .pills-bar {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 6px 12px 10px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    background: var(--bg-base);
-    border-bottom: 1px solid var(--border-subtle);
-  }
-
-  .pills-bar::-webkit-scrollbar {
-    display: none;
-  }
-
-  .pill-btn {
-    padding: 6px 13px;
-    border-radius: 999px;
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    background: #161922;
-    color: #cbd5e1;
-    font-size: 12px;
-    font-weight: 700;
-    cursor: pointer;
-    white-space: nowrap;
-    flex-shrink: 0;
-    transition: all 0.15s ease;
-  }
-
-  .pill-btn:hover {
-    border-color: rgba(244, 63, 94, 0.55);
-    color: #ffffff;
-  }
-
-  .pill-btn.active {
-    background: linear-gradient(135deg, #be123c 0%, #e11d48 100%);
-    border-color: rgba(253, 164, 175, 0.65);
-    color: #ffffff;
-    box-shadow: 0 2px 10px rgba(225, 29, 72, 0.24);
-  }
-
-  /* ===== BANNER DE ESTADO DEL REPOSITORIO DE EVENTOS ===== */
-  .repo-status-bar {
-    display: none;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin: 8px 12px 2px;
-    padding: 7px 11px;
-    border-radius: 10px;
-    background: #151822;
-    border: 1px solid rgba(148, 163, 184, 0.14);
-    font-size: 11px;
-    color: #cbd5e1;
-  }
-
-  .repo-status-bar.visible {
-    display: flex;
-  }
-
-  .repo-status-tag {
-    font-weight: 800;
-    color: #fda4af;
-    white-space: nowrap;
-  }
-
-  /* ===== FILTROS SECUNDARIOS DE EVENTOS ===== */
-  .event-subfilters {
-    display: none;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 12px 2px;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-
-  .event-subfilters::-webkit-scrollbar {
-    display: none;
-  }
-
-  .event-subfilters.visible {
-    display: flex;
-  }
-
-  .subfilter-chip {
-    padding: 4px 11px;
-    border-radius: 8px;
-    border: 1px solid rgba(248, 113, 113, 0.2);
-    background: #17080c;
-    color: #e5c5ca;
-    font-size: 11px;
-    font-weight: 700;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-
-  .subfilter-chip.active {
-    background: rgba(225, 29, 72, 0.25);
-    border-color: #f43f5e;
-    color: #ffffff;
-  }
-
-  /* ===== LISTA DE FILAS NUMERADAS SIN LOGOTIPOS ===== */
-  .rows-list {
-    padding: 8px 12px 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
+  .rows-list { padding: 8px 12px 12px; display: flex; flex-direction: column; gap: 8px; }
 
   .stream-row {
     display: flex;
@@ -542,273 +279,49 @@
     transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
   }
 
-  .stream-row:hover {
-    background: linear-gradient(135deg, #1d212c 0%, #161922 100%);
-    border-color: rgba(251, 113, 133, 0.38);
-    transform: translateY(-1px);
-  }
+  .stream-row:hover { background: linear-gradient(135deg, #1d212c 0%, #161922 100%); border-color: rgba(251, 113, 133, 0.38); transform: translateY(-1px); }
+  .stream-row.playing { border-color: #f43f5e; background: linear-gradient(135deg, #24171f 0%, #161922 100%); box-shadow: 0 0 16px rgba(225, 29, 72, 0.22); }
 
-  .stream-row.playing {
-    border-color: #f43f5e;
-    background: linear-gradient(135deg, #24171f 0%, #161922 100%);
-    box-shadow: 0 0 16px rgba(225, 29, 72, 0.22);
-  }
+  .row-index { font-size: 12px; font-weight: 900; color: #fb7185; min-width: 34px; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+  .row-info { flex: 1; min-width: 0; }
+  .row-title { font-size: 14px; font-weight: 700; color: #f1f5f9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row-subtitle { font-size: 12px; color: #94a3b8; margin-top: 2px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
-  .row-index {
-    font-size: 12px;
-    font-weight: 900;
-    color: #fb7185;
-    min-width: 34px;
-    font-variant-numeric: tabular-nums;
-    flex-shrink: 0;
-  }
+  .status-tag { font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 5px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .status-live { background: rgba(239, 68, 68, 0.22); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.5); }
+  .status-upcoming { background: rgba(251, 146, 60, 0.16); color: #fdba74; border: 1px solid rgba(251, 146, 60, 0.38); }
+  .status-finished { background: rgba(107, 114, 128, 0.2); color: #9ca3af; border: 1px solid rgba(107, 114, 128, 0.35); }
 
-  .row-info {
-    flex: 1;
-    min-width: 0;
-  }
+  .row-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .fav-row-btn { width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(148, 163, 184, 0.18); background: #1a1e29; color: #fda4af; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.15s ease; }
+  .fav-row-btn.active { background: rgba(225, 29, 72, 0.28); border-color: #fb7185; color: #ffe4e6; }
+  .arrow-circle-btn { width: 34px; height: 34px; border-radius: 50%; border: none; background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%); color: #ffffff; font-size: 15px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 3px 10px rgba(220, 38, 38, 0.42); transition: transform 0.14s ease, filter 0.14s ease; }
+  .arrow-circle-btn:hover { transform: scale(1.06); filter: brightness(1.1); }
 
-  .row-title {
-    font-size: 14px;
-    font-weight: 700;
-    color: #f1f5f9;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
+  .empty-state { text-align: center; padding: 36px 18px; color: #94a3b8; font-size: 13px; background: #15070b; border: 1px dashed rgba(248, 113, 113, 0.2); border-radius: 12px; }
 
-  .row-subtitle {
-    font-size: 12px;
-    color: #94a3b8;
-    margin-top: 2px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
-  }
+  .profile-view { display: none; padding: 14px 12px; }
+  .profile-view.active { display: block; }
+  .profile-card { background: linear-gradient(145deg, #171a23 0%, #12151d 100%); border: 1px solid rgba(148, 163, 184, 0.16); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+  .profile-title { font-size: 16px; font-weight: 800; color: #fff1f2; margin-bottom: 4px; }
+  .profile-sub { font-size: 12px; color: #fca5a5; margin-bottom: 14px; }
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .stat-box { background: rgba(10, 4, 6, 0.75); border: 1px solid rgba(248, 113, 113, 0.15); border-radius: 10px; padding: 10px 8px; text-align: center; }
+  .stat-num { font-size: 18px; font-weight: 900; color: #fb7185; }
+  .stat-label { font-size: 11px; color: #cbd5e1; margin-top: 2px; }
 
-  .status-tag {
-    font-size: 10px;
-    font-weight: 800;
-    padding: 1px 6px;
-    border-radius: 5px;
-    text-transform: uppercase;
-    letter-spacing: 0.3px;
-  }
+  .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; height: var(--bottom-nav-height); background: linear-gradient(180deg, #151821 0%, #0d0f14 100%); border-top: 1px solid var(--border-subtle); display: grid; grid-template-columns: repeat(3, 1fr); z-index: 1000; box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.7); }
+  .bottom-tab { background: transparent; border: none; color: #9ca3af; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 11px; font-weight: 700; cursor: pointer; transition: color 0.15s ease; }
+  .bottom-tab .tab-icon { font-size: 16px; line-height: 1; }
+  .bottom-tab.active { color: #fb7185; }
 
-  .status-live {
-    background: rgba(239, 68, 68, 0.22);
-    color: #fca5a5;
-    border: 1px solid rgba(239, 68, 68, 0.5);
-  }
-
-  .status-upcoming {
-    background: rgba(251, 146, 60, 0.16);
-    color: #fdba74;
-    border: 1px solid rgba(251, 146, 60, 0.38);
-  }
-
-  .status-finished {
-    background: rgba(107, 114, 128, 0.2);
-    color: #9ca3af;
-    border: 1px solid rgba(107, 114, 128, 0.35);
-  }
-
-  .row-actions {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-shrink: 0;
-  }
-
-  .fav-row-btn {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    border: 1px solid rgba(148, 163, 184, 0.18);
-    background: #1a1e29;
-    color: #fda4af;
-    font-size: 14px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: all 0.15s ease;
-  }
-
-  .fav-row-btn.active {
-    background: rgba(225, 29, 72, 0.28);
-    border-color: #fb7185;
-    color: #ffe4e6;
-  }
-
-  .arrow-circle-btn {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    border: none;
-    background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%);
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 900;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    box-shadow: 0 3px 10px rgba(220, 38, 38, 0.42);
-    transition: transform 0.14s ease, filter 0.14s ease;
-  }
-
-  .arrow-circle-btn:hover {
-    transform: scale(1.06);
-    filter: brightness(1.1);
-  }
-
-  .empty-state {
-    text-align: center;
-    padding: 36px 18px;
-    color: #94a3b8;
-    font-size: 13px;
-    background: #15070b;
-    border: 1px dashed rgba(248, 113, 113, 0.2);
-    border-radius: 12px;
-  }
-
-  /* ===== PESTAÑA PERFIL ===== */
-  .profile-view {
-    display: none;
-    padding: 14px 12px;
-  }
-
-  .profile-view.active {
-    display: block;
-  }
-
-  .profile-card {
-    background: linear-gradient(145deg, #171a23 0%, #12151d 100%);
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: 14px;
-    padding: 16px;
-    margin-bottom: 12px;
-  }
-
-  .profile-title {
-    font-size: 16px;
-    font-weight: 800;
-    color: #fff1f2;
-    margin-bottom: 4px;
-  }
-
-  .profile-sub {
-    font-size: 12px;
-    color: #fca5a5;
-    margin-bottom: 14px;
-  }
-
-  .stats-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-  }
-
-  .stat-box {
-    background: rgba(10, 4, 6, 0.75);
-    border: 1px solid rgba(248, 113, 113, 0.15);
-    border-radius: 10px;
-    padding: 10px 8px;
-    text-align: center;
-  }
-
-  .stat-num {
-    font-size: 18px;
-    font-weight: 900;
-    color: #fb7185;
-  }
-
-  .stat-label {
-    font-size: 11px;
-    color: #cbd5e1;
-    margin-top: 2px;
-  }
-
-  /* ===== BARRA INFERIOR DE 3 PESTAÑAS ===== */
-  .bottom-nav {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: var(--bottom-nav-height);
-    background: linear-gradient(180deg, #151821 0%, #0d0f14 100%);
-    border-top: 1px solid var(--border-subtle);
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    z-index: 1000;
-    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.7);
-  }
-
-  .bottom-tab {
-    background: transparent;
-    border: none;
-    color: #9ca3af;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 2px;
-    font-size: 11px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: color 0.15s ease;
-  }
-
-  .bottom-tab .tab-icon {
-    font-size: 16px;
-    line-height: 1;
-  }
-
-  .bottom-tab.active {
-    color: #fb7185;
-  }
-
-  .exit-toast {
-    position: fixed;
-    left: 50%;
-    bottom: calc(var(--bottom-nav-height) + 16px);
-    z-index: 1100;
-    max-width: calc(100vw - 32px);
-    padding: 10px 16px;
-    border: 1px solid var(--border-subtle);
-    border-radius: 10px;
-    background: #1d212b;
-    color: var(--text-primary);
-    font-size: 13px;
-    text-align: center;
-    opacity: 0;
-    pointer-events: none;
-    transform: translate(-50%, 8px);
-    transition: opacity 0.2s ease, transform 0.2s ease;
-  }
-
-  .exit-toast.visible {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
+  .exit-toast { position: fixed; left: 50%; bottom: calc(var(--bottom-nav-height) + 16px); z-index: 1100; max-width: calc(100vw - 32px); padding: 10px 16px; border: 1px solid var(--border-subtle); border-radius: 10px; background: #1d212b; color: var(--text-primary); font-size: 13px; text-align: center; opacity: 0; pointer-events: none; transform: translate(-50%, 8px); transition: opacity 0.2s ease, transform 0.2s ease; }
+  .exit-toast.visible { opacity: 1; transform: translate(-50%, 0); }
 
   @media (min-width: 768px) {
-    :root {
-      --player-height: 320px;
-    }
-    .top-header,
-    .top-player-fixed,
-    .bottom-nav {
-      max-width: 780px;
-      left: 50%;
-      transform: translateX(-50%);
-    }
-    .main-content {
-      max-width: 780px;
-      margin: 0 auto;
-    }
+    :root { --player-height: 320px; }
+    .top-header, .top-player-fixed, .bottom-nav { max-width: 780px; left: 50%; transform: translateX(-50%); }
+    .main-content { max-width: 780px; margin: 0 auto; }
   }
 </style>
 </head>
@@ -816,7 +329,6 @@
 
   <div class="exit-toast" id="exitToast" role="status" aria-live="polite"></div>
 
-  <!-- ENCABEZADO SUPERIOR FIJO -->
   <header class="top-header" id="topHeader">
     <div class="brand-group">
       <span class="brand-logo">STREAM PLAY</span>
@@ -828,7 +340,6 @@
     </div>
   </header>
 
-  <!-- REPRODUCTOR SUPERIOR FIJO -->
   <section class="top-player-fixed" id="topPlayerFixed" aria-label="Reproductor principal">
     <div class="player-stage" id="playerStage">
       <div class="player-placeholder" id="playerPlaceholder">
@@ -874,41 +385,27 @@
     </div>
   </section>
 
-  <!-- CONTENIDO PRINCIPAL -->
   <main class="main-content" id="mainContent">
-
-    <!-- VISTA PRINCIPAL DE TV / EVENTOS -->
     <div id="tvExplorerView">
-      <!-- Pestañas Categoría / Favoritos -->
       <div class="primary-tabs" role="tablist">
         <button class="primary-tab active" id="tabCategoria" data-tab="categoria" role="tab">Categoría</button>
         <button class="primary-tab" id="tabFavoritos" data-tab="favoritos" role="tab">Favoritos</button>
       </div>
 
-      <!-- Buscador -->
       <div class="search-wrap">
         <div class="search-box">
-          <input
-            type="text"
-            id="searchInput"
-            class="search-input"
-            placeholder="Buscar canal, equipo, liga o señal..."
-            autocomplete="off"
-          >
+          <input type="text" id="searchInput" class="search-input" placeholder="Buscar canal, equipo, liga o señal..." autocomplete="off">
           <button class="search-clear" id="searchClearBtn" title="Limpiar búsqueda" aria-label="Limpiar búsqueda">✕</button>
         </div>
       </div>
 
-      <!-- Barra de Píldoras Horizontales -->
       <div class="pills-bar" id="pillsBar" role="navigation" aria-label="Categorías y competiciones"></div>
 
-      <!-- Estado Automático del Repositorio de Eventos -->
       <div class="repo-status-bar" id="repoStatusBar">
         <span id="repoStatusMessage">Repositorio automático • Finalizados se borran 30 min después</span>
         <span class="repo-status-tag" id="repoSyncBadge">AUTO</span>
       </div>
 
-      <!-- Subfiltros de Estado para Eventos -->
       <div class="event-subfilters" id="eventSubfilters">
         <button class="subfilter-chip active" data-status="all">Todos</button>
         <button class="subfilter-chip" data-status="LIVE">En Vivo</button>
@@ -916,73 +413,40 @@
         <button class="subfilter-chip" data-status="FINISHED">Finalizados</button>
       </div>
 
-      <!-- Lista de Filas Numeradas -->
       <div class="rows-list" id="rowsList"></div>
     </div>
 
-    <!-- VISTA DE PERFIL -->
     <section class="profile-view" id="profileView" aria-label="Perfil y ajustes">
       <div class="profile-card">
         <div class="profile-title">Perfil STREAM PLAY</div>
         <div class="profile-sub">Eventos sincronizados automáticamente desde el repositorio y ordenados por estado.</div>
-
         <div class="stats-grid">
-          <div class="stat-box">
-            <div class="stat-num" id="statChannelsCount">113</div>
-            <div class="stat-label">Canales</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num" id="statEventsCount">0</div>
-            <div class="stat-label">Eventos activos</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num" id="statFavsCount">0</div>
-            <div class="stat-label">Favoritos</div>
-          </div>
+          <div class="stat-box"><div class="stat-num" id="statChannelsCount">113</div><div class="stat-label">Canales</div></div>
+          <div class="stat-box"><div class="stat-num" id="statEventsCount">0</div><div class="stat-label">Eventos activos</div></div>
+          <div class="stat-box"><div class="stat-num" id="statFavsCount">0</div><div class="stat-label">Favoritos</div></div>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- BARRA INFERIOR DE 3 PESTAÑAS -->
   <nav class="bottom-nav" id="bottomNav" aria-label="Navegación principal">
-    <button class="bottom-tab active" data-nav="inicio" type="button">
-      <span class="tab-icon">⌂</span>
-      <span>Inicio</span>
-    </button>
-    <button class="bottom-tab" data-nav="tv" type="button">
-      <span class="tab-icon">▣</span>
-      <span>TV</span>
-    </button>
-    <button class="bottom-tab" data-nav="perfil" type="button">
-      <span class="tab-icon">◉</span>
-      <span>Perfil</span>
-    </button>
+    <button class="bottom-tab active" data-nav="inicio" type="button"><span class="tab-icon">⌂</span><span>Inicio</span></button>
+    <button class="bottom-tab" data-nav="tv" type="button"><span class="tab-icon">▣</span><span>TV</span></button>
+    <button class="bottom-tab" data-nav="perfil" type="button"><span class="tab-icon">◉</span><span>Perfil</span></button>
   </nav>
 
 <script>
 (function () {
   "use strict";
 
-  // Bloquea aperturas de ventanas emergentes no solicitadas desde la app
-  try {
-    window.open = function () {
-      return null;
-    };
-  } catch (_) {}
+  try { window.open = function () { return null; }; } catch (_) {}
 
-  const REPO_EVENTS_URLS = [
-    "./eventos.json",
-    "./eventos%20(5).json"
-  ];
+  const REPO_EVENTS_URLS = ["./eventos.json", "./eventos%20(5).json"];
+  const REPO_CHANNELS_URL = "./canales.json";
   const FINISHED_RETENTION_MS = 30 * 60 * 1000;
   const AUTO_REFRESH_MS = 2 * 60 * 1000;
   const STATUS_TICK_MS = 30 * 1000;
-
-  // Si el proveedor cambia de dominio espejo para los embeds, ajústalo aquí
-  // y se aplicará a todos los canales automáticamente sin tocar el arreglo CHANNELS.
-  const EMBED_MIRROR_OVERRIDE = ""; // Ej: "https://otro-dominio.ejemplo"
+  const EMBED_MIRROR_OVERRIDE = "";
 
   const STORAGE_KEYS = {
     FAVS: "streamplay_favs_v1",
@@ -1008,17 +472,10 @@
     if (!rawUrl) return "";
     const { autoplay = true, muted = false } = options;
     const lower = rawUrl.toLowerCase();
-
-    if (lower.endsWith(".ts") || lower.includes(".ts?")) {
-      return rawUrl;
-    }
-
+    if (lower.endsWith(".ts") || lower.includes(".ts?")) return rawUrl;
     try {
       const urlObj = new URL(rawUrl, window.location.href);
-      if (autoplay && !urlObj.searchParams.has("autoplay")) {
-        urlObj.searchParams.set("autoplay", "1");
-      }
-      // Limpia mute/muted para intentar iniciar con volumen por defecto
+      if (autoplay && !urlObj.searchParams.has("autoplay")) urlObj.searchParams.set("autoplay", "1");
       urlObj.searchParams.delete("mute");
       urlObj.searchParams.delete("muted");
       if (muted) {
@@ -1031,8 +488,8 @@
     }
   }
 
-  // ===================== 113 CANALES MANTENIDOS =====================
-  const CHANNELS = [
+  // Respaldo embebido (113 canales) si ./canales.json no está disponible
+  let CHANNELS = [
     { name: "TUDN", url: "https://embed.saohgdasregions.fun/embed2/tudn.php", category: "Deportes" },
     { name: "Gol Perú", url: "https://embed.saohgdasregions.fun/embed2/golperu.php", category: "Deportes" },
     { name: "TNT Sports", url: "https://embed.saohgdasregions.fun/embed2/tntsports.php", category: "Deportes" },
@@ -1156,7 +613,6 @@
     { name: "FM Hot Kids", url: "https://embed.saohgdasregions.fun/embed2/fmhotkids.php", category: "Infantiles" }
   ];
 
-  // ===================== EVENTOS DE RESPALDO =====================
   const DEFAULT_EVENTS = [
     {
       id: "premier-league-fulham-vs-brentford-20261212",
@@ -1167,94 +623,6 @@
       startTime: "10:00",
       endTime: "12:00",
       signals: [{ label: "Disney 13", url: "https://la18tv.su/vivo/canales.php?stream=disney13" }]
-    },
-    {
-      id: "premier-league-ipswich-town-vs-newcastle-united-20261212",
-      team1: "Ipswich Town",
-      team2: "Newcastle United",
-      competition: "Premier League",
-      date: "2026-12-12",
-      startTime: "10:00",
-      endTime: "12:00",
-      signals: [
-        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espn" },
-        { label: "Disney 14", url: "https://la18tv.su/vivo/canales.php?stream=disney14" }
-      ]
-    },
-    {
-      id: "premier-league-liverpool-vs-leeds-20261212",
-      team1: "Liverpool",
-      team2: "Leeds",
-      competition: "Premier League",
-      date: "2026-12-12",
-      startTime: "10:00",
-      endTime: "12:00",
-      signals: [
-        { label: "Disney 11", url: "https://la18tv.su/vivo/canales.php?stream=disney11" },
-        { label: "Telemundo", url: "https://la18tv.su/vivo/canales.php?stream=telemundo" }
-      ]
-    },
-    {
-      id: "laliga-villarreal-vs-rayo-vallecano-20261212",
-      team1: "Villarreal",
-      team2: "Rayo Vallecano",
-      competition: "LaLiga",
-      date: "2026-12-12",
-      startTime: "10:15",
-      endTime: "12:15",
-      signals: [
-        { label: "ESPN Deportes", url: "https://la18tv.su/vivo/canales.php?stream=espndeportes" },
-        { label: "DSports", url: "https://la18tv.su/vivo/canales.php?stream=dsports" }
-      ]
-    },
-    {
-      id: "super-lig-eyupspor-vs-galatasaray-20261212",
-      team1: "Eyüpspor",
-      team2: "Galatasaray",
-      competition: "Süper Lig",
-      date: "2026-12-12",
-      startTime: "11:00",
-      endTime: "13:00",
-      signals: [{ label: "Disney 15", url: "https://la18tv.su/vivo/canales.php?stream=disney15" }]
-    },
-    {
-      id: "ligue-1-paris-saint-germain-vs-paris-fc-20261212",
-      team1: "París Saint-Germain",
-      team2: "Paris FC",
-      competition: "Ligue 1",
-      date: "2026-12-12",
-      startTime: "11:15",
-      endTime: "13:15",
-      signals: [
-        { label: "ESPN 3", url: "https://la18tv.su/vivo/canales.php?stream=espn3" },
-        { label: "Disney 16", url: "https://la18tv.su/vivo/canales.php?stream=disney16" }
-      ]
-    },
-    {
-      id: "serie-a-lecce-vs-sassuolo-20261212",
-      team1: "Lecce",
-      team2: "Sassuolo",
-      competition: "Serie A",
-      date: "2026-12-12",
-      startTime: "12:00",
-      endTime: "14:00",
-      signals: [
-        { label: "Disney 17", url: "https://la18tv.su/vivo/canales.php?stream=disney17" },
-        { label: "Universo", url: "https://la18tv.su/vivo/canales.php?stream=universo" }
-      ]
-    },
-    {
-      id: "nba-memphis-grizzlies-vs-milwaukee-bucks-20261212",
-      team1: "Memphis Grizzlies",
-      team2: "Milwaukee Bucks",
-      competition: "NBA",
-      date: "2026-12-12",
-      startTime: "17:00",
-      endTime: "19:00",
-      signals: [
-        { label: "Nba 01", url: "https://la18tv.su/vivo/canales.php?stream=nba01" },
-        { label: "ESPN", url: "https://la18tv.su/vivo/canales.php?stream=espnmx" }
-      ]
     }
   ];
 
@@ -1267,28 +635,18 @@
     "Internacionales"
   ];
 
-  const STATUS_PRIORITY = {
-    LIVE: 1,
-    UPCOMING: 2,
-    FINISHED: 3
-  };
+  const STATUS_PRIORITY = { LIVE: 1, UPCOMING: 2, FINISHED: 3 };
 
   function loadFavorites() {
     try {
       const raw = localStorage.getItem(STORAGE_KEYS.FAVS);
       const parsed = raw ? JSON.parse(raw) : [];
       return Array.isArray(parsed) ? parsed : [];
-    } catch (_) {
-      return [];
-    }
+    } catch (_) { return []; }
   }
 
   function loadAutoplayMuted() {
-    try {
-      return localStorage.getItem(STORAGE_KEYS.AUTOPLAY_MUTED) === "1";
-    } catch (_) {
-      return false;
-    }
+    try { return localStorage.getItem(STORAGE_KEYS.AUTOPLAY_MUTED) === "1"; } catch (_) { return false; }
   }
 
   const state = {
@@ -1312,14 +670,12 @@
   const mainContent = document.getElementById("mainContent");
   const headerCountBadge = document.getElementById("headerCountBadge");
   const appRefreshBtn = document.getElementById("appRefreshBtn");
-
   const playerStage = document.getElementById("playerStage");
   const playerPlaceholder = document.getElementById("playerPlaceholder");
   const adShield = document.getElementById("adShield");
   const videoIframe = document.getElementById("videoIframe");
   const nowPlayingTitle = document.getElementById("nowPlayingTitle");
   const nowPlayingSub = document.getElementById("nowPlayingSub");
-
   const prevBtn = document.getElementById("prevBtn");
   const playBtn = document.getElementById("playBtn");
   const nextBtn = document.getElementById("nextBtn");
@@ -1328,26 +684,35 @@
   const favPlayerBtn = document.getElementById("favPlayerBtn");
   const fullscreenBtn = document.getElementById("fullscreenBtn");
   const stopBtn = document.getElementById("stopBtn");
+  const signalsStrip = document.getElementById("signalsStrip");
+  const signalsButtonsContainer = document.getElementById("signalsButtonsContainer");
+  const tvExplorerView = document.getElementById("tvExplorerView");
+  const profileView = document.getElementById("profileView");
+  const tabCategoria = document.getElementById("tabCategoria");
+  const tabFavoritos = document.getElementById("tabFavoritos");
+  const searchInput = document.getElementById("searchInput");
+  const searchClearBtn = document.getElementById("searchClearBtn");
+  const pillsBar = document.getElementById("pillsBar");
+  const repoStatusBar = document.getElementById("repoStatusBar");
+  const repoStatusMessage = document.getElementById("repoStatusMessage");
+  const repoSyncBadge = document.getElementById("repoSyncBadge");
+  const eventSubfilters = document.getElementById("eventSubfilters");
+  const rowsList = document.getElementById("rowsList");
+  const statChannelsCount = document.getElementById("statChannelsCount");
+  const statEventsCount = document.getElementById("statEventsCount");
+  const statFavsCount = document.getElementById("statFavsCount");
 
   let shieldTimer = null;
 
   function armAdShield() {
     if (!adShield || state.userInteracted) return;
-    if (shieldTimer) {
-      clearTimeout(shieldTimer);
-      shieldTimer = null;
-    }
+    if (shieldTimer) { clearTimeout(shieldTimer); shieldTimer = null; }
     adShield.classList.add("active");
   }
 
   function disarmAdShield() {
-    if (shieldTimer) {
-      clearTimeout(shieldTimer);
-      shieldTimer = null;
-    }
-    if (adShield) {
-      adShield.classList.remove("active");
-    }
+    if (shieldTimer) { clearTimeout(shieldTimer); shieldTimer = null; }
+    if (adShield) adShield.classList.remove("active");
   }
 
   function onFirstUserGesture() {
@@ -1356,9 +721,7 @@
     disarmAdShield();
     if (state.activeItem && state.activeItem.baseUrl && !state.autoplayMuted) {
       const freshUrl = buildAutoplayUrl(state.activeItem.baseUrl, { autoplay: true, muted: false });
-      if (videoIframe.src !== freshUrl) {
-        videoIframe.src = freshUrl;
-      }
+      if (videoIframe.src !== freshUrl) videoIframe.src = freshUrl;
     }
   }
 
@@ -1383,29 +746,6 @@
     element.addEventListener("selectstart", (event) => event.preventDefault());
   });
 
-  const signalsStrip = document.getElementById("signalsStrip");
-  const signalsButtonsContainer = document.getElementById("signalsButtonsContainer");
-
-  const tvExplorerView = document.getElementById("tvExplorerView");
-  const profileView = document.getElementById("profileView");
-  const tabCategoria = document.getElementById("tabCategoria");
-  const tabFavoritos = document.getElementById("tabFavoritos");
-
-  const searchInput = document.getElementById("searchInput");
-  const searchClearBtn = document.getElementById("searchClearBtn");
-  const pillsBar = document.getElementById("pillsBar");
-
-  const repoStatusBar = document.getElementById("repoStatusBar");
-  const repoStatusMessage = document.getElementById("repoStatusMessage");
-  const repoSyncBadge = document.getElementById("repoSyncBadge");
-
-  const eventSubfilters = document.getElementById("eventSubfilters");
-  const rowsList = document.getElementById("rowsList");
-
-  const statChannelsCount = document.getElementById("statChannelsCount");
-  const statEventsCount = document.getElementById("statEventsCount");
-  const statFavsCount = document.getElementById("statFavsCount");
-
   function syncMuteAutoplayButton() {
     if (!muteAutoplayBtn) return;
     muteAutoplayBtn.textContent = state.autoplayMuted ? "🔇" : "🔊";
@@ -1417,9 +757,7 @@
 
   function setAutoplayMuted(nextMuted) {
     state.autoplayMuted = Boolean(nextMuted);
-    try {
-      localStorage.setItem(STORAGE_KEYS.AUTOPLAY_MUTED, state.autoplayMuted ? "1" : "0");
-    } catch (_) {}
+    try { localStorage.setItem(STORAGE_KEYS.AUTOPLAY_MUTED, state.autoplayMuted ? "1" : "0"); } catch (_) {}
     syncMuteAutoplayButton();
     if (state.activeItem && state.activeItem.baseUrl) {
       loadStreamUrl(
@@ -1436,32 +774,23 @@
     const headerH = topHeader ? topHeader.offsetHeight : 54;
     const playerH = topPlayerFixed ? topPlayerFixed.offsetHeight : 265;
     document.documentElement.style.setProperty("--header-height", headerH + "px");
-    if (mainContent) {
-      mainContent.style.paddingTop = (headerH + playerH) + "px";
-    }
+    if (mainContent) mainContent.style.paddingTop = (headerH + playerH) + "px";
   }
 
   window.addEventListener("resize", syncTopOffset);
 
   function saveFavorites() {
-    try {
-      localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(state.favorites));
-    } catch (_) {}
+    try { localStorage.setItem(STORAGE_KEYS.FAVS, JSON.stringify(state.favorites)); } catch (_) {}
     updateStatsUI();
   }
 
-  function isFavorite(favKey) {
-    return state.favorites.includes(favKey);
-  }
+  function isFavorite(favKey) { return state.favorites.includes(favKey); }
 
   function toggleFavorite(favKey) {
     if (!favKey) return;
     const idx = state.favorites.indexOf(favKey);
-    if (idx >= 0) {
-      state.favorites.splice(idx, 1);
-    } else {
-      state.favorites.push(favKey);
-    }
+    if (idx >= 0) state.favorites.splice(idx, 1);
+    else state.favorites.push(favKey);
     saveFavorites();
     syncPlayerFavButton();
     renderRows();
@@ -1478,11 +807,7 @@
       const [y, m, d] = String(dateStr).trim().split("-").map(Number);
       return { year: y, month: m - 1, day: d };
     }
-    return {
-      year: fallbackDate.getFullYear(),
-      month: fallbackDate.getMonth(),
-      day: fallbackDate.getDate()
-    };
+    return { year: fallbackDate.getFullYear(), month: fallbackDate.getMonth(), day: fallbackDate.getDate() };
   }
 
   function parseTimeParts(timeStr) {
@@ -1499,67 +824,27 @@
     const { year, month, day } = parseDateParts(ev.date, nowDate);
     const startParts = parseTimeParts(ev.startTime);
     const endParts = parseTimeParts(ev.endTime);
-
-    if (!startParts) {
-      return {
-        startMs: nowDate.getTime() - 60000,
-        endMs: nowDate.getTime() + 60 * 60000
-      };
-    }
-
+    if (!startParts) return { startMs: nowDate.getTime() - 60000, endMs: nowDate.getTime() + 60 * 60000 };
     const startMs = new Date(year, month, day, startParts.hh, startParts.mm, 0, 0).getTime();
-    let endMs;
-
-    if (endParts) {
-      endMs = new Date(year, month, day, endParts.hh, endParts.mm, 0, 0).getTime();
-      if (endMs <= startMs) {
-        endMs += 24 * 60 * 60 * 1000;
-      }
-    } else {
-      endMs = startMs + 120 * 60 * 1000;
-    }
-
+    let endMs = endParts ? new Date(year, month, day, endParts.hh, endParts.mm, 0, 0).getTime() : startMs + 120 * 60 * 1000;
+    if (endParts && endMs <= startMs) endMs += 24 * 60 * 60 * 1000;
     return { startMs, endMs };
   }
 
   function evaluateAndPruneEvents(nowMs = Date.now()) {
     const nowDate = new Date(nowMs);
     const processed = [];
-
     for (const ev of state.rawEvents) {
       const { startMs, endMs } = computeEventWindow(ev, nowDate);
-      const msSinceEnd = nowMs - endMs;
-
-      if (msSinceEnd > FINISHED_RETENTION_MS) {
-        continue;
-      }
-
-      let status;
-      if (nowMs < startMs) {
-        status = "UPCOMING";
-      } else if (nowMs <= endMs) {
-        status = "LIVE";
-      } else {
-        status = "FINISHED";
-      }
-
-      processed.push({
-        ...ev,
-        _status: status,
-        _startMs: startMs,
-        _endMs: endMs
-      });
+      if (nowMs - endMs > FINISHED_RETENTION_MS) continue;
+      const status = nowMs < startMs ? "UPCOMING" : (nowMs <= endMs ? "LIVE" : "FINISHED");
+      processed.push({ ...ev, _status: status, _startMs: startMs, _endMs: endMs });
     }
-
     processed.sort((a, b) => {
       const prioDiff = (STATUS_PRIORITY[a._status] || 99) - (STATUS_PRIORITY[b._status] || 99);
       if (prioDiff !== 0) return prioDiff;
-      if (a._status === "FINISHED") {
-        return b._endMs - a._endMs;
-      }
-      return a._startMs - b._startMs;
+      return a._status === "FINISHED" ? b._endMs - a._endMs : a._startMs - b._startMs;
     });
-
     state.events = processed;
     updateStatsUI();
   }
@@ -1573,82 +858,83 @@
   function normalizeGithubRawUrl(rawInput) {
     const trimmed = (rawInput || "").trim();
     if (!trimmed) return "";
-
     try {
       const urlObj = new URL(trimmed, window.location.href);
       if (urlObj.hostname === "github.com") {
         const segments = urlObj.pathname.split("/").filter(Boolean);
         const typeIdx = segments.findIndex(seg => seg === "blob" || seg === "raw" || seg === "tree");
         if (segments.length >= 5 && typeIdx >= 2) {
-          const owner = segments[0];
-          const repo = segments[1];
-          const branch = segments[typeIdx + 1];
-          const filePath = segments.slice(typeIdx + 2).join("/");
-          if (owner && repo && branch && filePath) {
-            return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${filePath}`;
-          }
+          const owner = segments[0], repo = segments[1], branch = segments[typeIdx + 1], filePath = segments.slice(typeIdx + 2).join("/");
+          if (owner && repo && branch && filePath) return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${filePath}`;
         }
       }
       return urlObj.toString();
-    } catch (_) {
-      return trimmed;
-    }
+    } catch (_) { return trimmed; }
   }
 
   function normalizeEventList(rawData) {
-    const list = Array.isArray(rawData)
-      ? rawData
-      : (rawData && Array.isArray(rawData.events) ? rawData.events : null);
-
+    const list = Array.isArray(rawData) ? rawData : (rawData && Array.isArray(rawData.events) ? rawData.events : null);
     if (!list) return null;
+    return list.map((item, idx) => {
+      const signals = Array.isArray(item.signals) && item.signals.length > 0
+        ? item.signals.filter(s => s && s.url)
+        : (item.url ? [{ label: "Señal 1", url: item.url }] : []);
+      return {
+        id: item.id || `evt-${idx}-${item.team1 || "a"}-${item.team2 || "b"}`,
+        team1: item.team1 || "Equipo 1",
+        team2: item.team2 || "Equipo 2",
+        competition: item.competition || "Evento Deportivo",
+        date: item.date || "",
+        startTime: item.startTime || "",
+        endTime: item.endTime || "",
+        signals
+      };
+    }).filter(ev => ev.signals.length > 0);
+  }
 
-    return list
-      .map((item, idx) => {
-        const signals = Array.isArray(item.signals) && item.signals.length > 0
-          ? item.signals.filter(s => s && s.url)
-          : (item.url ? [{ label: "Señal 1", url: item.url }] : []);
+  async function fetchChannelsFromRepository() {
+    try {
+      const res = await fetch(`${REPO_CHANNELS_URL}?_t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const list = Array.isArray(data) ? data : (Array.isArray(data.channels) ? data.channels : null);
+      if (!list || list.length === 0) return;
 
-        return {
-          id: item.id || `evt-${idx}-${item.team1 || "a"}-${item.team2 || "b"}`,
-          team1: item.team1 || "Equipo 1",
-          team2: item.team2 || "Equipo 2",
-          competition: item.competition || "Evento Deportivo",
-          date: item.date || "",
-          startTime: item.startTime || "",
-          endTime: item.endTime || "",
-          signals
-        };
-      })
-      .filter(ev => ev.signals.length > 0);
+      CHANNELS = list
+        .filter(ch => ch && ch.name && ch.url)
+        .map(ch => ({
+          name: String(ch.name),
+          url: String(ch.url),
+          category: ch.category ? String(ch.category) : "Deportes",
+          region: ch.region ? String(ch.region) : ""
+        }));
+
+      updateStatsUI();
+      updateSectionVisibility();
+      renderRows();
+    } catch (_) {
+      // Mantiene CHANNELS embebido como respaldo
+    }
   }
 
   async function fetchEventsFromRepository() {
     let loadedFromRepository = false;
-
     for (const eventsUrl of REPO_EVENTS_URLS) {
       const targetUrl = normalizeGithubRawUrl(eventsUrl);
       if (!targetUrl) continue;
-
       try {
         const sep = targetUrl.includes("?") ? "&" : "?";
         const response = await fetch(`${targetUrl}${sep}_t=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}`);
-        }
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const json = await response.json();
         const normalized = normalizeEventList(json);
-        if (!normalized) {
-          throw new Error("Formato JSON inválido");
-        }
-
+        if (!normalized) throw new Error("Formato JSON inválido");
         state.rawEvents = normalized;
         state.repoSourceLabel = "Repositorio sincronizado";
         if (repoSyncBadge) repoSyncBadge.textContent = "REPO OK";
         loadedFromRepository = true;
         break;
-      } catch (_) {
-        // Probar el siguiente archivo disponible.
-      }
+      } catch (_) {}
     }
 
     if (!loadedFromRepository) {
@@ -1663,13 +949,11 @@
 
     if (prevPill.startsWith("COMP:")) {
       const compName = prevPill.slice(5);
-      const stillExists = state.events.some(ev => ev.competition === compName);
-      if (!stillExists) {
+      if (!state.events.some(ev => ev.competition === compName)) {
         state.activePill = "Eventos";
         renderPills();
       }
     }
-
     updateSectionVisibility();
     renderRows();
   }
@@ -1695,21 +979,16 @@
       syncTopOffset();
       return;
     }
-
     signalsStrip.classList.add("visible");
     signalsButtonsContainer.innerHTML = "";
-
     ev.signals.forEach((sig, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "signal-chip" + (idx === activeSigIdx ? " active" : "");
       btn.textContent = sig.label || `Señal ${idx + 1}`;
-      btn.addEventListener("click", () => {
-        playEvent(ev, idx);
-      });
+      btn.addEventListener("click", () => playEvent(ev, idx));
       signalsButtonsContainer.appendChild(btn);
     });
-
     syncTopOffset();
   }
 
@@ -1718,23 +997,15 @@
     const autoplay = playOptions.autoplay !== undefined ? playOptions.autoplay : true;
     const muted = playOptions.muted !== undefined ? playOptions.muted : false;
     const finalUrl = buildAutoplayUrl(baseUrl, { autoplay, muted });
-
-    state.activeItem = {
-      ...metaObj,
-      baseUrl,
-      url: finalUrl
-    };
-
+    state.activeItem = { ...metaObj, baseUrl, url: finalUrl };
     playerPlaceholder.classList.add("hidden");
     videoIframe.classList.add("active");
     videoIframe.src = finalUrl;
     armAdShield();
-
     const audioTag = muted ? " • Silenciado" : " • Volumen activo";
     nowPlayingTitle.textContent = title || "Transmisión en vivo";
     nowPlayingSub.textContent = (subtitle || "STREAM PLAY") + audioTag;
     playBtn.classList.add("play-active");
-
     syncPlayerFavButton();
     renderRows();
   }
@@ -1742,21 +1013,16 @@
   function playChannel(channelIndex) {
     const ch = CHANNELS[channelIndex];
     if (!ch) return;
-
     const resolvedUrl = normalizeChannelUrl(ch.url);
+    const subtitle = ch.region && ch.region !== "STREAMPLAY"
+      ? `Canal TV • ${ch.region} • ${ch.category}`
+      : `Canal TV • ${ch.category}`;
     renderSignalsStrip(null, 0);
     loadStreamUrl(
       resolvedUrl,
       ch.name,
-      `Canal TV • ${ch.category}`,
-      {
-        kind: "channel",
-        index: channelIndex,
-        signalIndex: 0,
-        title: ch.name,
-        subtitle: `Canal TV • ${ch.category}`,
-        favKey: `ch:${ch.name}`
-      },
+      subtitle,
+      { kind: "channel", index: channelIndex, signalIndex: 0, title: ch.name, subtitle, favKey: `ch:${ch.name}` },
       { autoplay: true, muted: state.autoplayMuted }
     );
   }
@@ -1766,28 +1032,13 @@
     const safeIdx = Math.max(0, Math.min(signalIndex, ev.signals.length - 1));
     const sig = ev.signals[safeIdx];
     const eventIdx = state.events.findIndex(item => item.id === ev.id);
-
     renderSignalsStrip(ev, safeIdx);
-    const scheduleInfo = [
-      ev.competition,
-      ev.startTime && ev.endTime ? `${ev.startTime} - ${ev.endTime}` : ev.startTime,
-      sig.label || `Señal ${safeIdx + 1}`
-    ]
-      .filter(Boolean)
-      .join(" • ");
-
+    const scheduleInfo = [ev.competition, ev.startTime && ev.endTime ? `${ev.startTime} - ${ev.endTime}` : ev.startTime, sig.label || `Señal ${safeIdx + 1}`].filter(Boolean).join(" • ");
     loadStreamUrl(
       normalizeChannelUrl(sig.url),
       `${ev.team1} vs ${ev.team2}`,
       scheduleInfo,
-      {
-        kind: "event",
-        index: eventIdx >= 0 ? eventIdx : 0,
-        signalIndex: safeIdx,
-        title: `${ev.team1} vs ${ev.team2}`,
-        subtitle: scheduleInfo,
-        favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`
-      },
+      { kind: "event", index: eventIdx >= 0 ? eventIdx : 0, signalIndex: safeIdx, title: `${ev.team1} vs ${ev.team2}`, subtitle: scheduleInfo, favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}` },
       { autoplay: true, muted: state.autoplayMuted }
     );
   }
@@ -1797,68 +1048,47 @@
     if (state.activeItem && state.activeItem.baseUrl) {
       videoIframe.classList.add("active");
       playerPlaceholder.classList.add("hidden");
-      videoIframe.src = buildAutoplayUrl(state.activeItem.baseUrl, {
-        autoplay: true,
-        muted: state.autoplayMuted
-      });
+      videoIframe.src = buildAutoplayUrl(state.activeItem.baseUrl, { autoplay: true, muted: state.autoplayMuted });
       disarmAdShield();
       playBtn.classList.add("play-active");
       return;
     }
-
     if (state.visibleItems.length > 0) {
       const first = state.visibleItems[0];
-      if (first.kind === "channel") {
-        playChannel(first.channelIndex);
-      } else if (first.kind === "event") {
-        playEvent(first.eventData, 0);
-      }
-    } else if (CHANNELS.length > 0) {
-      playChannel(0);
-    }
+      if (first.kind === "channel") playChannel(first.channelIndex);
+      else if (first.kind === "event") playEvent(first.eventData, 0);
+    } else if (CHANNELS.length > 0) playChannel(0);
   }
 
   function stepAdjacentItem(delta) {
     if (state.visibleItems.length > 0 && state.activeItem) {
       const currentPos = state.visibleItems.findIndex(item => {
-        if (state.activeItem.kind === "channel" && item.kind === "channel") {
-          return item.channelIndex === state.activeItem.index;
-        }
+        if (state.activeItem.kind === "channel" && item.kind === "channel") return item.channelIndex === state.activeItem.index;
         if (state.activeItem.kind === "event" && item.kind === "event") {
           return item.eventData.id === state.activeItem.favKey.replace(/^ev:/, "") ||
             `${item.eventData.team1} vs ${item.eventData.team2}` === state.activeItem.title;
         }
         return false;
       });
-
       if (currentPos >= 0) {
         const nextPos = (currentPos + delta + state.visibleItems.length) % state.visibleItems.length;
         const target = state.visibleItems[nextPos];
-        if (target.kind === "channel") {
-          playChannel(target.channelIndex);
-        } else {
-          playEvent(target.eventData, 0);
-        }
+        if (target.kind === "channel") playChannel(target.channelIndex);
+        else playEvent(target.eventData, 0);
         return;
       }
     }
-
     if (state.activeItem && state.activeItem.kind === "channel") {
-      const nextChIdx = (state.activeItem.index + delta + CHANNELS.length) % CHANNELS.length;
-      playChannel(nextChIdx);
+      playChannel((state.activeItem.index + delta + CHANNELS.length) % CHANNELS.length);
     } else if (state.events.length > 0) {
       const curEvIdx = Math.max(0, state.activeItem ? state.activeItem.index : 0);
-      const nextEvIdx = (curEvIdx + delta + state.events.length) % state.events.length;
-      playEvent(state.events[nextEvIdx], 0);
+      playEvent(state.events[(curEvIdx + delta + state.events.length) % state.events.length], 0);
     }
   }
 
   function reloadCurrentStream() {
     if (!state.activeItem || !state.activeItem.baseUrl) return;
-    const targetUrl = buildAutoplayUrl(state.activeItem.baseUrl, {
-      autoplay: true,
-      muted: state.autoplayMuted
-    });
+    const targetUrl = buildAutoplayUrl(state.activeItem.baseUrl, { autoplay: true, muted: state.autoplayMuted });
     videoIframe.classList.add("active");
     playerPlaceholder.classList.add("hidden");
     videoIframe.src = "about:blank";
@@ -1885,40 +1115,25 @@
 
   function togglePlayerFullscreen() {
     if (!document.fullscreenElement) {
-      if (playerStage && playerStage.requestFullscreen) {
-        playerStage.requestFullscreen().catch(() => {});
-      }
-    } else if (document.exitFullscreen) {
-      document.exitFullscreen().catch(() => {});
-    }
+      if (playerStage && playerStage.requestFullscreen) playerStage.requestFullscreen().catch(() => {});
+    } else if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
   }
 
   function getUniqueCompetitions() {
     const set = new Set();
-    state.events.forEach(ev => {
-      if (ev.competition && String(ev.competition).trim()) {
-        set.add(String(ev.competition).trim());
-      }
-    });
+    state.events.forEach(ev => { if (ev.competition && String(ev.competition).trim()) set.add(String(ev.competition).trim()); });
     return Array.from(set);
   }
 
   function renderPills() {
     if (!pillsBar) return;
     pillsBar.innerHTML = "";
-
     const pillDefs = [
       { id: "ChannelList", label: "ChannelList" },
       { id: "Eventos", label: `Eventos (${state.events.length})` }
     ];
-
-    CHANNEL_CATEGORIES.forEach(cat => {
-      pillDefs.push({ id: cat, label: cat });
-    });
-
-    getUniqueCompetitions().forEach(comp => {
-      pillDefs.push({ id: `COMP:${comp}`, label: comp });
-    });
+    CHANNEL_CATEGORIES.forEach(cat => pillDefs.push({ id: cat, label: cat }));
+    getUniqueCompetitions().forEach(comp => pillDefs.push({ id: `COMP:${comp}`, label: comp }));
 
     pillDefs.forEach(def => {
       const btn = document.createElement("button");
@@ -1931,9 +1146,7 @@
         renderPills();
         updateSectionVisibility();
         renderRows();
-        if (isEventsSectionActive()) {
-          fetchEventsFromRepository();
-        }
+        if (isEventsSectionActive()) fetchEventsFromRepository();
         btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
       });
       pillsBar.appendChild(btn);
@@ -1944,18 +1157,10 @@
     const eventsActive = isEventsSectionActive() && state.primaryTab === "categoria";
     if (repoStatusBar) {
       repoStatusBar.classList.toggle("visible", eventsActive);
-      if (repoStatusMessage) {
-        repoStatusMessage.textContent = `${state.repoSourceLabel} • Finalizados se eliminan a los 30 min`;
-      }
+      if (repoStatusMessage) repoStatusMessage.textContent = `${state.repoSourceLabel} • Finalizados se eliminan a los 30 min`;
     }
-    if (eventSubfilters) {
-      eventSubfilters.classList.toggle("visible", eventsActive);
-    }
-    if (headerCountBadge) {
-      headerCountBadge.textContent = eventsActive
-        ? `${state.events.length} Eventos`
-        : `${CHANNELS.length} Canales`;
-    }
+    if (eventSubfilters) eventSubfilters.classList.toggle("visible", eventsActive);
+    if (headerCountBadge) headerCountBadge.textContent = eventsActive ? `${state.events.length} Eventos` : `${CHANNELS.length} Canales`;
     syncTopOffset();
   }
 
@@ -1964,98 +1169,55 @@
 
     if (state.primaryTab === "favoritos") {
       const favList = [];
-
       CHANNELS.forEach((ch, idx) => {
         const favKey = `ch:${ch.name}`;
         if (!isFavorite(favKey)) return;
-        const matchesQ = !q ||
-          ch.name.toLowerCase().includes(q) ||
-          ch.category.toLowerCase().includes(q);
-        if (matchesQ) {
-          favList.push({
-            kind: "channel",
-            channelIndex: idx,
-            title: ch.name,
-            subtitle: `Canal TV • ${ch.category}`,
-            favKey,
-            onPlay: () => playChannel(idx)
-          });
-        }
+        const matchesQ = !q || ch.name.toLowerCase().includes(q) || ch.category.toLowerCase().includes(q) || (ch.region || "").toLowerCase().includes(q);
+        if (matchesQ) favList.push({ kind: "channel", channelIndex: idx, title: ch.name, subtitle: `Canal TV • ${ch.category}`, favKey, onPlay: () => playChannel(idx) });
       });
-
       state.events.forEach(ev => {
         const favKey = `ev:${ev.id || `${ev.team1}-${ev.team2}`}`;
         if (!isFavorite(favKey)) return;
         const status = ev._status || "UPCOMING";
         const signalsText = (ev.signals || []).map(s => s.label).join(" ");
-        const matchesQ = !q ||
-          `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) ||
-          (ev.competition || "").toLowerCase().includes(q) ||
-          signalsText.toLowerCase().includes(q);
-        if (matchesQ) {
-          favList.push({
-            kind: "event",
-            eventData: ev,
-            status,
-            title: `${ev.team1} vs ${ev.team2}`,
-            subtitle: `${ev.competition || "Evento"} • ${ev.startTime || ""}${ev.endTime ? ` - ${ev.endTime}` : ""}`,
-            favKey,
-            onPlay: () => playEvent(ev, 0)
-          });
-        }
+        const matchesQ = !q || `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) || (ev.competition || "").toLowerCase().includes(q) || signalsText.toLowerCase().includes(q);
+        if (matchesQ) favList.push({ kind: "event", eventData: ev, status, title: `${ev.team1} vs ${ev.team2}`, subtitle: `${ev.competition || "Evento"} • ${ev.startTime || ""}${ev.endTime ? ` - ${ev.endTime}` : ""}`, favKey, onPlay: () => playEvent(ev, 0) });
       });
-
       return favList;
     }
 
     if (state.activePill === "Eventos" || state.activePill.startsWith("COMP:")) {
-      const selectedComp = state.activePill.startsWith("COMP:")
-        ? state.activePill.slice(5)
-        : null;
-
+      const selectedComp = state.activePill.startsWith("COMP:") ? state.activePill.slice(5) : null;
       return state.events
         .filter(ev => {
           if (selectedComp && ev.competition !== selectedComp) return false;
           const status = ev._status || "UPCOMING";
-          if (state.eventStatusFilter !== "all" && status !== state.eventStatusFilter) {
-            return false;
-          }
+          if (state.eventStatusFilter !== "all" && status !== state.eventStatusFilter) return false;
           if (!q) return true;
           const signalsText = (ev.signals || []).map(s => s.label).join(" ");
-          return `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) ||
-            (ev.competition || "").toLowerCase().includes(q) ||
-            signalsText.toLowerCase().includes(q);
+          return `${ev.team1} ${ev.team2}`.toLowerCase().includes(q) || (ev.competition || "").toLowerCase().includes(q) || signalsText.toLowerCase().includes(q);
         })
         .map(ev => {
           const status = ev._status || "UPCOMING";
           const sigCount = Array.isArray(ev.signals) ? ev.signals.length : 0;
           const timeStr = ev.startTime && ev.endTime ? `${ev.startTime} - ${ev.endTime}` : (ev.startTime || "");
-          return {
-            kind: "event",
-            eventData: ev,
-            status,
-            title: `${ev.team1} vs ${ev.team2}`,
-            subtitle: `${ev.competition || "Evento"}${timeStr ? ` • ${timeStr}` : ""} • ${sigCount} ${sigCount === 1 ? "señal" : "señales"}`,
-            favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`,
-            onPlay: () => playEvent(ev, 0)
-          };
+          return { kind: "event", eventData: ev, status, title: `${ev.team1} vs ${ev.team2}`, subtitle: `${ev.competition || "Evento"}${timeStr ? ` • ${timeStr}` : ""} • ${sigCount} ${sigCount === 1 ? "señal" : "señales"}`, favKey: `ev:${ev.id || `${ev.team1}-${ev.team2}`}`, onPlay: () => playEvent(ev, 0) };
         });
     }
 
     const selectedCategory = state.activePill === "ChannelList" ? null : state.activePill;
-
     return CHANNELS
       .map((ch, idx) => ({ ch, idx }))
       .filter(({ ch }) => {
         if (selectedCategory && ch.category !== selectedCategory) return false;
         if (!q) return true;
-        return ch.name.toLowerCase().includes(q) || ch.category.toLowerCase().includes(q);
+        return ch.name.toLowerCase().includes(q) || ch.category.toLowerCase().includes(q) || (ch.region || "").toLowerCase().includes(q);
       })
       .map(({ ch, idx }) => ({
         kind: "channel",
         channelIndex: idx,
         title: ch.name,
-        subtitle: `TV en vivo • ${ch.category}`,
+        subtitle: ch.region && ch.region !== "STREAMPLAY" ? `${ch.region} • ${ch.category}` : `TV en vivo • ${ch.category}`,
         favKey: `ch:${ch.name}`,
         onPlay: () => playChannel(idx)
       }));
@@ -2066,37 +1228,23 @@
     const items = buildFilteredItems();
     state.visibleItems = items;
     rowsList.innerHTML = "";
-
     if (items.length === 0) {
       const empty = document.createElement("div");
       empty.className = "empty-state";
-      empty.textContent = state.primaryTab === "favoritos"
-        ? "No tienes canales ni eventos guardados en Favoritos."
-        : "No se encontraron resultados con el filtro actual.";
+      empty.textContent = state.primaryTab === "favoritos" ? "No tienes canales ni eventos guardados en Favoritos." : "No se encontraron resultados con el filtro actual.";
       rowsList.appendChild(empty);
       return;
     }
 
     const fragment = document.createDocumentFragment();
-
     items.forEach((item, index) => {
       const row = document.createElement("div");
       row.className = "stream-row";
-
-      const isCurrentPlaying = !!(
-        state.activeItem &&
-        state.activeItem.favKey &&
-        state.activeItem.favKey === item.favKey
-      );
-      if (isCurrentPlaying) {
-        row.classList.add("playing");
-      }
-
-      const numStr = String(index + 1).padStart(3, "0");
+      if (state.activeItem && state.activeItem.favKey && state.activeItem.favKey === item.favKey) row.classList.add("playing");
 
       const indexEl = document.createElement("span");
       indexEl.className = "row-index";
-      indexEl.textContent = numStr;
+      indexEl.textContent = String(index + 1).padStart(3, "0");
 
       const infoEl = document.createElement("div");
       infoEl.className = "row-info";
@@ -2107,20 +1255,12 @@
 
       const subEl = document.createElement("div");
       subEl.className = "row-subtitle";
-
       if (item.kind === "event" && item.status) {
         const badge = document.createElement("span");
-        badge.className = "status-tag " + (
-          item.status === "LIVE"
-            ? "status-live"
-            : item.status === "UPCOMING"
-              ? "status-upcoming"
-              : "status-finished"
-        );
+        badge.className = "status-tag " + (item.status === "LIVE" ? "status-live" : item.status === "UPCOMING" ? "status-upcoming" : "status-finished");
         badge.textContent = getStatusLabel(item.status);
         subEl.appendChild(badge);
       }
-
       const subText = document.createElement("span");
       subText.textContent = item.subtitle;
       subEl.appendChild(subText);
@@ -2138,10 +1278,7 @@
       favBtn.textContent = favActive ? "★" : "☆";
       favBtn.title = favActive ? "Quitar de favoritos" : "Agregar a favoritos";
       favBtn.setAttribute("aria-label", favBtn.title);
-      favBtn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        toggleFavorite(item.favKey);
-      });
+      favBtn.addEventListener("click", (e) => { e.stopPropagation(); toggleFavorite(item.favKey); });
 
       const arrowBtn = document.createElement("button");
       arrowBtn.type = "button";
@@ -2149,22 +1286,14 @@
       arrowBtn.textContent = "→";
       arrowBtn.title = "Reproducir";
       arrowBtn.setAttribute("aria-label", `Reproducir ${item.title}`);
-      arrowBtn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        item.onPlay();
-      });
+      arrowBtn.addEventListener("click", (e) => { e.stopPropagation(); item.onPlay(); });
 
       actionsEl.appendChild(favBtn);
       actionsEl.appendChild(arrowBtn);
-
       row.appendChild(indexEl);
       row.appendChild(infoEl);
       row.appendChild(actionsEl);
-
-      row.addEventListener("click", () => {
-        item.onPlay();
-      });
-
+      row.addEventListener("click", () => item.onPlay());
       fragment.appendChild(row);
     });
 
@@ -2173,10 +1302,7 @@
 
   function setBottomNav(navName) {
     state.bottomNav = navName;
-    document.querySelectorAll(".bottom-tab").forEach(btn => {
-      btn.classList.toggle("active", btn.dataset.nav === navName);
-    });
-
+    document.querySelectorAll(".bottom-tab").forEach(btn => btn.classList.toggle("active", btn.dataset.nav === navName));
     if (navName === "perfil") {
       tvExplorerView.style.display = "none";
       profileView.classList.add("active");
@@ -2186,10 +1312,7 @@
       tvExplorerView.style.display = "block";
       if (navName === "tv") {
         state.primaryTab = "categoria";
-        if (isEventsSectionActive()) {
-          state.activePill = "ChannelList";
-          renderPills();
-        }
+        if (isEventsSectionActive()) { state.activePill = "ChannelList"; renderPills(); }
         tabCategoria.classList.add("active");
         tabFavoritos.classList.remove("active");
       }
@@ -2209,38 +1332,26 @@
 
   tabCategoria.addEventListener("click", () => setPrimaryTab("categoria"));
   tabFavoritos.addEventListener("click", () => setPrimaryTab("favoritos"));
-
   searchInput.addEventListener("input", (e) => {
     state.searchQuery = e.target.value;
     searchClearBtn.classList.toggle("visible", state.searchQuery.length > 0);
     renderRows();
   });
-
   searchClearBtn.addEventListener("click", () => {
     searchInput.value = "";
     state.searchQuery = "";
     searchClearBtn.classList.remove("visible");
     renderRows();
   });
-
   eventSubfilters.addEventListener("click", (e) => {
     const chip = e.target.closest(".subfilter-chip");
     if (!chip) return;
     state.eventStatusFilter = chip.dataset.status || "all";
-    eventSubfilters.querySelectorAll(".subfilter-chip").forEach(el => {
-      el.classList.toggle("active", el === chip);
-    });
+    eventSubfilters.querySelectorAll(".subfilter-chip").forEach(el => el.classList.toggle("active", el === chip));
     renderRows();
   });
-
-  document.querySelectorAll(".bottom-tab").forEach(btn => {
-    btn.addEventListener("click", () => {
-      setBottomNav(btn.dataset.nav);
-    });
-  });
-
+  document.querySelectorAll(".bottom-tab").forEach(btn => btn.addEventListener("click", () => setBottomNav(btn.dataset.nav)));
   appRefreshBtn.addEventListener("click", () => window.location.reload());
-
   prevBtn.addEventListener("click", () => stepAdjacentItem(-1));
   playBtn.addEventListener("click", handlePlayButtonClick);
   nextBtn.addEventListener("click", () => stepAdjacentItem(1));
@@ -2248,34 +1359,16 @@
   reloadBtn.addEventListener("click", reloadCurrentStream);
   stopBtn.addEventListener("click", stopPlayback);
   fullscreenBtn.addEventListener("click", togglePlayerFullscreen);
+  favPlayerBtn.addEventListener("click", () => { if (state.activeItem && state.activeItem.favKey) toggleFavorite(state.activeItem.favKey); });
 
-  favPlayerBtn.addEventListener("click", () => {
-    if (state.activeItem && state.activeItem.favKey) {
-      toggleFavorite(state.activeItem.favKey);
-    }
-  });
-
-  let allowExit = false;
-  let lastBackAt = 0;
-  let exitToastTimer;
+  let allowExit = false, lastBackAt = 0, exitToastTimer;
   const exitToast = document.getElementById("exitToast");
-
   if (!history.state || history.state.streamPlayGuard !== true) {
-    history.replaceState(
-      { ...(history.state || {}), streamPlayGuard: true },
-      "",
-      window.location.href
-    );
-    history.pushState(
-      { ...(history.state || {}), streamPlayGuard: true },
-      "",
-      window.location.href
-    );
+    history.replaceState({ ...(history.state || {}), streamPlayGuard: true }, "", window.location.href);
+    history.pushState({ ...(history.state || {}), streamPlayGuard: true }, "", window.location.href);
   }
-
   window.addEventListener("popstate", () => {
     if (allowExit) return;
-
     const now = Date.now();
     if (now - lastBackAt <= 2000) {
       allowExit = true;
@@ -2285,23 +1378,10 @@
       history.go(-1);
       return;
     }
-
     lastBackAt = now;
-    if (exitToast) {
-      exitToast.textContent = "Presiona Atrás de nuevo para salir";
-      exitToast.classList.add("visible");
-    }
-
-    history.pushState(
-      { ...(history.state || {}), streamPlayGuard: true },
-      "",
-      window.location.href
-    );
-
-    exitToastTimer = setTimeout(() => {
-      lastBackAt = 0;
-      if (exitToast) exitToast.classList.remove("visible");
-    }, 2000);
+    if (exitToast) { exitToast.textContent = "Presiona Atrás de nuevo para salir"; exitToast.classList.add("visible"); }
+    history.pushState({ ...(history.state || {}), streamPlayGuard: true }, "", window.location.href);
+    exitToastTimer = setTimeout(() => { lastBackAt = 0; if (exitToast) exitToast.classList.remove("visible"); }, 2000);
   });
 
   syncMuteAutoplayButton();
@@ -2311,14 +1391,13 @@
   renderRows();
   syncTopOffset();
 
+  fetchChannelsFromRepository();
   fetchEventsFromRepository();
 
   setInterval(() => {
     const prevCount = state.events.length;
     evaluateAndPruneEvents();
-    if (state.events.length !== prevCount) {
-      renderPills();
-    }
+    if (state.events.length !== prevCount) renderPills();
     updateSectionVisibility();
     renderRows();
   }, STATUS_TICK_MS);
