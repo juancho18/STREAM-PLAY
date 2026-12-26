@@ -1,1946 +1,3071 @@
 [
   {
-    "name": "13",
-    "url": "https://streamxhd.com/live1.php?stream=13",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "24HV",
-    "url": "https://streamxhd.com/live1.php?stream=24hv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "AMC HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/amc.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ATV HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/atv.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ATV",
-    "url": "https://streamxhd.com/live1.php?stream=atv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "AXN HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/axn.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "AXN",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=axn",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Arena-Sports",
-    "url": "https://streamxhd.com/live1.php?stream=arenasports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Azteca Uno HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/aztecauno.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "BEIN SPORTS EXTRA",
-    "url": "https://streamxhd.com/live1.php?stream=beinsportsextra",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "BEIN SPORTS es",
-    "url": "https://streamxhd.com/live1.php?stream=beinsportses",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CARACOL - GOL CARACOL HD",
-    "url": "https://streamxhd.com/live1.php?stream=caracol",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CARACOL",
-    "url": "https://embed.saohgdasregions.fun/embed2/caracol.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CINEMAX - Cinemax HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/cinemax.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CINEMAX",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=cinemax",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CLARO",
-    "url": "https://streamxhd.com/live1.php?stream=claro",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CNN ESPAÑOL",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=cnnes",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "CNN chile",
-    "url": "https://streamxhd.com/live1.php?stream=cnnchile",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Canal Señal Colombia",
-    "url": "https://streamxhd.com/live1.php?stream=canalsenalcolombia",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Cartoon Network HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/cartoonnetwork.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Cartoonito HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/cartoonito.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Comedy Central HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/comedycentral.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DANZ 1 DE",
-    "url": "https://streamxhd.com/live1.php?stream=danz1de",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DAXERY",
-    "url": "https://streamxhd.com/live1.php?stream=daxery",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DAZN 2 DE",
-    "url": "https://streamxhd.com/live1.php?stream=dazn2de",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DAZN f1",
-    "url": "https://streamxhd.com/live1.php?stream=daznf1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY helth - Discovery Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoverychannel.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY helth - Discovery H&H HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoveryhyh.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY helth - Discovery Theater HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoverytheater.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY helth",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=homehealth",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY id - Discovery Kids HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoverykids.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY id - Discovery World HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoveryworld.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY id",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=id",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DISCOVERY turbo",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=discoveryturbo",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DPelicula HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/dpelicula.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS - DSports · tv-90.com",
-    "url": "https://tv-90.com/drm/dsports.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS - DSports · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=dsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS 2 - DSports 2 HD",
-    "url": "https://streamxhd.com/live1.php?stream=dsports2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS 2",
-    "url": "https://streamxhd.com/live1.php?stream=dsports_2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS PLUS - DSports Plus · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=dsportsplus",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS PLUS",
-    "url": "https://streamxhd.com/live1.php?stream=dsportsplus",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DSPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=dsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DirecTV Sports 2 - DirecTV Sports Plus HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/directvsportsplus.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "DirecTV Sports 2 HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/directvsports2.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Disney Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/disneychannel.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Disney Jr. HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/disneyjr.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Distrito Comedia HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/distritocomedia.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ECDF HD",
-    "url": "https://streamxhd.com/live1.php?stream=ecdf",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ELEVEN PT - ELEVEN 1 PT SD",
-    "url": "https://sportsonline.si/channels/pt/eleven1.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ELEVEN PT - ELEVEN 2 PT SD",
-    "url": "https://sportsonline.si/channels/pt/eleven2.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ELEVEN PT - ELEVEN 3 PT SD",
-    "url": "https://sportsonline.si/channels/pt/eleven3.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ELEVEN PT",
-    "url": "https://streamxhd.com/live1.php?stream=elevenpt",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 - ESPN MX 2 GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=espn2mx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 - ESPN NL2",
-    "url": "https://streamxhd.com/live1.php?stream=espn_nl2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 - ESPN2 AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn2ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 - ESPN2 GLOBAL HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 - ESPN2 MX HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=espn2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 2 · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=espn2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 3 - ESPN MX 3 GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=espn3mx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 3 - ESPN MX HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=espn3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 3 - ESPN3 AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn3ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 3 HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 3 · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=espn3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN 4 GLOBAL HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn4",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN 4 HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn4567",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN 6 GLOBAL HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn6",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN 7 GLOBAL HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn7",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN4 AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn4ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN4 MX HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=espn4",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN5 AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn5ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN5 PE HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn5",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN6 AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn6ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN 4.5,6,7 - ESPN7AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn7ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN AR HD",
-    "url": "https://streamxhd.com/live1.php?stream=espnar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN Ar HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espnar.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN BRASIL",
-    "url": "https://streamxhd.com/live1.php?stream=espnbrasil",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN Col HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN DEPORTES GLOB",
-    "url": "https://streamxhd.com/live1.php?stream=espndeportes",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN MX GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=espnmx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN México - ESPN 2 México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espn2mexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN México - ESPN 3 México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espn3mexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN México - ESPN 4 México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espn4mexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN México - ESPN 5 México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espn5mexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espnmexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN NL1 HD",
-    "url": "https://streamxhd.com/live1.php?stream=espn_nl1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN PREMIUM - Espnpremium GLOB HD",
-    "url": "https://streamxhd.com/live1.php?stream=espnpremium",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN Premium Argentina HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/espnpremiumar.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ESPN · tvf90.com",
-    "url": "https://tvf90.com/canal.php?stream=espn",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "EUROSPORTS 1",
-    "url": "https://streamxhd.com/live1.php?stream=eurosports1_es",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "EUROSPORTS 2",
-    "url": "https://streamxhd.com/live1.php?stream=eurosports2_es",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "EXITOSA TV",
-    "url": "https://streamxhd.com/live1.php?stream=exitosatv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "El Gourmet HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/elgourmet.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Everything HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/everything.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FM Hot Kids HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/fmhotkids.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS - Fox Sports · tvf90.com",
-    "url": "https://tvf90.com/1.php?stream=foxsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 1 HD GLOBAL2",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 1 HD GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=fox1ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 2 ar - FOX SPORTS 2 HD GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=fox2ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 2 ar - Fox Sports 2 HD",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports2ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 3 ar - FOX SPORTS 3 HD GLOBAL2",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports3ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS 3 ar - FOX SPORTS 3 HD GLOBAL",
-    "url": "https://streamxhd.com/live1.php?stream=fox3ar",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS 1 Mx/HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS 2 Mx/HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS 2 Mx/HD",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports2mx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS 3 MX",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports3mx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS 3 Mx/HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS Mx/HD",
-    "url": "https://streamxhd.com/live1.php?stream=foxsportsmex",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - FOX SPORTS Mx/HD",
-    "url": "https://streamxhd.com/live1.php?stream=foxsportsmx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FOX SPORTS mex - Fox Sports México HD",
-    "url": "https://streamxhd.com/live1.php?stream=foxsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FS2 HD",
-    "url": "https://streamxhd.com/live1.php?stream=fs2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FS2",
-    "url": "https://streamxhd.com/live1.php?stream=fox_2_usa",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "FX HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/fx.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Fox PREMIUM - FOX PREMIUM HD 1",
-    "url": "https://streamxhd.com/live1.php?stream=foxpremium",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Fox PREMIUM - FOX PREMIUM HD 2",
-    "url": "https://streamxhd.com/live1.php?stream=foxsportspremium",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Fox Sports Premium HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/foxsportspremium.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Foxdeportes - FOX DEPORTES HD2",
-    "url": "https://streamxhd.com/live1.php?stream=foxdeportes",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Foxdeportes - FOX DEPORTES",
-    "url": "https://streamxhd.com/live1.php?stream=fox_deportes_usa",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN EDGE - Golden Edge HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/goldenedge.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN EDGE",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenedge",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN PLUS - Golden Plus HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/goldenplus.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN PLUS",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenplus",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN PREMIER - Golden Premier 2 HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/goldenpremier2.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN PREMIER - Golden Premier HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/goldenpremier.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN PREMIER",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenpremier",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLDEN",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=golden",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLPERU",
-    "url": "https://streamxhd.com/live1.php?stream=golperu",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "GOLtv",
-    "url": "https://streamxhd.com/live1.php?stream=goltv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Galavision HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/galavision.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Global TV HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/globaltv.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Globo",
-    "url": "https://streamxhd.com/live1.php?stream=globo",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO 2",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbo2",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO FAMILY",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbofamily",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO Mundi",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbomundi",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO PLUS",
-    "url": "https://belkaperu.github.io/belkafut/repron.html?r=hboplus",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO Signature",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbosignature",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO pop",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbopop",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO xtreme",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hboxtreme",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HBO",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hbo",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HISTORY - History HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/history.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HISTORY 2 - History 2 HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/history2.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HISTORY 2",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=history2",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "HISTORY",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=history",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "ID Investigation HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/idinvestigation.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "LNplus",
-    "url": "https://streamxhd.com/live1.php?stream=lnplus",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "LaLiga_Hypermotion",
-    "url": "https://streamxhd.com/live1.php?stream=laligahypermotion",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Las Estrellas HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/lasestrellas.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MLB Network HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/mlbnetwork.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MOVISTAR DEPORTES - MOVISTAR Ligadecampeones 2",
-    "url": "https://streamxhd.com/live1.php?stream=movistarligadecampeones2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MOVISTAR DEPORTES - MOVISTAR Ligadecampeones 3",
-    "url": "https://streamxhd.com/live1.php?stream=movistarligadecampeones3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MOVISTAR DEPORTES - MOVISTAR Ligadecampeones",
-    "url": "https://streamxhd.com/live1.php?stream=movistarligadecampeones",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MOVISTAR DEPORTES",
-    "url": "https://streamxhd.com/live1.php?stream=movistardeportes",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "MTV HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/mtv.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Milantv",
-    "url": "https://streamxhd.com/live1.php?stream=milantv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Movistar La Liga HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Movistar_Liga_de_Campeones 1 - Movistar Liga de Campeones HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/movistarligadecampeones.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Movistar_Liga_de_Campeones 1",
-    "url": "https://streamxhd.com/live1.php?stream=movistarligadecampeones1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Multipremier HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/multipremier.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "NBA HD",
-    "url": "https://streamxhd.com/live1.php?stream=nba",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "NBA",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=nba",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Nat Geo HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/natgeo.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Nick HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/nick.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Nick Jr. HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/nickjr.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Panamericana TV",
-    "url": "https://streamxhd.com/live1.php?stream=panamericanatv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Paramount Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/paramountchannel.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Pasiones HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/pasiones.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Prima_sport",
-    "url": "https://streamxhd.com/live1.php?stream=primasport",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "RT",
-    "url": "https://streamxhd.com/live1.php?stream=rt",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "SPORTS degital",
-    "url": "https://streamxhd.com/live1.php?stream=sportsdegital",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "SSC SPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=sscsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sky Sports Bundesliga HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/skysportsbundesliga.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sky Sports F1 HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/skysportsf1.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sky Sports México HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/skysportsmexico.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sony HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/canalsony.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV1 HD",
-    "url": "https://streamxhd.com/live1.php?stream=sporttvpt",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV1 SD",
-    "url": "https://sportsonline.si/channels/pt/sporttv1.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV2 SD",
-    "url": "https://sportsonline.si/channels/pt/sporttv2.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV3 SD",
-    "url": "https://sportsonline.si/channels/pt/sporttv3.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV4 SD",
-    "url": "https://sportsonline.si/channels/pt/sporttv4.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT - Sport TV5 SD",
-    "url": "https://sportsonline.si/channels/pt/sporttv5.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Sport TV PT",
-    "url": "https://streamxhd.com/live1.php?stream=sportv_1pt",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Studio Universal HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/studiouniversal.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Super Sports",
-    "url": "https://streamxhd.com/live1.php?stream=supersports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "SyFy HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/syfy.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TELE SUR",
-    "url": "https://streamxhd.com/live1.php?stream=telesur",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TIGO SPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=tigosports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TNT SPORTS GLOB2",
-    "url": "https://streamxhd.com/live1.php?stream=tntsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TNT SPORTS chile",
-    "url": "https://streamxhd.com/live1.php?stream=tntsportschile",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TNT SPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=tntsports_argentina",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TNT",
-    "url": "https://embed.saohgdasregions.fun/embed2/tnt.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TN",
-    "url": "https://streamxhd.com/live1.php?stream=tn",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TUDN HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=tudn",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TUDN US HD",
-    "url": "https://streamxhd.com/live1.php?stream=tudn_usa",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TUDN",
-    "url": "https://streamxhd.com/live1.php?stream=tudn",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TV 5 MONDE",
-    "url": "https://streamxhd.com/live1.php?stream=tv5monde",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TV PERU",
-    "url": "https://streamxhd.com/live1.php?stream=tvperu",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TVE Internacional",
-    "url": "https://streamxhd.com/live1.php?stream=tveinternacional",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TVg2es",
-    "url": "https://streamxhd.com/live1.php?stream=tvg2es",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TYC SPORTS - TyC Sports · tvf90.com",
-    "url": "https://tvf90.com/hd.php?stream=tycsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "TYC SPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=tycsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Telefe HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/telefe.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Telemundo 51 HD",
-    "url": "https://streamxhd.com/live1.php?stream=telemundo",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Telemundo Puerto Rico HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/telemundopuertorico.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Telemundo · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=telemundo",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Telemundo",
-    "url": "https://belkaperu.github.io/belkafut/canalmas.html?id=telemundo",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Tlnovelas - TNT Novelas HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/tntnovelas.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Tlnovelas HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/tlnovelas.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Tooncast HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/tooncast.php",
-    "category": "Infantiles",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Tvc Deportes - Azteca Deportes HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/aztecadeportes.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Tvc Deportes HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/tvcdeportes.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Unicable HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/unicable.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "VTV +",
-    "url": "https://streamxhd.com/live1.php?stream=vtv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "VTV",
-    "url": "https://streamxhd.com/live1.php?stream=vtvplus",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WARNER BROS TV",
-    "url": "https://streamxhd.com/live1.php?stream=warnerbrostv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WIN SPORTS+ - WIN + 2 HD",
-    "url": "https://streamxhd.com/live1.php?stream=winplus",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WIN SPORTS+ - WIN + 3 HD",
-    "url": "https://streamxhd.com/live1.php?stream=winplus2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WIN SPORTS+ - WIN paly",
-    "url": "https://streamxhd.com/live1.php?stream=winplusonline1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WIN SPORTS+",
-    "url": "https://streamxhd.com/live1.php?stream=winsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "WIN SPORTS",
-    "url": "https://streamxhd.com/live1.php?stream=winsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Warner Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/warnerchannel.php",
-    "category": "Entretenimiento",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "Zapping EC - OP HD",
-    "url": "https://streamxhd.com/live1.php?stream=zappingec",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "a24",
-    "url": "https://streamxhd.com/live1.php?stream=a24",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "americatv - America TV HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/americatv.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "americatvar.html",
-    "url": "https://streamxhd.com/live1.php?stream=americatvarhtml",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "americatv",
-    "url": "https://streamxhd.com/live1.php?stream=americatv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "animal_planet - Animal Planet HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/animalplanet.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "animal_planet",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=animalplanet",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "antena 3 - Antena 3 HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/antena3.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "antena 3",
-    "url": "https://streamxhd.com/live1.php?stream=antena3",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "azteca7 HD MEX/VPN",
-    "url": "https://streamxhd.com/live1.php?stream=azteca_deportes",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "azteca7 HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=azteca7",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "azteca7",
-    "url": "https://streamxhd.com/live1.php?stream=azteca7",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "bandsports",
-    "url": "https://streamxhd.com/live1.php?stream=bandsports",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "c5n",
-    "url": "https://streamxhd.com/live1.php?stream=c5n",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "canal10",
-    "url": "https://streamxhd.com/live1.php?stream=canal10",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "canal26",
-    "url": "https://streamxhd.com/live1.php?stream=canal26",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "canal5mx - canal5 HD",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=canal5",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "canal5mx",
-    "url": "https://streamxhd.com/live1.php?stream=canal5mx",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "canal9",
-    "url": "https://streamxhd.com/live1.php?stream=canal9",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "chilevision",
-    "url": "https://streamxhd.com/live1.php?stream=chilevision",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "cinecanal - Cinecanal HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/cinecanal.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "cinecanal",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=cinecanal",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "cn",
-    "url": "https://streamxhd.com/live1.php?stream=cn",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "dazn 1 es",
-    "url": "https://streamxhd.com/live1.php?stream=dazn1es",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "dazn 2 es",
-    "url": "https://streamxhd.com/live1.php?stream=dazn2es",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "daznliga",
-    "url": "https://streamxhd.com/live1.php?stream=daznliga",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "deportv",
-    "url": "https://streamxhd.com/live1.php?stream=deportv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "deseny channel",
-    "url": "https://streamxhd.com/live1.php?stream=desenychannel",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "desny junior",
-    "url": "https://streamxhd.com/live1.php?stream=desnyjunior",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "directvsportsMotor",
-    "url": "https://streamxhd.com/live1.php?stream=directvsportsmotor",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "discovery - Discovery A&E HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoveryaye.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "discovery-Science",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoveryscience.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "discovery-tlc",
-    "url": "https://embed.saohgdasregions.fun/embed2/discoverytlc.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "discovery",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=discovery",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "dnews",
-    "url": "https://streamxhd.com/live1.php?stream=dnews",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "dragon ball z",
-    "url": "https://embed.saohgdasregions.fun/embed2/dragonballsuper.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "eltrece - El Trece HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/eltrece.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "eltrece",
-    "url": "https://streamxhd.com/live1.php?stream=eltrece",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "film&art",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=filmandarts",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "foxusa1 - Ver foxusa1",
-    "url": "https://streamxhd.com/live1.php?stream=fox_1_usa",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "fx TV",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=fx",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "hgtv",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=hgtv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "la 1 es",
-    "url": "https://streamxhd.com/live1.php?stream=la1es",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "la 2es - la 2 es",
-    "url": "https://streamxhd.com/live1.php?stream=la2es",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "la-liga",
-    "url": "https://streamxhd.com/live1.php?stream=laliga",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "la_sexta",
-    "url": "https://streamxhd.com/live1.php?stream=lasexta",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "latina - Latina HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/latina.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "latina",
-    "url": "https://streamxhd.com/live1.php?stream=latina",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "liga 1max - Liga 1 MAX · tvf90.com",
-    "url": "https://tvf90.com/online/canal.php?stream=liga1max",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "liga 1max",
-    "url": "https://streamxhd.com/live1.php?stream=liga1max",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "logo-movistar-laliga",
-    "url": "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "love nature",
-    "url": "https://streamxhd.com/live1.php?stream=lovenature",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "nacionalwd",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=natgeo",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "planetatv",
-    "url": "https://streamxhd.com/live1.php?stream=planetatv",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 1 HD",
-    "url": "https://streamxhd.com/live1.php?stream=premiere2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 1 sd",
-    "url": "https://sportsonline.si/channels/bra/br1.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 2 HD",
-    "url": "https://streamxhd.com/live1.php?stream=premiere3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 2 sd",
-    "url": "https://sportsonline.si/channels/bra/br2.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 3 HD",
-    "url": "https://streamxhd.com/live1.php?stream=premiere4",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 3 sd",
-    "url": "https://sportsonline.si/channels/bra/br3.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 4 HD",
-    "url": "https://streamxhd.com/live1.php?stream=premiere5",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 4 sd",
-    "url": "https://sportsonline.si/channels/bra/br4.php",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere - Premiere 5 HD",
-    "url": "https://streamxhd.com/live1.php?stream=premiere6",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "premiere",
-    "url": "https://streamxhd.com/live1.php?stream=premiere1",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "rcn - RCN DEPORTES",
-    "url": "https://streamxhd.com/live1.php?stream=rcn",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "rcn - RCN HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/rcn.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "rcn EXTRA",
-    "url": "https://streamxhd.com/live1.php?stream=rcnextra",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "real madrid tv",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=realmadrid",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "real madrid tv",
-    "url": "https://streamxhd.com/live1.php?stream=realmadridtv",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "real",
-    "url": "https://mondialo.pages.dev/playerjw?get=aHR0cHM6Ly9haXMtcy5haXMtdmlkbnQuY29tL2Fpcy9wbGF5L29yaWdpbi9saXZlL2Vkcy9TMDAwMy9EQVNIL1MwMDAzLm1wZA==&key=YWE3MjQ5NDM3ODczMjA1OTNmNTU2MzA0OGM5MDAzMmQ=&key2=YTAzOTI3NjI1NGY1Mzc2OWIwNDAxOTlhNGVjYThjMmM=&aut=true&lang=0",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "real",
-    "url": "https://streamxhd.com/live1.php?stream=real",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sonny tv",
-    "url": "https://streamxhd.com/live1.php?stream=sonnytv",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sony competeciones",
-    "url": "https://streamxhd.com/live1.php?stream=sonycompeteciones",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sony movie",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=sonymovies",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sony novelas",
-    "url": "https://streamxhd.com/live1.php?stream=sonynovelas",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "space - Space HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/space.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "space",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=space",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sportvbra2",
-    "url": "https://streamxhd.com/live1.php?stream=sportvbra2",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sportvbra3",
-    "url": "https://streamxhd.com/live1.php?stream=sportvbra3",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "sportvbra",
-    "url": "https://streamxhd.com/live1.php?stream=sportvbra",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "star channel - Star Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/starchannel.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "star channel",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=star",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "tbs",
-    "url": "https://streamxhd.com/live1.php?stream=tbs",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "teleamazonas",
-    "url": "https://streamxhd.com/live1.php?stream=teleamazonas",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "teledoce",
-    "url": "https://streamxhd.com/live1.php?stream=teledoce",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "telefe.html",
-    "url": "https://sage-sopapillas-90cdd3.netlify.app/withcod.html?get=dGVsZWZl",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "tntserie - TNT Series HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/tntseries.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "tntserie",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=tntseries",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "tvpublica - GLOBAL 2",
-    "url": "https://streamxhd.com/live1.php?stream=tvpublica",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "tvpublica",
-    "url": "https://streamxhd.com/live1.php?stream=tv_publica",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalcine - Universal Channel HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/universaltv.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalcine - Universal Cinema HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/universalcinema.php",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalcine",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universal",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalcomedy",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universalcomedy",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalcrime",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universalcrime",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalprime",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universalpremiere",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universalreal",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universalreality",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "universaltv",
-    "url": "https://belkaperu.github.io/belkafut/tt.html?channel=universalchannel",
-    "category": "Películas",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "univision - Univision HD",
-    "url": "https://streamxhd.com/live1.php?stream=univision",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "univision",
-    "url": "https://streamxhd.com/live1.php?stream=univision_usa",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "vamos",
-    "url": "https://streamxhd.com/live1.php?stream=vamos",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "wilax - Willax HD",
-    "url": "https://embed.saohgdasregions.fun/embed2/willax.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "wilax",
-    "url": "https://embed.saohgdasregions.fun/embed2/willaxtv.php",
-    "category": "Noticias",
-    "region": "STREAMPLAY"
-  },
-  {
-    "name": "zonadaznit",
-    "url": "https://streamxhd.com/live1.php?stream=zonadaznit",
-    "category": "Deportes",
-    "region": "STREAMPLAY"
+    "nombre": "ESPN",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-8.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn"
+      },
+      {
+        "nombre": "ESPN AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espnar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espnar"
+      },
+      {
+        "nombre": "ESPN MX GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=espnmx",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espnmx"
+      },
+      {
+        "nombre": "ESPN NL1 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn_nl1",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn_nl1"
+      },
+      {
+        "nombre": "ESPN · tvf90.com",
+        "url_final": "https://tvf90.com/canal.php?stream=espn",
+        "url_original": "https://tvf90.com/canal.php?stream=espn"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN 2",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-2-2.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN2 GLOBAL HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn2"
+      },
+      {
+        "nombre": "ESPN2 AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn2ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn2ar"
+      },
+      {
+        "nombre": "ESPN2 MX HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=espn2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=espn2"
+      },
+      {
+        "nombre": "ESPN MX 2 GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn2mx",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn2mx"
+      },
+      {
+        "nombre": "ESPN NL2",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn_nl2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn_nl2"
+      },
+      {
+        "nombre": "ESPN 2 · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=espn2",
+        "url_original": "https://tvf90.com/online/canal.php?stream=espn2"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN 3",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-3-2.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN 3 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn3",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn3"
+      },
+      {
+        "nombre": "ESPN3 AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn3ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn3ar"
+      },
+      {
+        "nombre": "ESPN MX 3 GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn3mx",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn3mx"
+      },
+      {
+        "nombre": "ESPN MX HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=espn3",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=espn3"
+      },
+      {
+        "nombre": "ESPN 3 · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=espn3",
+        "url_original": "https://tvf90.com/online/canal.php?stream=espn3"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN 4.5,6,7",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-4-5-6-7.jpg",
+    "opciones": [
+      {
+        "nombre": "ESPN5 PE HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn5",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn5"
+      },
+      {
+        "nombre": "ESPN 4 GLOBAL HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn4",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn4"
+      },
+      {
+        "nombre": "ESPN 6 GLOBAL HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn6",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn6"
+      },
+      {
+        "nombre": "ESPN 7 GLOBAL HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn7",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn7"
+      },
+      {
+        "nombre": "ESPN 4 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn4567",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn4567"
+      },
+      {
+        "nombre": "ESPN4 MX HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=espn4",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=espn4"
+      },
+      {
+        "nombre": "ESPN4 AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn4ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn4ar"
+      },
+      {
+        "nombre": "ESPN5 AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn5ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn5ar"
+      },
+      {
+        "nombre": "ESPN6 AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn6ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn6ar"
+      },
+      {
+        "nombre": "ESPN7AR HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn7ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn7ar"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN DEPORTES",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-deportes.jpg",
+    "opciones": [
+      {
+        "nombre": "ESPN DEPORTES GLOB",
+        "url_final": "https://streamxhd.com/live1.php?stream=espndeportes",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espndeportes"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN PREMIUM",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-premium-2.webp",
+    "opciones": [
+      {
+        "nombre": "Espnpremium GLOB HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espnpremium",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espnpremium"
+      }
+    ]
+  },
+  {
+    "nombre": "FOX SPORTS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-sports-4.webp",
+    "opciones": [
+      {
+        "nombre": "FOX SPORTS 1 HD GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox1ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox1ar"
+      },
+      {
+        "nombre": "FOX SPORTS 1 HD GLOBAL2",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports"
+      },
+      {
+        "nombre": "Fox Sports · tvf90.com",
+        "url_final": "https://tvf90.com/1.php?stream=foxsports",
+        "url_original": "https://tvf90.com/1.php?stream=foxsports"
+      }
+    ]
+  },
+  {
+    "nombre": "FOX SPORTS 2 ar",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-sports-2-ar.png",
+    "opciones": [
+      {
+        "nombre": "FOX SPORTS 2 HD GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox2ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox2ar"
+      },
+      {
+        "nombre": "Fox Sports 2 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports2ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports2ar"
+      }
+    ]
+  },
+  {
+    "nombre": "FOX SPORTS 3 ar",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-sports-3-ar.png",
+    "opciones": [
+      {
+        "nombre": "FOX SPORTS 3 HD GLOBAL",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox3ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox3ar"
+      },
+      {
+        "nombre": "FOX SPORTS 3 HD GLOBAL2",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports3ar",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports3ar"
+      }
+    ]
+  },
+  {
+    "nombre": "FOX SPORTS mex",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-sports-mex.png",
+    "opciones": [
+      {
+        "nombre": "FOX SPORTS 1 Mx/HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports1",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=foxsports1"
+      },
+      {
+        "nombre": "FOX SPORTS Mx/HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsportsmx",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsportsmx"
+      },
+      {
+        "nombre": "FOX SPORTS Mx/HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsportsmex",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsportsmex"
+      },
+      {
+        "nombre": "FOX SPORTS 2 Mx/HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=foxsports2"
+      },
+      {
+        "nombre": "FOX SPORTS 2 Mx/HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports2mx",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports2mx"
+      },
+      {
+        "nombre": "FOX SPORTS 3 Mx/HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=foxsports3",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=foxsports3"
+      },
+      {
+        "nombre": "FOX SPORTS 3 MX",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports3mx",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports3mx"
+      },
+      {
+        "nombre": "Fox Sports México HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsports",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsports"
+      }
+    ]
+  },
+  {
+    "nombre": "Foxdeportes",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/foxdeportes.png",
+    "opciones": [
+      {
+        "nombre": "FOX DEPORTES",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox_deportes_usa",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox_deportes_usa"
+      },
+      {
+        "nombre": "FOX DEPORTES HD2",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxdeportes",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxdeportes"
+      }
+    ]
+  },
+  {
+    "nombre": "Fox PREMIUM",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-premium.png",
+    "opciones": [
+      {
+        "nombre": "FOX PREMIUM HD 1",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxpremium",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxpremium"
+      },
+      {
+        "nombre": "FOX PREMIUM HD 2",
+        "url_final": "https://streamxhd.com/live1.php?stream=foxsportspremium",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=foxsportspremium"
+      }
+    ]
+  },
+  {
+    "nombre": "foxusa1",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/foxusa1.png",
+    "opciones": [
+      {
+        "nombre": "Ver foxusa1",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox_1_usa",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox_1_usa"
+      }
+    ]
+  },
+  {
+    "nombre": "FS2",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fs2.png",
+    "opciones": [
+      {
+        "nombre": "FS2 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=fs2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZnMy"
+      },
+      {
+        "nombre": "FS2",
+        "url_final": "https://streamxhd.com/live1.php?stream=fox_2_usa",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=fox_2_usa"
+      }
+    ]
+  },
+  {
+    "nombre": "ECDF",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/ecdf.png",
+    "opciones": [
+      {
+        "nombre": "ECDF HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=ecdf",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=ecdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Zapping EC",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/zapping-ec.png",
+    "opciones": [
+      {
+        "nombre": "OP HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=zappingec",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09emFwcGluZ2Vj"
+      }
+    ]
+  },
+  {
+    "nombre": "NBA",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/nba.png",
+    "opciones": [
+      {
+        "nombre": "NBA",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=nba",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=nba"
+      },
+      {
+        "nombre": "NBA HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=nba",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=nba"
+      }
+    ]
+  },
+  {
+    "nombre": "GOLtv",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/goltv.jpg",
+    "opciones": [
+      {
+        "nombre": "GOLtv",
+        "url_final": "https://streamxhd.com/live1.php?stream=goltv",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=goltv"
+      }
+    ]
+  },
+  {
+    "nombre": "MOVISTAR DEPORTES",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/movistar-deportes.jpg",
+    "opciones": [
+      {
+        "nombre": "MOVISTAR DEPORTES",
+        "url_final": "https://streamxhd.com/live1.php?stream=movistardeportes",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=movistardeportes"
+      },
+      {
+        "nombre": "MOVISTAR Ligadecampeones",
+        "url_final": "https://streamxhd.com/live1.php?stream=movistarligadecampeones",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=movistarligadecampeones"
+      },
+      {
+        "nombre": "MOVISTAR Ligadecampeones 2",
+        "url_final": "https://streamxhd.com/live1.php?stream=movistarligadecampeones2",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=movistarligadecampeones2"
+      },
+      {
+        "nombre": "MOVISTAR Ligadecampeones 3",
+        "url_final": "https://streamxhd.com/live1.php?stream=movistarligadecampeones3",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=movistarligadecampeones3"
+      }
+    ]
+  },
+  {
+    "nombre": "GOLPERU",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/golperu.jpg",
+    "opciones": [
+      {
+        "nombre": "GOLPERU",
+        "url_final": "https://streamxhd.com/live1.php?stream=golperu",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=golperu"
+      }
+    ]
+  },
+  {
+    "nombre": "liga 1max",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/liga-1max.jpg",
+    "opciones": [
+      {
+        "nombre": "liga 1max",
+        "url_final": "https://streamxhd.com/live1.php?stream=liga1max",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=liga1max"
+      },
+      {
+        "nombre": "Liga 1 MAX · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=liga1max",
+        "url_original": "https://tvf90.com/online/canal.php?stream=liga1max"
+      }
+    ]
+  },
+  {
+    "nombre": "TNT SPORTS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tnt-sports.webp",
+    "opciones": [
+      {
+        "nombre": "TNT SPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=tntsports_argentina",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tntsports_argentina"
+      },
+      {
+        "nombre": "TNT SPORTS GLOB2",
+        "url_final": "https://streamxhd.com/live1.php?stream=tntsports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tntsports"
+      }
+    ]
+  },
+  {
+    "nombre": "TNT SPORTS chile",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tnt-sports-chile.png",
+    "opciones": [
+      {
+        "nombre": "TNT SPORTS chile",
+        "url_final": "https://streamxhd.com/live1.php?stream=tntsportschile",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tntsportschile"
+      }
+    ]
+  },
+  {
+    "nombre": "directvsportsMotor",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/directvsportsmotor.jpg",
+    "opciones": [
+      {
+        "nombre": "directvsportsMotor",
+        "url_final": "https://streamxhd.com/live1.php?stream=directvsportsmotor",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=directvsportsmotor"
+      }
+    ]
+  },
+  {
+    "nombre": "DSPORTS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dsports.png",
+    "opciones": [
+      {
+        "nombre": "DSPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=dsports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=dsports"
+      },
+      {
+        "nombre": "DSports · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=dsports",
+        "url_original": "https://tvf90.com/online/canal.php?stream=dsports"
+      },
+      {
+        "nombre": "DSports · tv-90.com",
+        "url_final": "https://tv-90.com/drm/dsports.php",
+        "url_original": "https://tv-90.com/drm/dsports.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DSPORTS 2",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dsports-2.png",
+    "opciones": [
+      {
+        "nombre": "DSPORTS 2",
+        "url_final": "https://streamxhd.com/live1.php?stream=dsports_2",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=dsports_2"
+      },
+      {
+        "nombre": "DSports 2 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=dsports2",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=dsports2"
+      }
+    ]
+  },
+  {
+    "nombre": "DSPORTS PLUS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dsports-plus.png",
+    "opciones": [
+      {
+        "nombre": "DSPORTS PLUS",
+        "url_final": "https://streamxhd.com/live1.php?stream=dsportsplus",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=dsportsplus"
+      },
+      {
+        "nombre": "DSports Plus · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=dsportsplus",
+        "url_original": "https://tvf90.com/online/canal.php?stream=dsportsplus"
+      }
+    ]
+  },
+  {
+    "nombre": "VTV",
+    "categoria": "general",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Logo_VTV_Plus_nuevo.png/1200px-Logo_VTV_Plus_nuevo.png",
+    "opciones": [
+      {
+        "nombre": "VTV",
+        "url_final": "https://streamxhd.com/live1.php?stream=vtvplus",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=vtvplus"
+      },
+      {
+        "nombre": "VTV +",
+        "url_final": "https://streamxhd.com/live1.php?stream=vtv",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=vtv"
+      }
+    ]
+  },
+  {
+    "nombre": "TYC SPORTS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tyc-sports-2.webp",
+    "opciones": [
+      {
+        "nombre": "TYC SPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=tycsports",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tycsports"
+      },
+      {
+        "nombre": "TyC Sports · tvf90.com",
+        "url_final": "https://tvf90.com/hd.php?stream=tycsports",
+        "url_original": "https://tvf90.com/hd.php?stream=tycsports"
+      }
+    ]
+  },
+  {
+    "nombre": "tvpublica",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tvpublica.jpg",
+    "opciones": [
+      {
+        "nombre": "tvpublica",
+        "url_final": "https://streamxhd.com/live1.php?stream=tv_publica",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tv_publica"
+      },
+      {
+        "nombre": "GLOBAL 2",
+        "url_final": "https://streamxhd.com/live1.php?stream=tvpublica",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tvpublica"
+      }
+    ]
+  },
+  {
+    "nombre": "deportv",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/deportv.png",
+    "opciones": [
+      {
+        "nombre": "deportv",
+        "url_final": "https://streamxhd.com/live1.php?stream=deportv",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=deportv"
+      }
+    ]
+  },
+  {
+    "nombre": "TUDN",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tudn-2.webp",
+    "opciones": [
+      {
+        "nombre": "TUDN",
+        "url_final": "https://streamxhd.com/live1.php?stream=tudn",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tudn"
+      },
+      {
+        "nombre": "TUDN HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=tudn",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=tudn"
+      },
+      {
+        "nombre": "TUDN US HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=tudn_usa",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tudn_usa"
+      }
+    ]
+  },
+  {
+    "nombre": "azteca7",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/azteca7.png",
+    "opciones": [
+      {
+        "nombre": "azteca7 HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=azteca7",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=azteca7"
+      },
+      {
+        "nombre": "azteca7",
+        "url_final": "https://streamxhd.com/live1.php?stream=azteca7",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=azteca7"
+      },
+      {
+        "nombre": "azteca7 HD MEX/VPN",
+        "url_final": "https://streamxhd.com/live1.php?stream=azteca_deportes",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=azteca_deportes"
+      }
+    ]
+  },
+  {
+    "nombre": "canal5mx",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/canal5mx.png",
+    "opciones": [
+      {
+        "nombre": "canal5 HD",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=canal5",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=canal5"
+      },
+      {
+        "nombre": "canal5mx",
+        "url_final": "https://streamxhd.com/live1.php?stream=canal5mx",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=canal5mx"
+      }
+    ]
+  },
+  {
+    "nombre": "CLARO",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/claro.png",
+    "opciones": [
+      {
+        "nombre": "CLARO",
+        "url_final": "https://streamxhd.com/live1.php?stream=claro",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=claro"
+      }
+    ]
+  },
+  {
+    "nombre": "Telemundo",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/telemundo.png",
+    "opciones": [
+      {
+        "nombre": "Telemundo",
+        "url_final": "https://belkaperu.github.io/belkafut/canalmas.html?id=telemundo",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/canalmas.html?id=telemundo"
+      },
+      {
+        "nombre": "Telemundo 51 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=telemundo",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=telemundo"
+      },
+      {
+        "nombre": "Telemundo · tvf90.com",
+        "url_final": "https://tvf90.com/online/canal.php?stream=telemundo",
+        "url_original": "https://tvf90.com/online/canal.php?stream=telemundo"
+      }
+    ]
+  },
+  {
+    "nombre": "univision",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/univision-2.webp",
+    "opciones": [
+      {
+        "nombre": "univision",
+        "url_final": "https://streamxhd.com/live1.php?stream=univision_usa",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=univision_usa"
+      },
+      {
+        "nombre": "Univision HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=univision",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=univision"
+      }
+    ]
+  },
+  {
+    "nombre": "WIN SPORTS+",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/win-sports.jpg",
+    "opciones": [
+      {
+        "nombre": "WIN SPORTS+",
+        "url_final": "https://streamxhd.com/live1.php?stream=winsports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=winsports"
+      },
+      {
+        "nombre": "WIN + 2 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=winplus",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=winplus"
+      },
+      {
+        "nombre": "WIN + 3 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=winplus2",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=winplus2"
+      },
+      {
+        "nombre": "WIN paly",
+        "url_final": "https://streamxhd.com/live1.php?stream=winplusonline1",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=winplusonline1"
+      }
+    ]
+  },
+  {
+    "nombre": "WIN SPORTS",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/win-sports.jpg",
+    "opciones": [
+      {
+        "nombre": "WIN SPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=winsports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=winsports"
+      }
+    ]
+  },
+  {
+    "nombre": "la-liga",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/la-liga.png",
+    "opciones": [
+      {
+        "nombre": "la-liga",
+        "url_final": "https://streamxhd.com/live1.php?stream=laliga",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=laliga"
+      }
+    ]
+  },
+  {
+    "nombre": "real madrid tv",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/real-madrid-tv.png",
+    "opciones": [
+      {
+        "nombre": "real madrid tv",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=realmadrid",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=realmadrid"
+      },
+      {
+        "nombre": "real madrid tv",
+        "url_final": "https://streamxhd.com/live1.php?stream=realmadridtv",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=realmadridtv"
+      }
+    ]
+  },
+  {
+    "nombre": "TIGO SPORTS",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tigo-sports.jpg",
+    "opciones": [
+      {
+        "nombre": "TIGO SPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=tigosports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=tigosports"
+      }
+    ]
+  },
+  {
+    "nombre": "BEIN SPORTS es",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/bein-sports-es.png",
+    "opciones": [
+      {
+        "nombre": "BEIN SPORTS es",
+        "url_final": "https://streamxhd.com/live1.php?stream=beinsportses",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=beinsportses"
+      }
+    ]
+  },
+  {
+    "nombre": "BEIN SPORTS EXTRA",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/bein-sports-extra.png",
+    "opciones": [
+      {
+        "nombre": "BEIN SPORTS EXTRA",
+        "url_final": "https://streamxhd.com/live1.php?stream=beinsportsextra",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=beinsportsextra"
+      }
+    ]
+  },
+  {
+    "nombre": "real",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/real.png",
+    "opciones": [
+      {
+        "nombre": "real",
+        "url_final": "https://streamxhd.com/live1.php?stream=real",
+        "url_original": "/p/repro1.html?r=https://streamxhd.com/live1.php?stream=real"
+      },
+      {
+        "nombre": "real",
+        "url_final": "https://mondialo.pages.dev/playerjw?get=aHR0cHM6Ly9haXMtcy5haXMtdmlkbnQuY29tL2Fpcy9wbGF5L29yaWdpbi9saXZlL2Vkcy9TMDAwMy9EQVNIL1MwMDAzLm1wZA==&key=YWE3MjQ5NDM3ODczMjA1OTNmNTU2MzA0OGM5MDAzMmQ=&key2=YTAzOTI3NjI1NGY1Mzc2OWIwNDAxOTlhNGVjYThjMmM=&aut=true&lang=0",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9tb25kaWFsby5wYWdlcy5kZXYvcGxheWVyanc/Z2V0PWFIUjBjSE02THk5aGFYTXRjeTVoYVhNdGRtbGtiblF1WTI5dEwyRnBjeTl3YkdGNUwyOXlhV2RwYmk5c2FYWmxMMlZrY3k5VE1EQXdNeTlFUVZOSUwxTXdNREF6TG0xd1pBPT0ma2V5PVlXRTNNalE1TkRNM09EY3pNakExT1RObU5UVTJNekEwT0dNNU1EQXpNbVE9JmtleTI9WVRBek9USTNOakkxTkdZMU16YzJPV0l3TkRBeE9UbGhOR1ZqWVRoak1tTT0mYXV0PXRydWUmbGFuZz0w"
+      }
+    ]
+  },
+  {
+    "nombre": "Milantv",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/milantv.png",
+    "opciones": [
+      {
+        "nombre": "Milantv",
+        "url_final": "https://streamxhd.com/live1.php?stream=milantv",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=milantv"
+      }
+    ]
+  },
+  {
+    "nombre": "dazn 1 es",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dazn-1-es.png",
+    "opciones": [
+      {
+        "nombre": "dazn 1 es",
+        "url_final": "https://streamxhd.com/live1.php?stream=dazn1es",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGF6bjFlcw=="
+      }
+    ]
+  },
+  {
+    "nombre": "dazn 2 es",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dazn-2-es.png",
+    "opciones": [
+      {
+        "nombre": "dazn 2 es",
+        "url_final": "https://streamxhd.com/live1.php?stream=dazn2es",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=dazn2es"
+      }
+    ]
+  },
+  {
+    "nombre": "daznliga",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/daznliga.png",
+    "opciones": [
+      {
+        "nombre": "daznliga",
+        "url_final": "https://streamxhd.com/live1.php?stream=daznliga",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGF6bmxpZ2E="
+      }
+    ]
+  },
+  {
+    "nombre": "DAZN f1",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dazn-f1.png",
+    "opciones": [
+      {
+        "nombre": "DAZN f1",
+        "url_final": "https://streamxhd.com/live1.php?stream=daznf1",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=daznf1"
+      }
+    ]
+  },
+  {
+    "nombre": "Super Sports",
+    "categoria": "general",
+    "logo": "https://icdb.tv/images/a8a882fb16572f8d4c1980b75b27201d.jpg",
+    "opciones": [
+      {
+        "nombre": "Super Sports",
+        "url_final": "https://streamxhd.com/live1.php?stream=supersports",
+        "url_original": "https://testingiiiolk.blogspot.com/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=supersports"
+      }
+    ]
+  },
+  {
+    "nombre": "LaLiga_Hypermotion",
+    "categoria": "general",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/800px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png",
+    "opciones": [
+      {
+        "nombre": "LaLiga_Hypermotion",
+        "url_final": "https://streamxhd.com/live1.php?stream=laligahypermotion",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09bGFsaWdhaHlwZXJtb3Rpb24="
+      }
+    ]
+  },
+  {
+    "nombre": "vamos",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/vamos.jpg",
+    "opciones": [
+      {
+        "nombre": "vamos",
+        "url_final": "https://streamxhd.com/live1.php?stream=vamos",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=vamos"
+      }
+    ]
+  },
+  {
+    "nombre": "logo-movistar-laliga",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/logo-movistar-laliga.png",
+    "opciones": [
+      {
+        "nombre": "logo-movistar-laliga",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/movistarlaliga.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Movistar_Liga_de_Campeones 1",
+    "categoria": "general",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png",
+    "opciones": [
+      {
+        "nombre": "Movistar_Liga_de_Campeones 1",
+        "url_final": "https://streamxhd.com/live1.php?stream=movistarligadecampeones1",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=movistarligadecampeones1"
+      },
+      {
+        "nombre": "Movistar Liga de Campeones HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/movistarligadecampeones.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/movistarligadecampeones.php"
+      }
+    ]
+  },
+  {
+    "nombre": "EUROSPORTS 1",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/eurosports-1.png",
+    "opciones": [
+      {
+        "nombre": "EUROSPORTS 1",
+        "url_final": "https://streamxhd.com/live1.php?stream=eurosports1_es",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=eurosports1_es"
+      }
+    ]
+  },
+  {
+    "nombre": "EUROSPORTS 2",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/eurosports-2.png",
+    "opciones": [
+      {
+        "nombre": "EUROSPORTS 2",
+        "url_final": "https://streamxhd.com/live1.php?stream=eurosports2_es",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=eurosports2_es"
+      }
+    ]
+  },
+  {
+    "nombre": "premiere",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/premiere.png",
+    "opciones": [
+      {
+        "nombre": "premiere",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere1",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere1"
+      },
+      {
+        "nombre": "Premiere 1 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere2",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere2"
+      },
+      {
+        "nombre": "Premiere 2 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere3",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere3"
+      },
+      {
+        "nombre": "Premiere 3 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere4",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere4"
+      },
+      {
+        "nombre": "Premiere 4 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere5",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere5"
+      },
+      {
+        "nombre": "Premiere 5 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=premiere6",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=premiere6"
+      },
+      {
+        "nombre": "Premiere 1 sd",
+        "url_final": "https://sportsonline.si/channels/bra/br1.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/bra/br1.php"
+      },
+      {
+        "nombre": "Premiere 2 sd",
+        "url_final": "https://sportsonline.si/channels/bra/br2.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/bra/br2.php"
+      },
+      {
+        "nombre": "Premiere 3 sd",
+        "url_final": "https://sportsonline.si/channels/bra/br3.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/bra/br3.php"
+      },
+      {
+        "nombre": "Premiere 4 sd",
+        "url_final": "https://sportsonline.si/channels/bra/br4.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/bra/br4.php"
+      }
+    ]
+  },
+  {
+    "nombre": "bandsports",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/bandsports.png",
+    "opciones": [
+      {
+        "nombre": "bandsports",
+        "url_final": "https://streamxhd.com/live1.php?stream=bandsports",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09YmFuZHNwb3J0cw=="
+      }
+    ]
+  },
+  {
+    "nombre": "Globo",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/globo.svg",
+    "opciones": [
+      {
+        "nombre": "Globo",
+        "url_final": "https://streamxhd.com/live1.php?stream=globo",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=globo"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN BRASIL",
+    "categoria": "general",
+    "logo": "https://rusticotv.com/img/espnbr.jpg",
+    "opciones": [
+      {
+        "nombre": "ESPN BRASIL",
+        "url_final": "https://streamxhd.com/live1.php?stream=espnbrasil",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZXNwbmJyYXNpbA=="
+      }
+    ]
+  },
+  {
+    "nombre": "sportvbra",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sportvbra.png",
+    "opciones": [
+      {
+        "nombre": "sportvbra",
+        "url_final": "https://streamxhd.com/live1.php?stream=sportvbra",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09c3BvcnR2YnJh"
+      }
+    ]
+  },
+  {
+    "nombre": "sportvbra2",
+    "categoria": "all",
+    "logo": "https://i0.wp.com/teleguiado.com/wp-content/uploads/2022/08/SPORTV-2.png",
+    "opciones": [
+      {
+        "nombre": "sportvbra2",
+        "url_final": "https://streamxhd.com/live1.php?stream=sportvbra2",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09c3BvcnR2YnJhMg=="
+      }
+    ]
+  },
+  {
+    "nombre": "sportvbra3",
+    "categoria": "all",
+    "logo": "https://i0.wp.com/teleguiado.com/wp-content/uploads/2022/08/SPORTV-3.png",
+    "opciones": [
+      {
+        "nombre": "sportvbra3",
+        "url_final": "https://streamxhd.com/live1.php?stream=sportvbra3",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09c3BvcnR2YnJhMw=="
+      }
+    ]
+  },
+  {
+    "nombre": "ELEVEN PT",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/eleven-pt.png",
+    "opciones": [
+      {
+        "nombre": "ELEVEN PT",
+        "url_final": "https://streamxhd.com/live1.php?stream=elevenpt",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=elevenpt"
+      },
+      {
+        "nombre": "ELEVEN 1 PT SD",
+        "url_final": "https://sportsonline.si/channels/pt/eleven1.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/eleven1.php"
+      },
+      {
+        "nombre": "ELEVEN 2 PT SD",
+        "url_final": "https://sportsonline.si/channels/pt/eleven2.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/eleven2.php"
+      },
+      {
+        "nombre": "ELEVEN 3 PT SD",
+        "url_final": "https://sportsonline.si/channels/pt/eleven3.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/eleven3.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Sport TV PT",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sport-tv-pt.png",
+    "opciones": [
+      {
+        "nombre": "Sport TV PT",
+        "url_final": "https://streamxhd.com/live1.php?stream=sportv_1pt",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=sportv_1pt"
+      },
+      {
+        "nombre": "Sport TV1 HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=sporttvpt",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=sporttvpt"
+      },
+      {
+        "nombre": "Sport TV1 SD",
+        "url_final": "https://sportsonline.si/channels/pt/sporttv1.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/sporttv1.php"
+      },
+      {
+        "nombre": "Sport TV2 SD",
+        "url_final": "https://sportsonline.si/channels/pt/sporttv2.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/sporttv2.php"
+      },
+      {
+        "nombre": "Sport TV3 SD",
+        "url_final": "https://sportsonline.si/channels/pt/sporttv3.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/sporttv3.php"
+      },
+      {
+        "nombre": "Sport TV4 SD",
+        "url_final": "https://sportsonline.si/channels/pt/sporttv4.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/sporttv4.php"
+      },
+      {
+        "nombre": "Sport TV5 SD",
+        "url_final": "https://sportsonline.si/channels/pt/sporttv5.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://sportsonline.si/channels/pt/sporttv5.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DAZN 2 DE",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dazn-2-de.png",
+    "opciones": [
+      {
+        "nombre": "DAZN 2 DE",
+        "url_final": "https://streamxhd.com/live1.php?stream=dazn2de",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGF6bjJkZQ=="
+      }
+    ]
+  },
+  {
+    "nombre": "DANZ 1 DE",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/danz-1-de.png",
+    "opciones": [
+      {
+        "nombre": "DANZ 1 DE",
+        "url_final": "https://streamxhd.com/live1.php?stream=danz1de",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGFuejFkZQ=="
+      }
+    ]
+  },
+  {
+    "nombre": "zonadaznit",
+    "categoria": "all",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/zonadaznit.png",
+    "opciones": [
+      {
+        "nombre": "zonadaznit",
+        "url_final": "https://streamxhd.com/live1.php?stream=zonadaznit",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=zonadaznit"
+      }
+    ]
+  },
+  {
+    "nombre": "SPORTS degital",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sports-degital.jpg",
+    "opciones": [
+      {
+        "nombre": "SPORTS degital",
+        "url_final": "https://streamxhd.com/live1.php?stream=sportsdegital",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=sportsdegital"
+      }
+    ]
+  },
+  {
+    "nombre": "Prima_sport",
+    "categoria": "general",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Prima_sport.png/640px-Prima_sport.png",
+    "opciones": [
+      {
+        "nombre": "Prima_sport",
+        "url_final": "https://streamxhd.com/live1.php?stream=primasport",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09cHJpbWFzcG9ydA=="
+      }
+    ]
+  },
+  {
+    "nombre": "Arena-Sports",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/arena-sports.jpg",
+    "opciones": [
+      {
+        "nombre": "Arena-Sports",
+        "url_final": "https://streamxhd.com/live1.php?stream=arenasports",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=arenasports"
+      }
+    ]
+  },
+  {
+    "nombre": "SSC SPORTS",
+    "categoria": "general",
+    "logo": "https://newsy.almajardh.com/wp-content/uploads/2024/03/IMG_1175.webp",
+    "opciones": [
+      {
+        "nombre": "SSC SPORTS",
+        "url_final": "https://streamxhd.com/live1.php?stream=sscsports",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=sscsports"
+      }
+    ]
+  },
+  {
+    "nombre": "dragon ball z",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dragon-ball-z.jpg",
+    "opciones": [
+      {
+        "nombre": "dragon ball z",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/dragonballsuper.php",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron?r=https://embed.saohgdasregions.fun/embed2/dragonballsuper.php"
+      }
+    ]
+  },
+  {
+    "nombre": "AXN",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/axn-2.webp",
+    "opciones": [
+      {
+        "nombre": "AXN",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=axn",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=axn"
+      },
+      {
+        "nombre": "AXN HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/axn.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/axn.php"
+      }
+    ]
+  },
+  {
+    "nombre": "film&art",
+    "categoria": "peliculas",
+    "logo": "https://cdn.mitvstatic.com/channels/ar_film-arts_m.png",
+    "opciones": [
+      {
+        "nombre": "film&art",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=filmandarts",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=filmandarts"
+      }
+    ]
+  },
+  {
+    "nombre": "cinecanal",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cinecanal-2.webp",
+    "opciones": [
+      {
+        "nombre": "cinecanal",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=cinecanal",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=cinecanal"
+      },
+      {
+        "nombre": "Cinecanal HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/cinecanal.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/cinecanal.php"
+      }
+    ]
+  },
+  {
+    "nombre": "tntserie",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tntserie.png",
+    "opciones": [
+      {
+        "nombre": "tntserie",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=tntseries",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=tntseries"
+      },
+      {
+        "nombre": "TNT Series HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tntseries.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/tntseries.php"
+      }
+    ]
+  },
+  {
+    "nombre": "fx TV",
+    "categoria": "peliculas",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinCzX-GRCUFFffrytB93DU1VBanzdmpcEupAUzVuvvfWMtrQo5Wkp0_qRimyz3XNqh_R_63jZXM6I-jthj0f37DVz3LYj8zBd8_-eG5l3fS6VZtjLsRf7SnNuAAcK7Al51pe4QcrxDBBE/h120/fx.png",
+    "opciones": [
+      {
+        "nombre": "fx TV",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=fx",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=fx"
+      }
+    ]
+  },
+  {
+    "nombre": "tbs",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tbs.png",
+    "opciones": [
+      {
+        "nombre": "tbs",
+        "url_final": "https://streamxhd.com/live1.php?stream=tbs",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=tbs"
+      }
+    ]
+  },
+  {
+    "nombre": "TNT",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tnt-2.webp",
+    "opciones": [
+      {
+        "nombre": "TNT",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tnt.php",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://embed.saohgdasregions.fun/embed2/tnt.php"
+      }
+    ]
+  },
+  {
+    "nombre": "star channel",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/star-channel-2.webp",
+    "opciones": [
+      {
+        "nombre": "star channel",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=star",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=star"
+      },
+      {
+        "nombre": "Star Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/starchannel.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/starchannel.php"
+      }
+    ]
+  },
+  {
+    "nombre": "CINEMAX",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cinemax-2.webp",
+    "opciones": [
+      {
+        "nombre": "CINEMAX",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=cinemax",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=cinemax"
+      },
+      {
+        "nombre": "Cinemax HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/cinemax.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/cinemax.php"
+      }
+    ]
+  },
+  {
+    "nombre": "space",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/space-2.webp",
+    "opciones": [
+      {
+        "nombre": "space",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=space",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=space"
+      },
+      {
+        "nombre": "Space HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/space.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/space.php"
+      }
+    ]
+  },
+  {
+    "nombre": "deseny channel",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/deseny-channel.png",
+    "opciones": [
+      {
+        "nombre": "deseny channel",
+        "url_final": "https://streamxhd.com/live1.php?stream=desenychannel",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGVzZW55Y2hhbm5lbA=="
+      }
+    ]
+  },
+  {
+    "nombre": "desny junior",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/desny-junior.png",
+    "opciones": [
+      {
+        "nombre": "desny junior",
+        "url_final": "https://streamxhd.com/live1.php?stream=desnyjunior",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09ZGVzbnlqdW5pb3I="
+      }
+    ]
+  },
+  {
+    "nombre": "cn",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cn.png",
+    "opciones": [
+      {
+        "nombre": "cn",
+        "url_final": "https://streamxhd.com/live1.php?stream=cn",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repro.html?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09Y24="
+      }
+    ]
+  },
+  {
+    "nombre": "GOLDEN",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/golden-2.webp",
+    "opciones": [
+      {
+        "nombre": "GOLDEN",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=golden",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=golden"
+      }
+    ]
+  },
+  {
+    "nombre": "GOLDEN EDGE",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/golden-edge-2.webp",
+    "opciones": [
+      {
+        "nombre": "GOLDEN EDGE",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenedge",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=goldenedge"
+      },
+      {
+        "nombre": "Golden Edge HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/goldenedge.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/goldenedge.php"
+      }
+    ]
+  },
+  {
+    "nombre": "GOLDEN PLUS",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/golden-plus-2.webp",
+    "opciones": [
+      {
+        "nombre": "GOLDEN PLUS",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenplus",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=goldenplus"
+      },
+      {
+        "nombre": "Golden Plus HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/goldenplus.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/goldenplus.php"
+      }
+    ]
+  },
+  {
+    "nombre": "GOLDEN PREMIER",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/golden-premier-2.webp",
+    "opciones": [
+      {
+        "nombre": "GOLDEN PREMIER",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=goldenpremier",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=goldenpremier"
+      },
+      {
+        "nombre": "Golden Premier HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/goldenpremier.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/goldenpremier.php"
+      },
+      {
+        "nombre": "Golden Premier 2 HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/goldenpremier2.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/goldenpremier2.php"
+      }
+    ]
+  },
+  {
+    "nombre": "sonny tv",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sonny-tv.png",
+    "opciones": [
+      {
+        "nombre": "sonny tv",
+        "url_final": "https://streamxhd.com/live1.php?stream=sonnytv",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=sonnytv"
+      }
+    ]
+  },
+  {
+    "nombre": "sony movie",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sony-movie.png",
+    "opciones": [
+      {
+        "nombre": "sony movie",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=sonymovies",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=sonymovies"
+      }
+    ]
+  },
+  {
+    "nombre": "sony novelas",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sony-novelas.jpg",
+    "opciones": [
+      {
+        "nombre": "sony novelas",
+        "url_final": "https://streamxhd.com/live1.php?stream=sonynovelas",
+        "url_original": "/p/repro1pelis.html?r=https://streamxhd.com/live1.php?stream=sonynovelas"
+      }
+    ]
+  },
+  {
+    "nombre": "sony competeciones",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sony-competeciones.png",
+    "opciones": [
+      {
+        "nombre": "sony competeciones",
+        "url_final": "https://streamxhd.com/live1.php?stream=sonycompeteciones",
+        "url_original": "/p/repro1pelis.html?r=https://streamxhd.com/live1.php?stream=sonycompeteciones"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo.png",
+    "opciones": [
+      {
+        "nombre": "HBO",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbo",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbo"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO 2",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-2.png",
+    "opciones": [
+      {
+        "nombre": "HBO 2",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbo2",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbo2"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO xtreme",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-xtreme.png",
+    "opciones": [
+      {
+        "nombre": "HBO xtreme",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hboxtreme",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hboxtreme"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO pop",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-pop.png",
+    "opciones": [
+      {
+        "nombre": "HBO pop",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbopop",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbopop"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO Mundi",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-mundi.png",
+    "opciones": [
+      {
+        "nombre": "HBO Mundi",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbomundi",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbomundi"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO PLUS",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-plus.png",
+    "opciones": [
+      {
+        "nombre": "HBO PLUS",
+        "url_final": "https://belkaperu.github.io/belkafut/repron.html?r=hboplus",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/repron.html?r=hboplus"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO Signature",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-signature.png",
+    "opciones": [
+      {
+        "nombre": "HBO Signature",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbosignature",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbosignature"
+      }
+    ]
+  },
+  {
+    "nombre": "HBO FAMILY",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/hbo-family.png",
+    "opciones": [
+      {
+        "nombre": "HBO FAMILY",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hbofamily",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=hbofamily"
+      }
+    ]
+  },
+  {
+    "nombre": "universaltv",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/universaltv.png",
+    "opciones": [
+      {
+        "nombre": "universaltv",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universalchannel",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universalchannel"
+      }
+    ]
+  },
+  {
+    "nombre": "universalcine",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/universalcine.png",
+    "opciones": [
+      {
+        "nombre": "universalcine",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universal",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universal"
+      },
+      {
+        "nombre": "Universal Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/universaltv.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/universaltv.php"
+      },
+      {
+        "nombre": "Universal Cinema HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/universalcinema.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/universalcinema.php"
+      }
+    ]
+  },
+  {
+    "nombre": "universalcrime",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/universalcrime.png",
+    "opciones": [
+      {
+        "nombre": "universalcrime",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universalcrime",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universalcrime"
+      }
+    ]
+  },
+  {
+    "nombre": "universalcomedy",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/universalcomedy.png",
+    "opciones": [
+      {
+        "nombre": "universalcomedy",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universalcomedy",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universalcomedy"
+      }
+    ]
+  },
+  {
+    "nombre": "universalreal",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/universalreal.png",
+    "opciones": [
+      {
+        "nombre": "universalreal",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universalreality",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universalreality"
+      }
+    ]
+  },
+  {
+    "nombre": "universalprime",
+    "categoria": "peliculas",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5p-Dxp4b5hNiupdsDy2fLOMgfcb_zXtZhSFB2SU2f5ieCT5plQeY4ORyDShwVn6_4r7uYPnzZ9bleLxlmEv3pD_1Ui9HGOplLGd4wyxaDQigxKYoOKS-HQgbCXMQl8TgMahrTzsQinH46/h120/Universal_Premiere.png",
+    "opciones": [
+      {
+        "nombre": "universalprime",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=universalpremiere",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=universalpremiere"
+      }
+    ]
+  },
+  {
+    "nombre": "RT",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/rt.png",
+    "opciones": [
+      {
+        "nombre": "RT",
+        "url_final": "https://streamxhd.com/live1.php?stream=rt",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=rt"
+      }
+    ]
+  },
+  {
+    "nombre": "CNN ESPAÑOL",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cnn-espanol.png",
+    "opciones": [
+      {
+        "nombre": "CNN ESPAÑOL",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=cnnes",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=cnnes"
+      }
+    ]
+  },
+  {
+    "nombre": "CNN chile",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cnn-chile.png",
+    "opciones": [
+      {
+        "nombre": "CNN chile",
+        "url_final": "https://streamxhd.com/live1.php?stream=cnnchile",
+        "url_original": "/p/repro1noticias.html?r=https://streamxhd.com/live1.php?stream=cnnchile"
+      }
+    ]
+  },
+  {
+    "nombre": "latina",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/latina-2.webp",
+    "opciones": [
+      {
+        "nombre": "latina",
+        "url_final": "https://streamxhd.com/live1.php?stream=latina",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=latina"
+      },
+      {
+        "nombre": "Latina HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/latina.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/latina.php"
+      }
+    ]
+  },
+  {
+    "nombre": "TV PERU",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tv-peru.png",
+    "opciones": [
+      {
+        "nombre": "TV PERU",
+        "url_final": "https://streamxhd.com/live1.php?stream=tvperu",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=tvperu"
+      }
+    ]
+  },
+  {
+    "nombre": "Panamericana TV",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/panamericana-tv.png",
+    "opciones": [
+      {
+        "nombre": "Panamericana TV",
+        "url_final": "https://streamxhd.com/live1.php?stream=panamericanatv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=panamericanatv"
+      }
+    ]
+  },
+  {
+    "nombre": "EXITOSA TV",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/exitosa-tv.jpg",
+    "opciones": [
+      {
+        "nombre": "EXITOSA TV",
+        "url_final": "https://streamxhd.com/live1.php?stream=exitosatv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=exitosatv"
+      }
+    ]
+  },
+  {
+    "nombre": "wilax",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/wilax.png",
+    "opciones": [
+      {
+        "nombre": "wilax",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/willaxtv.php",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://embed.saohgdasregions.fun/embed2/willaxtv.php"
+      },
+      {
+        "nombre": "Willax HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/willax.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/willax.php"
+      }
+    ]
+  },
+  {
+    "nombre": "ATV",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/atv-2.webp",
+    "opciones": [
+      {
+        "nombre": "ATV",
+        "url_final": "https://streamxhd.com/live1.php?stream=atv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=atv"
+      },
+      {
+        "nombre": "ATV HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/atv.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/atv.php"
+      }
+    ]
+  },
+  {
+    "nombre": "planetatv",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/planetatv.png",
+    "opciones": [
+      {
+        "nombre": "planetatv",
+        "url_final": "https://streamxhd.com/live1.php?stream=planetatv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=planetatv"
+      }
+    ]
+  },
+  {
+    "nombre": "americatv",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/americatv.png",
+    "opciones": [
+      {
+        "nombre": "americatv",
+        "url_final": "https://streamxhd.com/live1.php?stream=americatv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=americatv"
+      },
+      {
+        "nombre": "America TV HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/americatv.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/americatv.php"
+      }
+    ]
+  },
+  {
+    "nombre": "CARACOL",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/caracol-2.webp",
+    "opciones": [
+      {
+        "nombre": "GOL CARACOL HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=caracol",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repro?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09Y2FyYWNvbA=="
+      },
+      {
+        "nombre": "CARACOL",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/caracol.php",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://embed.saohgdasregions.fun/embed2/caracol.php"
+      }
+    ]
+  },
+  {
+    "nombre": "rcn",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/rcn-2.webp",
+    "opciones": [
+      {
+        "nombre": "RCN DEPORTES",
+        "url_final": "https://streamxhd.com/live1.php?stream=rcn",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repro?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09cmNu"
+      },
+      {
+        "nombre": "RCN HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/rcn.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/rcn.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Canal Señal Colombia",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/canal-senal-colombia.png",
+    "opciones": [
+      {
+        "nombre": "Canal Señal Colombia",
+        "url_final": "https://streamxhd.com/live1.php?stream=canalsenalcolombia",
+        "url_original": "/p/espnrepro1.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/repro?r=aHR0cHM6Ly9zdHJlYW14aGQuY29tL2xpdmUxLnBocD9zdHJlYW09Y2FuYWxzZW5hbGNvbG9tYmlh"
+      }
+    ]
+  },
+  {
+    "nombre": "rcn EXTRA",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/rcn-extra.png",
+    "opciones": [
+      {
+        "nombre": "rcn EXTRA",
+        "url_final": "https://streamxhd.com/live1.php?stream=rcnextra",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=rcnextra"
+      }
+    ]
+  },
+  {
+    "nombre": "telefe.html",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/telefe-html.png",
+    "opciones": [
+      {
+        "nombre": "telefe.html",
+        "url_final": "https://sage-sopapillas-90cdd3.netlify.app/withcod.html?get=dGVsZWZl",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://sage-sopapillas-90cdd3.netlify.app/withcod.html?get=dGVsZWZl"
+      }
+    ]
+  },
+  {
+    "nombre": "eltrece",
+    "categoria": "general",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/eltrece.png",
+    "opciones": [
+      {
+        "nombre": "eltrece",
+        "url_final": "https://streamxhd.com/live1.php?stream=eltrece",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=eltrece"
+      },
+      {
+        "nombre": "El Trece HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/eltrece.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/eltrece.php"
+      }
+    ]
+  },
+  {
+    "nombre": "americatvar.html",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/americatvar-html.jpg",
+    "opciones": [
+      {
+        "nombre": "americatvar.html",
+        "url_final": "https://streamxhd.com/live1.php?stream=americatvarhtml",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=americatvarhtml"
+      }
+    ]
+  },
+  {
+    "nombre": "a24",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/a24.jpg",
+    "opciones": [
+      {
+        "nombre": "a24",
+        "url_final": "https://streamxhd.com/live1.php?stream=a24",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=a24"
+      }
+    ]
+  },
+  {
+    "nombre": "canal26",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/canal26.png",
+    "opciones": [
+      {
+        "nombre": "canal26",
+        "url_final": "https://streamxhd.com/live1.php?stream=canal26",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=canal26"
+      }
+    ]
+  },
+  {
+    "nombre": "canal9",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/canal9.png",
+    "opciones": [
+      {
+        "nombre": "canal9",
+        "url_final": "https://streamxhd.com/live1.php?stream=canal9",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=canal9"
+      }
+    ]
+  },
+  {
+    "nombre": "c5n",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/c5n.png",
+    "opciones": [
+      {
+        "nombre": "c5n",
+        "url_final": "https://streamxhd.com/live1.php?stream=c5n",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=c5n"
+      }
+    ]
+  },
+  {
+    "nombre": "TN",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tn.png",
+    "opciones": [
+      {
+        "nombre": "TN",
+        "url_final": "https://streamxhd.com/live1.php?stream=tn",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=tn"
+      }
+    ]
+  },
+  {
+    "nombre": "LNplus",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/lnplus.png",
+    "opciones": [
+      {
+        "nombre": "LNplus",
+        "url_final": "https://streamxhd.com/live1.php?stream=lnplus",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=lnplus"
+      }
+    ]
+  },
+  {
+    "nombre": "dnews",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/dnews.png",
+    "opciones": [
+      {
+        "nombre": "dnews",
+        "url_final": "https://streamxhd.com/live1.php?stream=dnews",
+        "url_original": "/p/repro1noticias.html?r=https://streamxhd.com/live1.php?stream=dnews"
+      }
+    ]
+  },
+  {
+    "nombre": "canal10",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/canal10.png",
+    "opciones": [
+      {
+        "nombre": "canal10",
+        "url_final": "https://streamxhd.com/live1.php?stream=canal10",
+        "url_original": "/p/repro1noticias.html?r=https://streamxhd.com/live1.php?stream=canal10"
+      }
+    ]
+  },
+  {
+    "nombre": "DAXERY",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/daxery.png",
+    "opciones": [
+      {
+        "nombre": "DAXERY",
+        "url_final": "https://streamxhd.com/live1.php?stream=daxery",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=daxery"
+      }
+    ]
+  },
+  {
+    "nombre": "chilevision",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/chilevision.png",
+    "opciones": [
+      {
+        "nombre": "chilevision",
+        "url_final": "https://streamxhd.com/live1.php?stream=chilevision",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=chilevision"
+      }
+    ]
+  },
+  {
+    "nombre": "teleamazonas",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/teleamazonas.png",
+    "opciones": [
+      {
+        "nombre": "teleamazonas",
+        "url_final": "https://streamxhd.com/live1.php?stream=teleamazonas",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=teleamazonas"
+      }
+    ]
+  },
+  {
+    "nombre": "teledoce",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/teledoce.png",
+    "opciones": [
+      {
+        "nombre": "teledoce",
+        "url_final": "https://streamxhd.com/live1.php?stream=teledoce",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=teledoce"
+      }
+    ]
+  },
+  {
+    "nombre": "13",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/13.png",
+    "opciones": [
+      {
+        "nombre": "13",
+        "url_final": "https://streamxhd.com/live1.php?stream=13",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=13"
+      }
+    ]
+  },
+  {
+    "nombre": "TV 5 MONDE",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tv-5-monde.png",
+    "opciones": [
+      {
+        "nombre": "TV 5 MONDE",
+        "url_final": "https://streamxhd.com/live1.php?stream=tv5monde",
+        "url_original": "/p/repro1noticias.html?r=https://streamxhd.com/live1.php?stream=tv5monde"
+      }
+    ]
+  },
+  {
+    "nombre": "TVE Internacional",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tve-internacional.png",
+    "opciones": [
+      {
+        "nombre": "TVE Internacional",
+        "url_final": "https://streamxhd.com/live1.php?stream=tveinternacional",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=tveinternacional"
+      }
+    ]
+  },
+  {
+    "nombre": "antena 3",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/antena-3-2.webp",
+    "opciones": [
+      {
+        "nombre": "antena 3",
+        "url_final": "https://streamxhd.com/live1.php?stream=antena3",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=antena3"
+      },
+      {
+        "nombre": "Antena 3 HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/antena3.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/antena3.php"
+      }
+    ]
+  },
+  {
+    "nombre": "TELE SUR",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tele-sur.png",
+    "opciones": [
+      {
+        "nombre": "TELE SUR",
+        "url_final": "https://streamxhd.com/live1.php?stream=telesur",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=telesur"
+      }
+    ]
+  },
+  {
+    "nombre": "TVg2es",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tvg2es.png",
+    "opciones": [
+      {
+        "nombre": "TVg2es",
+        "url_final": "https://streamxhd.com/live1.php?stream=tvg2es",
+        "url_original": "/p/repro1noticias.html?r=https://streamxhd.com/live1.php?stream=tvg2es"
+      }
+    ]
+  },
+  {
+    "nombre": "hgtv",
+    "categoria": "general",
+    "logo": "https://i0.wp.com/audiovisual451.com/wp-content/uploads/hola-concurso.png?resize=300%2C236&ssl=1",
+    "opciones": [
+      {
+        "nombre": "hgtv",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=hgtv",
+        "url_original": "/p/repro1.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=hgtv"
+      }
+    ]
+  },
+  {
+    "nombre": "HISTORY",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/history-3.webp",
+    "opciones": [
+      {
+        "nombre": "HISTORY",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=history",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=history"
+      },
+      {
+        "nombre": "History HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/history.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/history.php"
+      }
+    ]
+  },
+  {
+    "nombre": "HISTORY 2",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/history-2-2.webp",
+    "opciones": [
+      {
+        "nombre": "HISTORY 2",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=history2",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=history2"
+      },
+      {
+        "nombre": "History 2 HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/history2.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/history2.php"
+      }
+    ]
+  },
+  {
+    "nombre": "discovery",
+    "categoria": "peliculas",
+    "logo": "https://tvlibreonline.net/img/discovery.webp",
+    "opciones": [
+      {
+        "nombre": "discovery",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=discovery",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=discovery"
+      },
+      {
+        "nombre": "Discovery A&E HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoveryaye.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoveryaye.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DISCOVERY id",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/discovery-id.png",
+    "opciones": [
+      {
+        "nombre": "DISCOVERY id",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=id",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=id"
+      },
+      {
+        "nombre": "Discovery World HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoveryworld.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoveryworld.php"
+      },
+      {
+        "nombre": "Discovery Kids HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoverykids.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoverykids.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DISCOVERY helth",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/discovery-helth.jpg",
+    "opciones": [
+      {
+        "nombre": "DISCOVERY helth",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=homehealth",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=homehealth"
+      },
+      {
+        "nombre": "Discovery Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoverychannel.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoverychannel.php"
+      },
+      {
+        "nombre": "Discovery H&H HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoveryhyh.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoveryhyh.php"
+      },
+      {
+        "nombre": "Discovery Theater HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoverytheater.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoverytheater.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DISCOVERY turbo",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/discovery-turbo.jpg",
+    "opciones": [
+      {
+        "nombre": "DISCOVERY turbo",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=discoveryturbo",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=discoveryturbo"
+      }
+    ]
+  },
+  {
+    "nombre": "discovery-tlc",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/discovery-tlc.png",
+    "opciones": [
+      {
+        "nombre": "discovery-tlc",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoverytlc.php",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoverytlc.php"
+      }
+    ]
+  },
+  {
+    "nombre": "discovery-Science",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/discovery-science.png",
+    "opciones": [
+      {
+        "nombre": "discovery-Science",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/discoveryscience.php",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/discoveryscience.php"
+      }
+    ]
+  },
+  {
+    "nombre": "nacionalwd",
+    "categoria": "noticias",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi73ZM6i2qP6hZlvrHzgPar2jygKrCiHwB86Xx8e5XRe7QlEhNRfguZ8gAujBUUZw7FgIua2YUm3hBjjS1Jhyphenhyphen2nUXI71UjgLyBryp9wwHHhvbR8xPBvNcN4JBhpq5vngtP8nUf_CexItWk/h120/natgeo-wild.png",
+    "opciones": [
+      {
+        "nombre": "nacionalwd",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=natgeo",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://belkaperu.github.io/belkafut/tt.html?channel=natgeo"
+      }
+    ]
+  },
+  {
+    "nombre": "love nature",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/love-nature.png",
+    "opciones": [
+      {
+        "nombre": "love nature",
+        "url_final": "https://streamxhd.com/live1.php?stream=lovenature",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=lovenature"
+      }
+    ]
+  },
+  {
+    "nombre": "animal_planet",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/animal-planet-2.webp",
+    "opciones": [
+      {
+        "nombre": "animal_planet",
+        "url_final": "https://belkaperu.github.io/belkafut/tt.html?channel=animalplanet",
+        "url_original": "/p/repro1pelis.html?r=https://belkaperu.github.io/belkafut/repron?r=https://belkaperu.github.io/belkafut/tt.html?channel=animalplanet"
+      },
+      {
+        "nombre": "Animal Planet HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/animalplanet.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/animalplanet.php"
+      }
+    ]
+  },
+  {
+    "nombre": "WARNER BROS TV",
+    "categoria": "noticias",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/warner-bros-tv.png",
+    "opciones": [
+      {
+        "nombre": "WARNER BROS TV",
+        "url_final": "https://streamxhd.com/live1.php?stream=warnerbrostv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=warnerbrostv"
+      }
+    ]
+  },
+  {
+    "nombre": "24HV",
+    "categoria": "noticias",
+    "logo": "https://vertele.online/wp-content/uploads/2022/03/24-en-directo-logo.png",
+    "opciones": [
+      {
+        "nombre": "24HV",
+        "url_final": "https://streamxhd.com/live1.php?stream=24hv",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=24hv"
+      }
+    ]
+  },
+  {
+    "nombre": "la 1 es",
+    "categoria": "noticias",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Logo_La_1.svg/1950px-Logo_La_1.svg.png",
+    "opciones": [
+      {
+        "nombre": "la 1 es",
+        "url_final": "https://streamxhd.com/live1.php?stream=la1es",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=la1es"
+      }
+    ]
+  },
+  {
+    "nombre": "la 2es",
+    "categoria": "noticias",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Logo_La_2.svg/1097px-Logo_La_2.svg.png",
+    "opciones": [
+      {
+        "nombre": "la 2 es",
+        "url_final": "https://streamxhd.com/live1.php?stream=la2es",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=la2es"
+      }
+    ]
+  },
+  {
+    "nombre": "la_sexta",
+    "categoria": "noticias",
+    "logo": "https://t1.uc.ltmcdn.com/es/posts/2/1/2/como_contactar_con_la_sexta_23212_600.jpg",
+    "opciones": [
+      {
+        "nombre": "la_sexta",
+        "url_final": "https://streamxhd.com/live1.php?stream=lasexta",
+        "url_original": "/p/repro1noticias.html?r=https://belkaperu.github.io/belkafut/repron?r=https://streamxhd.com/live1.php?stream=lasexta"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN Premium Argentina",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "ESPN Premium Argentina HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espnpremiumar.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espnpremiumar.php"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN Ar",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-ar.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN Ar HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espnar.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espnar.php"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN Col",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-col.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN Col HD",
+        "url_final": "https://streamxhd.com/live1.php?stream=espn",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://streamxhd.com/live1.php?stream=espn"
+      }
+    ]
+  },
+  {
+    "nombre": "DirecTV Sports 2",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/directv-sports-2-3.webp",
+    "opciones": [
+      {
+        "nombre": "DirecTV Sports 2 HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/directvsports2.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/directvsports2.php"
+      },
+      {
+        "nombre": "DirecTV Sports Plus HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/directvsportsplus.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/directvsportsplus.php"
+      }
+    ]
+  },
+  {
+    "nombre": "ESPN México",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/espn-mexico-2.webp",
+    "opciones": [
+      {
+        "nombre": "ESPN México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espnmexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espnmexico.php"
+      },
+      {
+        "nombre": "ESPN 2 México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espn2mexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espn2mexico.php"
+      },
+      {
+        "nombre": "ESPN 3 México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espn3mexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espn3mexico.php"
+      },
+      {
+        "nombre": "ESPN 4 México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espn4mexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espn4mexico.php"
+      },
+      {
+        "nombre": "ESPN 5 México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/espn5mexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/espn5mexico.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Tvc Deportes",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Tvc Deportes HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tvcdeportes.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/tvcdeportes.php"
+      },
+      {
+        "nombre": "Azteca Deportes HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/aztecadeportes.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/aztecadeportes.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Fox Sports Premium",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fox-sports-premium-2.webp",
+    "opciones": [
+      {
+        "nombre": "Fox Sports Premium HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/foxsportspremium.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/foxsportspremium.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Movistar La Liga",
+    "categoria": "deportes",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/movistar-la-liga-2.webp",
+    "opciones": [
+      {
+        "nombre": "Movistar La Liga HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/movistarlaliga.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/movistarlaliga.php"
+      }
+    ]
+  },
+  {
+    "nombre": "MLB Network",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "MLB Network HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/mlbnetwork.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/mlbnetwork.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Sky Sports México",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Sky Sports México HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/skysportsmexico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/skysportsmexico.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Sky Sports Bundesliga",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Sky Sports Bundesliga HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/skysportsbundesliga.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/skysportsbundesliga.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Sky Sports F1",
+    "categoria": "deportes",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Sky Sports F1 HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/skysportsf1.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/skysportsf1.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Warner Channel",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/warner-channel-3.webp",
+    "opciones": [
+      {
+        "nombre": "Warner Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/warnerchannel.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/warnerchannel.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Telefe",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/telefe-2.webp",
+    "opciones": [
+      {
+        "nombre": "Telefe HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/telefe.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/telefe.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Distrito Comedia",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/distrito-comedia-2.webp",
+    "opciones": [
+      {
+        "nombre": "Distrito Comedia HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/distritocomedia.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/distritocomedia.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Pasiones",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/pasiones-2.webp",
+    "opciones": [
+      {
+        "nombre": "Pasiones HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/pasiones.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/pasiones.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Azteca Uno",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/azteca-uno-2.webp",
+    "opciones": [
+      {
+        "nombre": "Azteca Uno HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/aztecauno.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/aztecauno.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Galavision",
+    "categoria": "entretenimiento",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Galavision HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/galavision.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/galavision.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Tlnovelas",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tlnovelas-2.webp",
+    "opciones": [
+      {
+        "nombre": "Tlnovelas HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tlnovelas.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/tlnovelas.php"
+      },
+      {
+        "nombre": "TNT Novelas HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tntnovelas.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/tntnovelas.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Las Estrellas",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/las-estrellas-2.webp",
+    "opciones": [
+      {
+        "nombre": "Las Estrellas HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/lasestrellas.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/lasestrellas.php"
+      }
+    ]
+  },
+  {
+    "nombre": "SyFy",
+    "categoria": "entretenimiento",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "SyFy HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/syfy.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/syfy.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Unicable",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/unicable-2.webp",
+    "opciones": [
+      {
+        "nombre": "Unicable HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/unicable.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/unicable.php"
+      }
+    ]
+  },
+  {
+    "nombre": "FX",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fx-3.webp",
+    "opciones": [
+      {
+        "nombre": "FX HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/fx.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/fx.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Sony",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/sony.webp",
+    "opciones": [
+      {
+        "nombre": "Sony HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/canalsony.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/canalsony.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Studio Universal",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/studio-universal-3.webp",
+    "opciones": [
+      {
+        "nombre": "Studio Universal HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/studiouniversal.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/studiouniversal.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Multipremier",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/multipremier-2.webp",
+    "opciones": [
+      {
+        "nombre": "Multipremier HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/multipremier.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/multipremier.php"
+      }
+    ]
+  },
+  {
+    "nombre": "AMC",
+    "categoria": "peliculas",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/amc-3.webp",
+    "opciones": [
+      {
+        "nombre": "AMC HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/amc.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/amc.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Paramount Channel",
+    "categoria": "peliculas",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Paramount Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/paramountchannel.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/paramountchannel.php"
+      }
+    ]
+  },
+  {
+    "nombre": "DPelicula",
+    "categoria": "peliculas",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "DPelicula HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/dpelicula.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/dpelicula.php"
+      }
+    ]
+  },
+  {
+    "nombre": "MTV",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/mtv.webp",
+    "opciones": [
+      {
+        "nombre": "MTV HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/mtv.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/mtv.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Comedy Central",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/comedy-central.webp",
+    "opciones": [
+      {
+        "nombre": "Comedy Central HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/comedycentral.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/comedycentral.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Nat Geo",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/nat-geo-3.webp",
+    "opciones": [
+      {
+        "nombre": "Nat Geo HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/natgeo.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/natgeo.php"
+      }
+    ]
+  },
+  {
+    "nombre": "ID Investigation",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/id-investigation-2.webp",
+    "opciones": [
+      {
+        "nombre": "ID Investigation HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/idinvestigation.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/idinvestigation.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Everything",
+    "categoria": "entretenimiento",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Everything HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/everything.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/everything.php"
+      }
+    ]
+  },
+  {
+    "nombre": "El Gourmet",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/el-gourmet.svg",
+    "opciones": [
+      {
+        "nombre": "El Gourmet HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/elgourmet.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/elgourmet.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Disney Jr.",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/disney-jr.webp",
+    "opciones": [
+      {
+        "nombre": "Disney Jr. HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/disneyjr.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/disneyjr.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Nick",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/nick.png",
+    "opciones": [
+      {
+        "nombre": "Nick HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/nick.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/nick.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Nick Jr.",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/nick-jr.webp",
+    "opciones": [
+      {
+        "nombre": "Nick Jr. HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/nickjr.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/nickjr.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Cartoon Network",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cartoon-network-3.webp",
+    "opciones": [
+      {
+        "nombre": "Cartoon Network HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/cartoonnetwork.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/cartoonnetwork.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Cartoonito",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/cartoonito.webp",
+    "opciones": [
+      {
+        "nombre": "Cartoonito HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/cartoonito.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/cartoonito.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Tooncast",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/tooncast-2.webp",
+    "opciones": [
+      {
+        "nombre": "Tooncast HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/tooncast.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/tooncast.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Telemundo Puerto Rico",
+    "categoria": "entretenimiento",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/telemundo-puerto-rico-2.webp",
+    "opciones": [
+      {
+        "nombre": "Telemundo Puerto Rico HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/telemundopuertorico.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/telemundopuertorico.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Global TV",
+    "categoria": "entretenimiento",
+    "logo": "",
+    "opciones": [
+      {
+        "nombre": "Global TV HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/globaltv.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/globaltv.php"
+      }
+    ]
+  },
+  {
+    "nombre": "Disney Channel",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/disney-channel-3.webp",
+    "opciones": [
+      {
+        "nombre": "Disney Channel HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/disneychannel.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/disneychannel.php"
+      }
+    ]
+  },
+  {
+    "nombre": "FM Hot Kids",
+    "categoria": "infantiles",
+    "logo": "https://raw.githubusercontent.com/belkaperu/belkafut/main/img/canales/fm-hot-kids-2.webp",
+    "opciones": [
+      {
+        "nombre": "FM Hot Kids HD",
+        "url_final": "https://embed.saohgdasregions.fun/embed2/fmhotkids.php",
+        "url_original": "/p/foxrepro1.html?r=https://belkaperu.github.io/belkafut/repron.html?r=https://embed.saohgdasregions.fun/embed2/fmhotkids.php"
+      }
+    ]
   }
 ]
